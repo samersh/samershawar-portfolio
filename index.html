@@ -7,57 +7,96 @@
 <meta name="description" content="Samer Shawar is a product designer and co-founder of Novaid, an AI-guided AR first aid platform. Ten years across AI products, enterprise dashboards, AR/VR and research. M.Sc. HCI, University of Siegen. Published at ACM.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=5">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=11">
 </head>
-<body>
+<body class="home">
 
 <nav class="site-nav" aria-label="Main">
-  <a class="nav-sig" href="index.html" aria-label="Samer Shawar, home">
-    <img src="assets/img/signature.png" alt="Samer Shawar signature">
-  </a>
+  <a class="nav-sig" href="index.html" aria-label="Samer Shawar, home"><img src="assets/img/signature.png" alt="Samer Shawar signature"></a>
   <ul class="nav-links">
+    <li><a href="#story">Story</a></li>
     <li><a href="#work">Work</a></li>
-    <li><a href="#about">About</a></li>
-    <li class="hide-mobile"><a href="#insights">Insights</a></li>
+    <li class="hide-mobile"><a href="#writing">Writing</a></li>
     <li><a href="#contact">Contact</a></li>
-    <li class="hide-mobile"><a href="assets/samer-shawar-cv.pdf?v=2">CV ↓</a></li>
   </ul>
-  <span class="nav-status">Open to senior product design roles</span>
+  <a class="nav-cta" href="mailto:samer.shawar@gmail.com">Let’s talk</a>
 </nav>
 
 <header class="hero" id="top">
-  <p class="byline">Samer Shawar, product designer. Co-founder of Novaid, Doha.</p>
-  <h1>Product design for AI, AR and enterprise products<span class="dash" aria-hidden="true"></span></h1>
-  <div class="hero-foot">
-    <p class="lede">I co-founded <strong>Novaid</strong>, an AI-guided AR first aid platform at Qatar Science &amp;
-      Technology Park, and I’ve spent ten years turning research into products that ship: enterprise
-      dashboards, conversational UI, VR research and a working iOS MVP.</p>
-    <div class="cta-row">
-      <a class="btn" href="#work">View the case studies</a>
-      <a class="btn-link" href="assets/samer-shawar-cv.pdf?v=2">Download CV</a>
-    </div>
+  <div class="hero-txt">
+    <p class="eyebrow">Hello, my name is</p>
+    <h1>Samer<br>Shawar</h1>
+    <p class="lede">Product designer. I turn research into products people can use, from a dispatch control room to an iPhone.</p>
+    <p class="meta">Co-founder of Novaid · Doha and Jerusalem · Open to senior product design roles</p>
+    <div class="btns"><a class="btn fill" href="#work">See the work</a><a class="btn ghost" href="assets/samer-shawar-cv.pdf?v=2">Download CV</a></div>
   </div>
+  <div class="hero-img" aria-hidden="true"><img src="assets/img/portrait.jpg" alt="" fetchpriority="high"></div>
 </header>
 
 <main>
 
-<!-- ============ PROOF ============ -->
-<ul class="proof-bar reveal" aria-label="Credentials at a glance">
-  <li><b>Ten years</b> designing products</li>
-  <li><b>Co-founder, product &amp; design lead</b> Novaid, QSTP Doha</li>
-  <li><b>Shipped</b> Clove’s seller dashboard, 2023</li>
-  <li><b>Published</b> at ACM, 2025</li>
-  <li><b>M.Sc. HCI</b> Universität Siegen</li>
-</ul>
+<!-- ============ STORY ============ -->
+<section class="section story" id="story">
+  <div class="sec-head reveal"><span class="num">01 – 05</span><h2 data-ghost="How I got here">How I got here</h2></div>
 
-<!-- ============ WORK ============ -->
-<section class="section" id="work">
-  <div class="section-head reveal">
-    <h2>Three case <em>studies</em></h2>
-    <span class="section-index">An AI × AR product, research to MVP · a shipped B2B SaaS redesign · a one-week research sprint</span>
-  </div>
+  <article class="chap reveal">
+    <span class="cnum">01</span>
+    <div class="ctext"><h3>It started with a hackerspace</h3>
+      <p>I learned design by making things people could hold. In Palestine I founded <strong>Vecbox</strong>, the first hackerspace in the country, so that a community could build its own technology. New Media at Musrara Art School in Jerusalem, 2012 to 2015: Arduino, projection, 3D printing. The toolkit I still reach for when a problem is physical.</p></div>
+    <div class="proof"><span class="plabel">Proof</span>
+      <div class="thumbs"><a href="work/castle-defender.html"><img src="assets/img/thumbs/castle-defender-1.jpg" alt="Castle Defender" loading="lazy"></a><a href="work/sensory-box.html"><img src="assets/img/thumbs/sensory-1.jpg" alt="Sensory Box" loading="lazy"></a><a href="work/filo.html"><img src="assets/img/thumbs/filo-1.jpg" alt="FILO" loading="lazy"></a></div>
+      <span class="pnames">Castle Defender · Sensory Box · FILO</span></div>
+  </article>
 
+  <article class="chap reveal">
+    <span class="cnum">02</span>
+    <div class="ctext"><h3>Then I wanted to know why things work</h3>
+      <p>Making was not enough; I wanted the method. I moved to Germany for an <strong>M.Sc. in Human-Computer Interaction at Universität Siegen</strong>, 2017 to 2020, and worked there as a UX research assistant, running usability sessions on data-heavy tools. Siegen sent me to Waseda University in Tokyo: a robotic hand built to play the saxophone, and a robot for cultural identity. My thesis rebuilt a demolished Palestinian village in VR and was <strong>published at ACM in 2025</strong>.</p></div>
+    <div class="proof"><span class="plabel">Proof</span>
+      <div class="thumbs two"><a href="work/glimpses-from-palestine.html"><img src="assets/img/thumbs/glimpses-2.jpg" alt="Glimpses from Palestine" loading="lazy"></a><a href="work/religious-robot.html"><img src="assets/img/thumbs/robot-collage.jpg" alt="Religious robot" loading="lazy"></a></div>
+      <span class="pnames">Glimpses from Palestine · Religious Robot</span></div>
+  </article>
+
+  <article class="chap reveal">
+    <span class="cnum">03</span>
+    <div class="ctext"><h3>Then I shipped</h3>
+      <p>At <strong>Clove Digital</strong>, 2022 to 2024, I owned end-to-end design for Amazon-seller tooling. The Advertising Manager and Inventory tools had grown cluttered, so I went back to how sellers actually decide: contextual inquiry, interviews, IA, a modular widget-driven dashboard, and a design system that cut new-feature design time by about a third. <strong>Usability tests with 8 sellers: key tasks about 40% faster. Shipped in 2023.</strong></p></div>
+    <div class="proof"><span class="plabel">Proof</span>
+      <div class="thumbs two"><a href="work/clove.html"><img src="assets/img/thumbs/clove-hero.jpg" alt="Clove" loading="lazy"></a><a href="work/modeling-ui.html"><img src="assets/img/thumbs/modeling-hero.jpg" alt="3D Modeling UI" loading="lazy"></a></div>
+      <span class="pnames">Clove · 3D Modeling UI</span></div>
+  </article>
+
+  <article class="chap reveal">
+    <span class="cnum">04</span>
+    <div class="ctext"><h3>Then I founded something</h3>
+      <p><strong>Novaid</strong> began as a HoloLens research project: first aid instructions in a bystander’s field of view, hands-free, while an AI reads the patient and a dispatcher watches through the same camera. I sat in an emergency dispatch control room to understand the other end of the call. In 2023 it became a company, incubated at Qatar Science &amp; Technology Park in Doha. I co-founded it and lead product and design. <strong>HoloLens test with 6 participants: 6 of 6 completed CPR guidance without hesitation, about 30% faster.</strong> The iOS MVP is built, not yet launched to customers.</p></div>
+    <div class="proof"><span class="plabel">Proof</span>
+      <div class="thumbs one"><a href="work/novaid.html"><img src="assets/img/thumbs/novaid-hero.jpg" alt="Novaid" loading="lazy"></a></div>
+      <span class="pnames">Novaid</span></div>
+  </article>
+
+  <article class="chap reveal">
+    <span class="cnum">05</span>
+    <div class="ctext"><h3>And I still teach the way I learned</h3>
+      <p>I run design thinking programs, including an 18-hour intensive for Arab women entrepreneurs, workshops on UX and AI and on Arduino, and I mentored 10 emerging designers at the Jerusalem High Tech Foundry. I have been part of the <strong>Global Innovation Gathering</strong> since its early days, designing workshops for Maker Faires and re:publica. I write about AR, Apple Vision and AI in design on Medium.</p></div>
+    <div class="proof"><span class="plabel">Proof</span>
+      <div class="thumbs one"><a href="#writing"><img src="assets/img/thumbs/workshop-1.jpg" alt="Workshop" loading="lazy"></a></div>
+      <span class="pnames">Workshops · Medium</span></div>
+  </article>
+
+  <ul class="stats reveal" aria-label="Numbers">
+    <li><b>10</b><span>years designing products</span></li>
+    <li><b>15</b><span>case studies on this site</span></li>
+    <li><b>1</b><span>peer-reviewed paper, ACM 2025</span></li>
+    <li><b>40%</b><span>faster key tasks, Clove</span></li>
+    <li><b>6 / 6</b><span>completed CPR guidance, Novaid</span></li>
+  </ul>
+</section>
+
+<!-- ============ WORK (light band) ============ -->
+<section class="section band-light" id="work">
+  <div class="sec-head reveal"><span class="num">Selected work</span><h2>Three case studies</h2></div>
   <div class="feat-grid">
     <a class="feat-card reveal" href="work/novaid.html">
       <figure class="feat-media"><img src="assets/img/thumbs/novaid-hero.jpg" decoding="async" alt="Novaid" loading="lazy"></figure>
@@ -95,6 +134,7 @@
   </div>
 
   <div class="archive-head more-head reveal"><span class="arch-title">More work</span><span class="arch-count">11</span></div>
+
   <div class="proj-grid compact">
     <a class="proj-card reveal" href="work/glimpses-from-palestine.html">
       <figure class="proj-media"><img src="assets/img/thumbs/glimpses-2.jpg" decoding="async" alt="Glimpses from Palestine in VR" loading="lazy"></figure>
@@ -209,46 +249,10 @@
   </div>
 </section>
 
-<!-- ============ ABOUT ============ -->
-<section class="section" id="about">
-  <div class="section-head reveal">
-    <h2>Maker <em>first,</em> designer always</h2>
-    <span class="section-index">About</span>
-  </div>
-
-  <div class="about-grid">
-    <div class="about-copy reveal">
-      <p>I run product and design at <em>Novaid</em>, a company I co-founded to put first aid guidance
-        in a bystander’s field of view, hands-free. I do the research, design the AR interaction, and
-        build the prototypes in code before anything reaches Figma.</p>
-      <p>Before that: a decade of product work across enterprise dashboards, conversational UI, VR
-        research and physical products, plus an <em>M.Sc. in Human-Computer Interaction</em> from the
-        University of Siegen and a paper at ACM.</p>
-      <p>I founded <em>Vecbox</em>, the first hackerspace in Palestine, and I still teach the way I
-        learned there: by making things.</p>
-    </div>
-    <figure class="about-aside reveal">
-      <img src="assets/img/thumbs/portrait.jpg" decoding="async" alt="Portrait of Samer Shawar">
-      <figcaption>Samer Shawar: designer, maker, facilitator</figcaption>
-      <ul class="about-facts">
-        <li><span class="k">Now</span><span>Co-founder, product &amp; design lead, Novaid (QSTP, Doha)</span></li>
-        <li><span class="k">Degree</span><span>M.Sc. Human-Computer Interaction, Universität Siegen</span></li>
-        <li><span class="k">Published</span><span>ACM, Glimpses from Palestine (2025)</span></li>
-        <li><span class="k">Founded</span><span>Vecbox, first hackerspace in Palestine</span></li>
-        <li><span class="k">Teaches</span><span>Design thinking (AWE, 18-hour program for Arab women entrepreneurs) · UX &amp; AI · Arduino and physical computing</span></li>
-        <li><span class="k">Research</span><span>Siegen × Waseda joint project on robots for cultural identity; master thesis published at ACM</span></li>
-        <li><span class="k">Community</span><span>Global Innovation Gathering member; workshops at Maker Faires and re:publica</span></li>
-      </ul>
-    </figure>
-  </div>
-</section>
-
-<!-- ============ TESTIMONIALS ============ -->
+<!-- ============ WORDS ============ -->
 <section class="section" id="words">
-  <div class="section-head reveal">
-    <h2>Kind <em>words</em></h2>
-    <span class="section-index">Collaborators · Clients · Community</span>
-  </div>
+  <div class="sec-head reveal"><span class="num">Kind words</span><h2>Collaborators, clients, community</h2></div>
+
 
   <div class="quote-grid reveal">
     <div class="quote-cell">
@@ -281,70 +285,10 @@
   </p>
 </section>
 
-<!-- ============ SKILLS ============ -->
-<section class="section" id="skills">
-  <div class="section-head reveal">
-    <h2>Skills, with <em>receipts</em></h2>
-    <span class="section-index">Every skill links to the work that proves it</span>
-  </div>
+<!-- ============ WRITING ============ -->
+<section class="section" id="writing">
+  <div class="sec-head reveal"><span class="num">Writing</span><h2>Paper and articles</h2></div>
 
-  <div class="tech-grid reveal">
-    <div class="tech-cell">
-      <h3>Research & Strategy</h3>
-      <ul class="skill-list">
-        <li><a href="work/clove.html"><span>Contextual inquiry</span><span class="proof">Clove →</span></a></li>
-        <li><a href="work/clove.html"><span>Eye-tracking studies</span><span class="proof">Clove →</span></a></li>
-        <li><a href="work/novaid.html"><span>Usability testing</span><span class="proof">Novaid →</span></a></li>
-        <li><a href="work/modeling-ui.html"><span>Personas & empathy maps</span><span class="proof">3D UI →</span></a></li>
-        <li><a href="work/religious-robot.html"><span>Qualitative analysis</span><span class="proof">Robot →</span></a></li>
-        <li><a href="#about"><span>Design thinking facilitation</span><span class="proof">Teaching →</span></a></li>
-      </ul>
-    </div>
-    <div class="tech-cell">
-      <h3>Interaction & Interface</h3>
-      <ul class="skill-list">
-        <li><a href="work/lemonada.html"><span>End-to-end product design</span><span class="proof">Lemonada →</span></a></li>
-        <li><a href="work/lemonada.html"><span>Information architecture</span><span class="proof">Lemonada →</span></a></li>
-        <li><a href="work/clove.html"><span>Data-dense dashboards</span><span class="proof">Clove →</span></a></li>
-        <li><a href="work/athena.html"><span>Conversational UI</span><span class="proof">Athena →</span></a></li>
-        <li><a href="work/shared-canvas.html"><span>Motion & micro-interaction</span><span class="proof">Canvas →</span></a></li>
-        <li><a href="work/lemonada.html"><span>Gamification design</span><span class="proof">Lemonada →</span></a></li>
-      </ul>
-    </div>
-    <div class="tech-cell">
-      <h3>Emerging Technology</h3>
-      <ul class="skill-list">
-        <li><a href="work/novaid.html"><span>AR interface design</span><span class="proof">Novaid →</span></a></li>
-        <li><a href="work/glimpses-from-palestine.html"><span>VR experience design</span><span class="proof">Glimpses →</span></a></li>
-        <li><a href="work/babylon.html"><span>Wearable UX</span><span class="proof">Babylon →</span></a></li>
-        <li><a href="work/castle-defender.html"><span>Projection & body tracking</span><span class="proof">Castle →</span></a></li>
-        <li><a href="work/novaid.html"><span>Designing AI products</span><span class="proof">Novaid →</span></a></li>
-        <li><a href="work/novaid.html#build"><span>Prototyping with LLMs & code</span><span class="proof">Novaid →</span></a></li>
-        <li><a href="#insights"><span>Writing about it all</span><span class="proof">Insights →</span></a></li>
-      </ul>
-    </div>
-    <div class="tech-cell">
-      <h3>Make & Build</h3>
-      <ul class="skill-list">
-        <li><a href="work/sensory-box.html"><span>3D modeling for production</span><span class="proof">Sensory →</span></a></li>
-        <li><a href="work/filo.html"><span>Digital fabrication</span><span class="proof">FILO →</span></a></li>
-        <li><a href="work/religious-robot.html"><span>Robotics interaction</span><span class="proof">Robot →</span></a></li>
-        <li><a href="work/castle-defender.html"><span>Creative coding</span><span class="proof">Castle →</span></a></li>
-        <li><a href="work/novaid.html"><span>Rapid AR/VR prototyping</span><span class="proof">Novaid →</span></a></li>
-        <li><a href="#about"><span>Physical computing</span><span class="proof">Teaching →</span></a></li>
-      </ul>
-    </div>
-  </div>
-  <p class="tech-foot reveal">Daily tools: Figma, Claude Code, Swift / SwiftUI, Unity, Fusion 360,
-    Arduino. The toolkit follows the problem.</p>
-</section>
-
-<!-- ============ INSIGHTS & PUBLICATIONS ============ -->
-<section class="section" id="insights">
-  <div class="section-head reveal">
-    <h2>Insights & <em>publications</em></h2>
-    <span class="section-index">Peer-reviewed research · Design writing</span>
-  </div>
 
   <a class="paper-card reveal" href="https://dl.acm.org/doi/10.1145/3742800.3742850" target="_blank" rel="noopener noreferrer">
     <span class="ptag">ACM · Peer-reviewed publication</span>
@@ -383,14 +327,17 @@
 
 <!-- ============ CONTACT ============ -->
 <section class="section contact" id="contact">
-  <span class="kicker reveal">Let’s build the next case study</span>
-  <a class="big-mail reveal" href="mailto:samer.shawar@gmail.com">samer.shawar@gmail.com</a>
-  <p class="contact-cv reveal"><a href="assets/samer-shawar-cv.pdf?v=2">Download CV ↓</a></p>
-  <p class="contact-note reveal">
-    I’m open to senior and lead product design roles, remote or in the Gulf, and to the occasional
-    good conversation about where HCI is going.</p>
+  <div class="cta-band reveal">
+    <div class="cta-txt">
+      <span class="num">Let’s talk</span>
+      <h2>Open to senior product design roles</h2>
+      <p>Remote or in the Gulf. The fastest way to reach me is email.</p>
+      <div class="btns"><a class="btn fill" href="mailto:samer.shawar@gmail.com">samer.shawar@gmail.com</a><a class="btn ghost" href="https://www.linkedin.com/in/samersh/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="btn ghost" href="assets/samer-shawar-cv.pdf?v=2">CV</a></div>
+    </div>
+    <div class="cta-img" aria-hidden="true"><img src="assets/img/portrait.jpg" alt="" loading="lazy"></div>
+  </div>
   <div class="contact-foot">
-    <span class="sig reveal"><img src="assets/img/signature.png" alt="Samer Shawar signature" class="sig-ink"></span>
+    <span class="sig"><img src="assets/img/signature.png" alt="Samer Shawar signature" class="sig-ink"></span>
     <p class="colophon">
       <a href="https://www.linkedin.com/in/samersh/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a> ·
       <a href="https://medium.com/design-bootcamp/beyond-the-hype-how-ai-is-reshaping-ux-design-in-2025-017189166021" target="_blank" rel="noopener noreferrer">Medium ↗</a> ·
@@ -402,6 +349,6 @@
 
 </main>
 
-<script src="js/main.js?v=g1"></script>
+<script src="js/main.js?v=g2"></script>
 </body>
 </html>

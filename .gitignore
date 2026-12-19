@@ -5,3 +5,4 @@ node_modules/
 # local agent skills, never deploy
 .claude/skills/
 .taste-skill/
+drafts/
