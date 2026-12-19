@@ -154,6 +154,24 @@
     sections.forEach(function (s) { secIO.observe(s.sec); });
   }
 
+  /* ---- story: pinned photo follows the chapter ---- */
+  var pin = document.querySelector(".pin");
+  var chaps = document.querySelectorAll(".chap[data-i]");
+  if (pin && chaps.length && "IntersectionObserver" in window) {
+    var pinImgs = pin.querySelectorAll("img[data-i]"), cap = pin.querySelector(".cap");
+    pin.parentElement.classList.add("live"); chaps[0].classList.add("active");
+    var chapIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var i = e.target.getAttribute("data-i");
+        chaps.forEach(function (c) { c.classList.toggle("active", c === e.target); });
+        pinImgs.forEach(function (m) { m.classList.toggle("on", m.getAttribute("data-i") === i); });
+        var alt = e.target.querySelector(".chap-img figcaption"); if (cap && alt) cap.textContent = alt.textContent;
+      });
+    }, { rootMargin: "-42% 0px -42% 0px", threshold: 0 });
+    chaps.forEach(function (c) { chapIO.observe(c); });
+  }
+
   /* ---- footer year ---- */
   document.querySelectorAll("[data-year]").forEach(function (el) {
     el.textContent = new Date().getFullYear();

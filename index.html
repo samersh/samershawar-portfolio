@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=11">
+<link rel="stylesheet" href="css/site.css?v=12">
 </head>
 <body class="home">
 
@@ -39,52 +39,73 @@
 <!-- ============ STORY ============ -->
 <section class="section story" id="story">
   <div class="sec-head reveal"><span class="num">01 – 05</span><h2 data-ghost="How I got here">How I got here</h2></div>
-
-  <article class="chap reveal">
+  <div class="scrolly">
+  <div class="steps">
+  <article class="chap reveal" data-i="0">
     <span class="cnum">01</span>
-    <div class="ctext"><h3>It started with a hackerspace</h3>
-      <p>I learned design by making things people could hold. In Palestine I founded <strong>Vecbox</strong>, the first hackerspace in the country, so that a community could build its own technology. New Media at Musrara Art School in Jerusalem, 2012 to 2015: Arduino, projection, 3D printing. The toolkit I still reach for when a problem is physical.</p></div>
-    <div class="proof"><span class="plabel">Proof</span>
-      <div class="thumbs"><a href="work/castle-defender.html"><img src="assets/img/thumbs/castle-defender-1.jpg" alt="Castle Defender" loading="lazy"></a><a href="work/sensory-box.html"><img src="assets/img/thumbs/sensory-1.jpg" alt="Sensory Box" loading="lazy"></a><a href="work/filo.html"><img src="assets/img/thumbs/filo-1.jpg" alt="FILO" loading="lazy"></a></div>
-      <span class="pnames">Castle Defender · Sensory Box · FILO</span></div>
+    <div class="ctext">
+      <figure class="chap-img"><img src="assets/img/story/vecbox-easylimb.jpg" alt="EasyLimb, a printed prosthetic hand, at Vecbox" loading="lazy"><figcaption>EasyLimb, a printed prosthetic hand, at Vecbox</figcaption></figure>
+      <div class="cfig">1st<small>hackerspace in Palestine</small></div>
+      <h3>It started with a hackerspace</h3>
+      <p>I learned design by making things people could hold. In Palestine I founded <strong>Vecbox</strong>, the first hackerspace in the country, so that a community could build its own technology. New Media at Musrara Art School in Jerusalem, 2012 to 2015: Arduino, projection, 3D printing. The toolkit I still reach for when a problem is physical.</p>
+      <div class="strip"><figure><img src="assets/img/story/vecbox-makerfaire.jpg" alt="Soldering workshop at a Maker Faire" title="Soldering workshop at a Maker Faire" loading="lazy"></figure><figure><img src="assets/img/story/vecbox-machine.jpg" alt="A machine built at Vecbox" title="A machine built at Vecbox" loading="lazy"></figure><figure><img src="assets/img/story/vecbox-kit.jpg" alt="Electronics kit" title="Electronics kit" loading="lazy"></figure></div>
+      <p class="pnames"><span class="plabel">Proof</span><a href="work/castle-defender.html">Castle Defender</a> · <a href="work/sensory-box.html">Sensory Box</a> · <a href="work/filo.html">FILO</a></p>
+    </div>
   </article>
-
-  <article class="chap reveal">
+  <article class="chap reveal" data-i="1">
     <span class="cnum">02</span>
-    <div class="ctext"><h3>Then I wanted to know why things work</h3>
-      <p>Making was not enough; I wanted the method. I moved to Germany for an <strong>M.Sc. in Human-Computer Interaction at Universität Siegen</strong>, 2017 to 2020, and worked there as a UX research assistant, running usability sessions on data-heavy tools. Siegen sent me to Waseda University in Tokyo: a robotic hand built to play the saxophone, and a robot for cultural identity. My thesis rebuilt a demolished Palestinian village in VR and was <strong>published at ACM in 2025</strong>.</p></div>
-    <div class="proof"><span class="plabel">Proof</span>
-      <div class="thumbs two"><a href="work/glimpses-from-palestine.html"><img src="assets/img/thumbs/glimpses-2.jpg" alt="Glimpses from Palestine" loading="lazy"></a><a href="work/religious-robot.html"><img src="assets/img/thumbs/robot-collage.jpg" alt="Religious robot" loading="lazy"></a></div>
-      <span class="pnames">Glimpses from Palestine · Religious Robot</span></div>
+    <div class="ctext">
+      <figure class="chap-img"><img src="assets/img/story/waseda-denso-hand.jpg" alt="The hand I printed, mounted on a Denso arm at Waseda" loading="lazy"><figcaption>The hand I printed, mounted on a Denso arm at Waseda</figcaption></figure>
+      <div class="cfig">ACM 2025<small>peer-reviewed paper</small></div>
+      <h3>Then I wanted to know why things work</h3>
+      <p>Making was not enough; I wanted the method. I moved to Germany for an <strong>M.Sc. in Human-Computer Interaction at Universität Siegen</strong>, 2017 to 2020, and worked there as a UX research assistant, running usability sessions on data-heavy tools. Siegen sent me to Waseda University in Tokyo: a robotic hand built to play the saxophone, and a robot for cultural identity. My thesis rebuilt a demolished Palestinian village in VR and was <strong>published at ACM in 2025</strong>.</p>
+      <div class="strip"><figure><img src="assets/img/story/waseda-okuma.jpg" alt="Waseda University, Tokyo" title="Waseda University, Tokyo" loading="lazy"></figure><figure><img src="assets/img/story/robot-hand-1.jpg" alt="Resin print of the hand" title="Resin print of the hand" loading="lazy"></figure><figure><img src="assets/img/story/siegen-pepper.jpg" alt="Programming Pepper in Siegen" title="Programming Pepper in Siegen" loading="lazy"></figure></div>
+      <p class="pnames"><span class="plabel">Proof</span><a href="work/glimpses-from-palestine.html">Glimpses from Palestine</a> · <a href="work/religious-robot.html">Religious Robot</a></p>
+    </div>
   </article>
-
-  <article class="chap reveal">
+  <article class="chap reveal" data-i="2">
     <span class="cnum">03</span>
-    <div class="ctext"><h3>Then I shipped</h3>
-      <p>At <strong>Clove Digital</strong>, 2022 to 2024, I owned end-to-end design for Amazon-seller tooling. The Advertising Manager and Inventory tools had grown cluttered, so I went back to how sellers actually decide: contextual inquiry, interviews, IA, a modular widget-driven dashboard, and a design system that cut new-feature design time by about a third. <strong>Usability tests with 8 sellers: key tasks about 40% faster. Shipped in 2023.</strong></p></div>
-    <div class="proof"><span class="plabel">Proof</span>
-      <div class="thumbs two"><a href="work/clove.html"><img src="assets/img/thumbs/clove-hero.jpg" alt="Clove" loading="lazy"></a><a href="work/modeling-ui.html"><img src="assets/img/thumbs/modeling-hero.jpg" alt="3D Modeling UI" loading="lazy"></a></div>
-      <span class="pnames">Clove · 3D Modeling UI</span></div>
+    <div class="ctext">
+      <figure class="chap-img"><img src="assets/img/clove-hero.jpg" alt="Clove Advertising Manager, shipped 2023" loading="lazy"><figcaption>Clove Advertising Manager, shipped 2023</figcaption></figure>
+      <div class="cfig">40%<small>faster key tasks, 8 sellers</small></div>
+      <h3>Then I shipped</h3>
+      <p>At <strong>Clove Digital</strong>, 2022 to 2024, I owned end-to-end design for Amazon-seller tooling. The Advertising Manager and Inventory tools had grown cluttered, so I went back to how sellers actually decide: contextual inquiry, interviews, IA, a modular widget-driven dashboard, and a design system that cut new-feature design time by about a third. <strong>Usability tests with 8 sellers: key tasks about 40% faster. Shipped in 2023.</strong></p>
+      <div class="strip"><figure><img src="assets/img/clove-affinity-live.jpg" alt="Affinity mapping with the team" title="Affinity mapping with the team" loading="lazy"></figure><figure><img src="assets/img/clove-heatmap.jpg" alt="Eye-tracking heatmap" title="Eye-tracking heatmap" loading="lazy"></figure><figure><img src="assets/img/clove-wire-1.jpg" alt="Wireframes" title="Wireframes" loading="lazy"></figure></div>
+      <p class="pnames"><span class="plabel">Proof</span><a href="work/clove.html">Clove</a> · <a href="work/modeling-ui.html">3D Modeling UI</a></p>
+    </div>
   </article>
-
-  <article class="chap reveal">
+  <article class="chap reveal" data-i="3">
     <span class="cnum">04</span>
-    <div class="ctext"><h3>Then I founded something</h3>
-      <p><strong>Novaid</strong> began as a HoloLens research project: first aid instructions in a bystander’s field of view, hands-free, while an AI reads the patient and a dispatcher watches through the same camera. I sat in an emergency dispatch control room to understand the other end of the call. In 2023 it became a company, incubated at Qatar Science &amp; Technology Park in Doha. I co-founded it and lead product and design. <strong>HoloLens test with 6 participants: 6 of 6 completed CPR guidance without hesitation, about 30% faster.</strong> The iOS MVP is built, not yet launched to customers.</p></div>
-    <div class="proof"><span class="plabel">Proof</span>
-      <div class="thumbs one"><a href="work/novaid.html"><img src="assets/img/thumbs/novaid-hero.jpg" alt="Novaid" loading="lazy"></a></div>
-      <span class="pnames">Novaid</span></div>
+    <div class="ctext">
+      <figure class="chap-img"><img src="assets/img/story/siegen-hololens.jpg" alt="HoloLens research in Siegen, where Novaid began" loading="lazy"><figcaption>HoloLens research in Siegen, where Novaid began</figcaption></figure>
+      <div class="cfig">6 / 6<small>completed CPR guidance</small></div>
+      <h3>Then I founded something</h3>
+      <p><strong>Novaid</strong> began as a HoloLens research project: first aid instructions in a bystander’s field of view, hands-free, while an AI reads the patient and a dispatcher watches through the same camera. I sat in an emergency dispatch control room to understand the other end of the call. In 2023 it became a company, incubated at Qatar Science &amp; Technology Park in Doha. I co-founded it and lead product and design. <strong>HoloLens test with 6 participants: 6 of 6 completed CPR guidance without hesitation, about 30% faster.</strong> The iOS MVP is built, not yet launched to customers.</p>
+      <div class="strip"><figure><img src="assets/img/novaid-1.jpg" alt="Dispatch control room" title="Dispatch control room" loading="lazy"></figure><figure><img src="assets/img/novaid-2.jpg" alt="CPR guidance test" title="CPR guidance test" loading="lazy"></figure><figure><img src="assets/img/novaid-hero.jpg" alt="Novaid" title="Novaid" loading="lazy"></figure></div>
+      <p class="pnames"><span class="plabel">Proof</span><a href="work/novaid.html">Novaid</a></p>
+    </div>
   </article>
-
-  <article class="chap reveal">
+  <article class="chap reveal" data-i="4">
     <span class="cnum">05</span>
-    <div class="ctext"><h3>And I still teach the way I learned</h3>
-      <p>I run design thinking programs, including an 18-hour intensive for Arab women entrepreneurs, workshops on UX and AI and on Arduino, and I mentored 10 emerging designers at the Jerusalem High Tech Foundry. I have been part of the <strong>Global Innovation Gathering</strong> since its early days, designing workshops for Maker Faires and re:publica. I write about AR, Apple Vision and AI in design on Medium.</p></div>
-    <div class="proof"><span class="plabel">Proof</span>
-      <div class="thumbs one"><a href="#writing"><img src="assets/img/thumbs/workshop-1.jpg" alt="Workshop" loading="lazy"></a></div>
-      <span class="pnames">Workshops · Medium</span></div>
+    <div class="ctext">
+      <figure class="chap-img"><img src="assets/img/story/siegen-fablab-1.jpg" alt="Workshop at the Fab Lab, Siegen" loading="lazy"><figcaption>Workshop at the Fab Lab, Siegen</figcaption></figure>
+      <div class="cfig">10<small>designers mentored</small></div>
+      <h3>And I still teach the way I learned</h3>
+      <p>I run design thinking programs, including an 18-hour intensive for Arab women entrepreneurs, workshops on UX and AI and on Arduino, and I mentored 10 emerging designers at the Jerusalem High Tech Foundry. I have been part of the <strong>Global Innovation Gathering</strong> since its early days, designing workshops for Maker Faires and re:publica. I write about AR, Apple Vision and AI in design on Medium.</p>
+      <div class="strip"><figure><img src="assets/img/story/siegen-fablab-2.jpg" alt="Fab Lab session" title="Fab Lab session" loading="lazy"></figure><figure><img src="assets/img/workshop-2.jpg" alt="Workshop" title="Workshop" loading="lazy"></figure><figure><img src="assets/img/workshop-3.jpg" alt="Workshop" title="Workshop" loading="lazy"></figure></div>
+      <p class="pnames"><span class="plabel">Proof</span><a href="#writing">Articles on Medium</a></p>
+    </div>
   </article>
-
+  </div>
+  <div class="pin" aria-hidden="true">
+    <img data-i="0" class="on" src="assets/img/story/vecbox-easylimb.jpg" alt="" loading="eager" fetchpriority="low">
+    <img data-i="1" src="assets/img/story/waseda-denso-hand.jpg" alt="" loading="lazy">
+    <img data-i="2" src="assets/img/clove-hero.jpg" alt="" loading="lazy">
+    <img data-i="3" src="assets/img/story/siegen-hololens.jpg" alt="" loading="lazy">
+    <img data-i="4" src="assets/img/story/siegen-fablab-1.jpg" alt="" loading="lazy">
+    <span class="cap">EasyLimb, a printed prosthetic hand, at Vecbox</span>
+  </div>
+  </div>
   <ul class="stats reveal" aria-label="Numbers">
     <li><b>10</b><span>years designing products</span></li>
     <li><b>15</b><span>case studies on this site</span></li>
@@ -349,6 +370,6 @@
 
 </main>
 
-<script src="js/main.js?v=g2"></script>
+<script src="js/main.js?v=g3"></script>
 </body>
 </html>
