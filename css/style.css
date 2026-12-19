@@ -1986,3 +1986,7 @@ body.cursor-on a, body.cursor-on button, body.cursor-on [role="button"], body.cu
 /* no caption below the 12px floor */
 figcaption { font-size: max(0.75rem, 1em); }
 .case-figure figcaption, .case-grid-2 figcaption, .process-gallery figcaption, .about-aside figcaption, .case-video figcaption { font-size: 0.78rem; }
+/* taste-skill reflow fix: proof bar must wrap at 320px and at 200% text size */
+.proof-bar li { white-space: normal; }
+/* long single words (e.g. "publications") must break rather than overflow at 320px / 200% text */
+.section-head h2, .case-hero h1, .feat-title, .proj-title { overflow-wrap: anywhere; }

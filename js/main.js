@@ -28,6 +28,22 @@
     });
   }
 
+  /* ---- hero video: load the 2.7 MB loop only where it earns its weight ---- */
+  if (heroVideo) {
+    var src = heroVideo.querySelector("source[data-src]");
+    var conn = navigator.connection || {};
+    var wide = window.matchMedia("(min-width: 700px)").matches;
+    var okToLoad = src && wide && !reduced && !conn.saveData;
+    if (okToLoad) {
+      src.setAttribute("src", src.getAttribute("data-src"));
+      heroVideo.load();
+      var p = heroVideo.play();
+      if (p && p.catch) p.catch(function () { /* poster stays; user can press Play */ });
+    } else if (pauseBtn) {
+      pauseBtn.hidden = true;       /* nothing to pause: poster only */
+    }
+  }
+
   /* ---- scroll reveals ---- */
   var revealables = document.querySelectorAll(".reveal, .reveal-line");
   if ("IntersectionObserver" in window && !reduced) {
