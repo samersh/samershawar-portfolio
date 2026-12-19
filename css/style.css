@@ -229,7 +229,7 @@ a:focus-visible, button:focus-visible {
 
 .nav-links a {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   position: relative;
@@ -254,7 +254,7 @@ a:focus-visible, button:focus-visible {
 .nav-status {
   display: none;
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--ink-soft);
@@ -521,7 +521,7 @@ body.fx-on .hero .reveal-line > span {
 .work-row .tags { --c: 164, 176, 194; }      /* default hue, overridden per category */
 .work-row .tag {
   font-family: var(--font-mono);
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   white-space: nowrap;
@@ -653,7 +653,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
 
 .process-step li {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.04em;
   color: var(--ink-soft);
   padding: 0.32em 0;
@@ -777,7 +777,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
 .quote-cell cite .who {
   display: block;
   font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -786,7 +786,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
 .quote-cell cite .what {
   display: block;
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   letter-spacing: 0.06em;
   color: var(--ink-faint);
   margin-top: 0.3rem;
@@ -799,7 +799,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
   gap: 0.6rem 2.2rem;
   align-items: baseline;
   font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--ink-soft);
@@ -828,7 +828,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
 
 .tech-cell h3 {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -863,7 +863,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
 
 .skill-list .proof {
   font-family: var(--font-mono);
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--ink-faint);
@@ -877,7 +877,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
 .tech-foot {
   margin-top: 1.5rem;
   font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   color: var(--ink-faint);
   letter-spacing: 0.05em;
   max-width: 50rem;
@@ -907,7 +907,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
 
 .acad-item .where {
   font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--ink-faint);
@@ -930,7 +930,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
 
 .acad-item .link {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--signal);
@@ -992,7 +992,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
 
 .contact-foot .colophon {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   color: var(--ink-faint);
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -1010,7 +1010,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
 
 .case-hero .crumbs {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--ink-faint);
@@ -1057,7 +1057,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
 
 .case-meta dt {
   font-family: var(--font-mono);
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--ink-faint);
@@ -1133,7 +1133,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
 
 .case-section > .label {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--ink-faint);
@@ -1219,7 +1219,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
   margin-top: 1.2rem;
   font-family: var(--font-mono);
   font-style: normal;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--ink-faint);
@@ -1264,7 +1264,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
 
 .case-next .mono-label {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--ink-faint);
@@ -1300,7 +1300,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
   gap: 1rem;
   flex-wrap: wrap;
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--ink-faint);
@@ -1355,7 +1355,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
 
 .paper-card .ptag {
   font-family: var(--font-mono);
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--signal);
@@ -1374,7 +1374,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
 
 .paper-card .authors {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.05em;
   color: var(--signal);
   margin-bottom: 1rem;
@@ -1384,7 +1384,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
 
 .paper-card .read {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--signal);
@@ -1412,7 +1412,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
 
 .article-card .meta {
   font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--ink-faint);
@@ -1431,7 +1431,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
 
 .article-card .meta2 {
   font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   letter-spacing: 0.06em;
   color: var(--ink-faint);
 }
@@ -1454,7 +1454,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
 
 .workshop-feature .ptag {
   font-family: var(--font-mono);
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--signal);
@@ -1491,7 +1491,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
 
 .workshop-card .wtag {
   font-family: var(--font-mono);
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--signal);
@@ -1540,7 +1540,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
 .case-grid-2.stage figcaption { display: flex; gap: 0.7em; align-items: baseline; flex-wrap: wrap; }
 .stage-tag {
   font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -1591,7 +1591,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
 }
 .process-gallery figcaption {
   font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   letter-spacing: 0.06em;
   color: var(--ink-faint);
   padding: 0.5rem 0 0.2rem;
@@ -1641,7 +1641,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
   align-items: center;
   gap: 0.6em;
   font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--ink);
@@ -1658,7 +1658,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
 .hero-actions { display: flex; align-items: center; gap: 1.4rem; flex-wrap: wrap; }
 .hero-link {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--ink-soft);
@@ -1714,7 +1714,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
 .archive summary:hover { color: var(--ink); }
 .archive summary:hover::after { color: var(--signal); }
 .arch-count {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   color: var(--signal);
   border: 1px solid var(--hairline);
   border-radius: 99px;
@@ -1741,7 +1741,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
 .arch-blurb { font-size: 0.88rem; color: var(--ink-soft); }
 .arch-tag {
   font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--ink-faint);
@@ -1766,7 +1766,7 @@ body.preview-on .work-preview { opacity: 1; transform: scale(1) rotate(0deg); }
 .contact-cv { margin-top: 0.5rem; }
 .contact-cv a {
   font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--ink-soft);
@@ -1854,7 +1854,7 @@ body.cursor-on a, body.cursor-on button, body.cursor-on [role="button"], body.cu
 }
 .hv-portrait figcaption {
   position: absolute; left: 1rem; bottom: 1rem;
-  font-weight: 500; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink);
+  font-weight: 500; font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink);
 }
 @media (max-width: 820px) {
   .hero-v2 { padding-top: 7rem; min-height: 94svh; }
@@ -1907,12 +1907,12 @@ body.cursor-on a, body.cursor-on button, body.cursor-on [role="button"], body.cu
 .proj-card:hover .proj-media img { transform: scale(1.045); filter: brightness(1); }
 .proj-body { padding: 1.35rem 1.45rem 1.55rem; display: flex; flex-direction: column; gap: 0.5rem; flex: 1; }
 .proj-meta { display: flex; align-items: center; gap: 0.9rem; }
-.proj-no { font-weight: 500; font-size: 0.72rem; letter-spacing: 0.1em; color: var(--signal); }
-.proj-cat { font-weight: 500; font-size: 0.67rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-faint); }
+.proj-no { font-weight: 500; font-size: 0.75rem; letter-spacing: 0.1em; color: var(--signal); }
+.proj-cat { font-weight: 500; font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-faint); }
 .proj-title { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.45rem, 2.3vw, 1.95rem); line-height: 1.04; letter-spacing: -0.015em; text-transform: uppercase; transition: color 0.3s; }
 .proj-card:hover .proj-title { color: var(--signal); }
 .proj-desc { font-size: 0.94rem; color: var(--ink-soft); line-height: 1.5; }
-.proj-status { margin-top: auto; padding-top: 0.6rem; font-weight: 500; font-size: 0.67rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-faint); }
+.proj-status { margin-top: auto; padding-top: 0.6rem; font-weight: 500; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-faint); }
 .proj-arrow { position: absolute; top: 0.9rem; right: 1rem; z-index: 2; font-family: var(--font-display); font-size: 1.05rem; color: var(--ink); background: rgba(10,10,11,0.5); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); width: 2rem; height: 2rem; border-radius: 50%; display: flex; align-items: center; justify-content: center; opacity: 0; transform: translateY(-4px); transition: opacity 0.35s var(--ease-out), transform 0.35s var(--ease-out), background 0.3s, color 0.3s; }
 .proj-card:hover .proj-arrow { opacity: 1; transform: none; background: var(--signal); color: #0a0a0b; }
 @media (max-width: 760px) { .proj-grid { grid-template-columns: 1fr; } }
@@ -1944,9 +1944,9 @@ body.cursor-on a, body.cursor-on button, body.cursor-on [role="button"], body.cu
 .feat-card:hover .feat-title { color: var(--signal); }
 .feat-hook { font-size: 0.98rem; color: var(--ink); line-height: 1.5; }
 .feat-row { display: grid; grid-template-columns: 4.2rem 1fr; gap: 0.6rem; align-items: start; padding-top: 0.7rem; border-top: 1px solid var(--hairline); }
-.feat-k { font-weight: 500; font-size: 0.64rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--signal); padding-top: 0.3rem; }
+.feat-k { font-weight: 500; font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--signal); padding-top: 0.3rem; }
 .chips { list-style: none; display: flex; flex-wrap: wrap; gap: 0.35rem; }
-.chips li { font-weight: 500; font-size: 0.66rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-soft); border: 1px solid var(--line-2); border-radius: 2px; padding: 0.3em 0.55em; }
+.chips li { font-weight: 500; font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-soft); border: 1px solid var(--line-2); border-radius: 2px; padding: 0.3em 0.55em; }
 .feat-out { font-size: 0.9rem; color: var(--ink-soft); line-height: 1.5; }
 .feat-cta { margin-top: auto; padding-top: 0.8rem; font-weight: 700; font-size: 0.82rem; color: var(--ink); transition: color 0.3s; }
 .feat-card:hover .feat-cta { color: var(--signal); }
@@ -1960,3 +1960,29 @@ body.cursor-on a, body.cursor-on button, body.cursor-on [role="button"], body.cu
 .proj-grid.compact .proj-desc { font-size: 0.86rem; }
 @media (max-width: 980px) { .proj-grid.compact { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 620px) { .proj-grid.compact { grid-template-columns: 1fr; } }
+
+/* ---- UI/UX Pro Max audit fixes ---- */
+/* WCAG 2.2 target size: small inline links get a ≥24px hit area without changing the look */
+.colophon a, .contact-cv a, .acad-item .link, .paper-card .read, .skill-list a { display: inline-block; padding-block: 0.35em; min-height: 24px; }
+.nav-links a { padding-block: 0.3em; }
+/* quaternary token was 2.4:1; lift to pass 4.5:1 on the page ground */
+:root { --faint: #8a867b; }
+/* hero video pause control */
+.hv-pause {
+  position: absolute; right: var(--gutter); bottom: 1.4rem; z-index: 3;
+  display: inline-flex; align-items: center; gap: 0.5em; min-height: 36px;
+  padding: 0.5em 0.95em; border-radius: 99px; cursor: pointer;
+  background: rgba(10,10,11,0.55); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  border: 1px solid var(--line-2); color: var(--ink-soft);
+  font: 500 0.75rem/1 var(--font-body); letter-spacing: 0.08em; text-transform: uppercase;
+  transition: border-color 0.3s, color 0.3s;
+}
+.hv-pause::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--signal); }
+.hv-pause[aria-pressed="true"]::before { background: var(--ink-faint); }
+.hv-pause:hover { border-color: var(--signal); color: var(--ink); }
+@media (max-width: 820px) { .hv-pause { bottom: 1rem; } }
+/* nav links: guaranteed 24px hit area (WCAG 2.2 target size) */
+.nav-links a { display: inline-block; padding-block: 0.45em; min-height: 24px; line-height: 1.1; }
+/* no caption below the 12px floor */
+figcaption { font-size: max(0.75rem, 1em); }
+.case-figure figcaption, .case-grid-2 figcaption, .process-gallery figcaption, .about-aside figcaption, .case-video figcaption { font-size: 0.78rem; }

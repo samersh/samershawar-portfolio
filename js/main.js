@@ -12,6 +12,22 @@
     });
   }
 
+  /* ---- hero video: user pause/play control ---- */
+  var pauseBtn = document.querySelector(".hv-pause");
+  var heroVideo = document.querySelector(".hv-bg video");
+  if (pauseBtn && heroVideo) {
+    var setPaused = function (paused) {
+      pauseBtn.setAttribute("aria-pressed", paused ? "true" : "false");
+      pauseBtn.setAttribute("aria-label", paused ? "Play background motion" : "Pause background motion");
+      pauseBtn.textContent = paused ? "Play motion" : "Pause motion";
+    };
+    if (reduced) setPaused(true);
+    pauseBtn.addEventListener("click", function () {
+      if (heroVideo.paused) { heroVideo.play(); setPaused(false); }
+      else { heroVideo.pause(); setPaused(true); }
+    });
+  }
+
   /* ---- scroll reveals ---- */
   var revealables = document.querySelectorAll(".reveal, .reveal-line");
   if ("IntersectionObserver" in window && !reduced) {
