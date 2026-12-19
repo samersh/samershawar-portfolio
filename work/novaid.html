@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Novaid · Co-founding an AI-guided AR first aid platform · Samer Shawar</title>
-<meta name="description" content="How I co-founded Novaid and took hands-free first aid guidance from a HoloLens research prototype to a shipped iOS app with live dispatch, AR annotation and camera-based vitals. Case study by Samer Shawar.">
+<meta name="description" content="How I co-founded Novaid and took hands-free first aid guidance from a HoloLens research prototype to a working iOS MVP with live dispatch, AR annotation and camera-based vitals. Case study by Samer Shawar.">
 <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
 <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/style.css?v=fx10">
+<link rel="stylesheet" href="../css/style.css?v=fx24">
 </head>
 <body>
 
@@ -30,15 +30,24 @@
   <p class="dek">Novaid puts first aid instructions in a bystander’s field of view, hands-free, while
     an AI reads the patient and a dispatcher watches through the same camera. It started as a
     HoloLens research project. It is now a company I co-founded, incubated at Qatar Science &amp;
-    Technology Park, with a shipped iOS app and a working end-to-end dispatch loop.</p>
+    Technology Park, with a working iOS MVP and an end-to-end dispatch loop, not yet launched to customers.</p>
 </header>
+<aside class="tldr reveal" aria-label="At a glance">
+  <h2 class="tldr-h">At a glance</h2>
+  <dl>
+    <div><dt>My role</dt><dd>Co-founder. I lead product and design: research, AR interaction design, prototypes in code, and the AI roadmap.</dd></div>
+    <div><dt>Team and timeline</dt><dd>Three co-founders. Research prototype 2022, company founded 2023, incubated at Qatar Science &amp; Technology Park. iOS MVP built, pre-launch.</dd></div>
+    <div><dt>Outcome</dt><dd><strong>HoloLens test with 6 participants: 6 of 6 completed the CPR sequence without hesitation, about 30% faster task completion.</strong></dd></div>
+  </dl>
+</aside>
+
 
 <dl class="case-meta reveal">
-  <div><dt>Role</dt><dd>Co-founder & CEO. I lead product and design: research, AR interaction design, prototypes in code, and the AI roadmap.</dd></div>
+  <div><dt>Role</dt><dd>Co-founder. I lead product and design: research, AR interaction design, prototypes in code, and the AI roadmap. I also run the company day to day.</dd></div>
   <div><dt>Team</dt><dd>Three co-founders: product and design, operations and government relations, and me.</dd></div>
-  <div><dt>Timeline</dt><dd>Research prototype 2022. Now incubated at Qatar Science & Technology Park.</dd></div>
+  <div><dt>Timeline</dt><dd>Research prototype 2022 · company founded 2023 · incubated at Qatar Science &amp; Technology Park · iOS MVP built, pre-launch</dd></div>
   <div><dt>Platform</dt><dd>iOS (Swift, SwiftUI, ARKit, RealityKit), Node/TypeScript backend, LiveKit WebRTC</dd></div>
-  <div><dt>Status</dt><dd>Live MVP, NovaidAssist (iOS)</dd></div>
+  <div><dt>Status</dt><dd>MVP built, NovaidAssist (iOS). Not yet launched to customers.</dd></div>
   <div><dt>Measures</dt><dd>Time to first correct action, AR annotation drift, guidance latency</dd></div>
 </dl>
 
@@ -98,8 +107,8 @@
     <p>We built the first generation in Unity on HoloLens, real AR rather than a video mock-up, so
       testing measured the real thing: overlay legibility during physical effort, instruction
       timing, and whether the guidance cut hesitation.</p>
-    <p>Participants moved through the procedure with the overlay pacing them instead of freezing at
-      step one.</p>
+    <p>Six participants tested it. All six completed the CPR sequence without hesitation, with the
+      overlay pacing them instead of freezing at step one, and finished about 30% faster.</p>
     <p>The quieter lesson: the headset was the least important decision in the project. Nobody carries
       a HoloLens to an accident. If this was going to work, it had to work on the phone already in
       their pocket.</p>
@@ -121,7 +130,7 @@
       for the product: phone-first, Arabic-first, and built to plug into the national dispatch system
       rather than around it.</p>
     <p>My job split three ways: product and design decisions, prototypes in code so the team could
-      test real interactions early, and the pitch and partnership work that keeps a two-year-old
+      test real interactions early, and the pitch and partnership work that keeps a young
       company alive.</p>
   </div>
 </section>
@@ -129,10 +138,10 @@
 <section class="case-section" id="build">
   <span class="label">Build</span>
   <div class="case-body reveal">
-    <h2>What <em>shipped</em></h2>
+    <h2>What’s <em>built</em></h2>
     <p>MVP Phase 1 is NovaidAssist, an iOS app plus the backend that connects a bystander, a
       dispatcher and the patient’s vitals in one call.</p>
-    <p>What’s live:</p>
+    <p>What’s built and working end to end:</p>
     <ul>
       <li><strong>Hands-free guidance in AR</strong>, with 3D instructions anchored to the scene through the phone camera.</li>
       <li><strong>A live video and audio link to a dispatcher</strong> over WebRTC, with geo-dispatch so the nearest responder gets the call.</li>
