@@ -154,22 +154,64 @@
     sections.forEach(function (s) { secIO.observe(s.sec); });
   }
 
-  /* ---- story: pinned photo follows the chapter ---- */
-  var pin = document.querySelector(".pin");
+  /* ---- story: GSAP ScrollTrigger (parallax, reveals, depth on stack) ---- */
   var chaps = document.querySelectorAll(".chap[data-i]");
-  if (pin && chaps.length && "IntersectionObserver" in window) {
-    var pinImgs = pin.querySelectorAll("img[data-i]"), cap = pin.querySelector(".cap");
-    pin.parentElement.classList.add("live"); chaps[0].classList.add("active");
-    var chapIO = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (!e.isIntersecting) return;
-        var i = e.target.getAttribute("data-i");
-        chaps.forEach(function (c) { c.classList.toggle("active", c === e.target); });
-        pinImgs.forEach(function (m) { m.classList.toggle("on", m.getAttribute("data-i") === i); });
-        var alt = e.target.querySelector(".chap-img figcaption"); if (cap && alt) cap.textContent = alt.textContent;
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (chaps.length && window.gsap && window.ScrollTrigger && !reduce) {
+    gsap.registerPlugin(ScrollTrigger);
+    var wide = window.matchMedia("(min-width: 981px)").matches;
+    chaps.forEach(function (c, i) {
+      var img = c.querySelector(".bg img"), inner = c.querySelector(".inner");
+      // slow drift of the photo while the chapter is on screen
+      gsap.fromTo(img, { yPercent: -5, scale: 1.12 }, { yPercent: 5, scale: 1.12, ease: "none",
+        scrollTrigger: { trigger: c, start: "top bottom", end: "bottom top", scrub: true } });
+      // text rises in as the chapter arrives
+      gsap.from(inner.children, { y: 36, autoAlpha: 0, duration: 0.9, stagger: 0.08, ease: "power3.out",
+        scrollTrigger: { trigger: c, start: wide ? "top 55%" : "top 70%", once: true } });
+      // on desktop the next chapter slides over this one: push this one back
+      if (wide && chaps[i + 1]) {
+        gsap.to([inner, c.querySelector(".bgcap")], { autoAlpha: 0, y: -40, ease: "none",
+          scrollTrigger: { trigger: chaps[i + 1], start: "top bottom", end: "top 35%", scrub: true } });
+        gsap.to(img, { scale: 1.22, ease: "none",
+          scrollTrigger: { trigger: chaps[i + 1], start: "top bottom", end: "top top", scrub: true } });
+      }
+    });
+  }
+
+  /* ---- lightbox for story photos ---- */
+  var lb = document.querySelector(".lb");
+  if (lb && typeof lb.showModal === "function") {
+    var lbImg = lb.querySelector("img"), lbCap = lb.querySelector(".lbcap"),
+        lbPrev = lb.querySelector(".lb-prev"), lbNext = lb.querySelector(".lb-next"),
+        group = [], idx = 0;
+    var render = function () {
+      var b = group[idx];
+      lbImg.src = b.getAttribute("data-lb");
+      lbImg.alt = b.getAttribute("data-cap") || "";
+      lbCap.textContent = (b.getAttribute("data-cap") || "") + (group.length > 1 ? "  ·  " + (idx + 1) + " / " + group.length : "");
+      lbPrev.disabled = idx === 0; lbNext.disabled = idx === group.length - 1;
+    };
+    var step = function (d) { var n = idx + d; if (n < 0 || n >= group.length) return; idx = n; render(); };
+    chaps.forEach(function (c) {
+      var btns = [].slice.call(c.querySelectorAll("[data-lb]"));
+      // the caption pill opens the same photo as the first thumbnail; keep one entry per photo
+      var seen = {}, uniq = [];
+      btns.forEach(function (b) { var k = b.getAttribute("data-lb"); if (!seen[k]) { seen[k] = uniq.length; uniq.push(b); } });
+      btns.forEach(function (b) {
+        b.addEventListener("click", function () {
+          group = uniq; idx = seen[b.getAttribute("data-lb")]; render();
+          lb.showModal(); document.documentElement.style.overflow = "hidden";
+        });
       });
-    }, { rootMargin: "-42% 0px -42% 0px", threshold: 0 });
-    chaps.forEach(function (c) { chapIO.observe(c); });
+    });
+    lb.querySelector(".lb-close").addEventListener("click", function () { lb.close(); });
+    lbPrev.addEventListener("click", function () { step(-1); });
+    lbNext.addEventListener("click", function () { step(1); });
+    lb.addEventListener("click", function (e) { if (e.target === lb) lb.close(); });
+    lb.addEventListener("close", function () { document.documentElement.style.overflow = ""; lbImg.src = ""; });
+    lb.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowLeft") step(-1); else if (e.key === "ArrowRight") step(1);
+    });
   }
 
   /* ---- footer year ---- */
