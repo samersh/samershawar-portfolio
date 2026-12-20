@@ -301,13 +301,7 @@ body.home {
   --signal-text: #f0582a;
 }
 body.home ::selection { background: var(--signal); color: #fff; }
-.band-light {
-  --paper: #ffffff; --paper-deep: #f3f3f3; --surf: #f7f7f8;
-  --ink: #0c0c0c; --ink-soft: #4a4a4a; --ink-faint: #6e6e73; --faint: #8a8a8f;
-  --hairline: rgba(12, 12, 12, 0.10); --line-2: rgba(12, 12, 12, 0.18);
-  --signal-text: #bf4318;
-  background: var(--paper); color: var(--ink);
-}
+.work-band { background: var(--paper); color: var(--ink); border-top: 1px solid var(--hairline); }
 body.home .section + .section { border-top: none; }
 body.home .section { padding: clamp(4.5rem, 10vh, 7.5rem) var(--gutter); }
 
@@ -413,9 +407,8 @@ body.home .btn.ghost:hover { border-color: #fff; }
 @media (max-width: 720px) { .lb-prev, .lb-next { top: auto; bottom: 1rem; transform: none; } .lb-prev { left: 1rem; } .lb-next { right: 1rem; } .lb img { max-height: 70vh; } }
 
 /* work band tweaks (light tokens already apply) */
-.band-light .sec-head h2 { color: var(--ink); }
-.band-light .more-head { margin-top: clamp(3.5rem, 8vh, 6rem); }
-.band-light .feat-card { color: var(--ink); }
+.work-band .proj-card { background: var(--paper-deep); }
+.work-band .proj-card:hover { box-shadow: 0 18px 40px -24px rgba(0, 0, 0, 0.8); }
 
 /* words / writing on dark: component tokens handle it; a few nudges */
 body.home .quote-cell { background: var(--paper-deep); }
@@ -435,7 +428,7 @@ body.home .section.contact { background: var(--paper); color: #fff; padding-top:
 .cta-txt p { margin-top: 1rem; color: var(--ink-soft); max-width: 30rem; }
 .cta-txt .btns .btn.fill { overflow-wrap: anywhere; }
 .cta-img { min-height: 320px; position: relative; }
-.cta-img img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; filter: grayscale(0.2); }
+.cta-img img { width: 100%; height: 100%; object-fit: cover; object-position: 70% 50%; filter: grayscale(0.15); }
 .cta-img::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--paper-deep) 0%, rgba(31,31,31,0) 35%); }
 body.home .contact-foot { border-top-color: var(--hairline); margin-top: clamp(2.5rem, 6vh, 4rem); }
 body.home .contact-foot .sig img { filter: invert(1); }
