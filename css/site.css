@@ -301,7 +301,7 @@ body.home {
   --signal-text: #f0582a;
 }
 body.home ::selection { background: var(--signal); color: #fff; }
-.work-band { background: var(--paper); color: var(--ink); border-top: 1px solid var(--hairline); }
+body.home .section.work-band { background: var(--paper); color: var(--ink); border-top: 1px solid var(--hairline); padding-top: clamp(6.5rem, 16vh, 11rem); }
 body.home .section + .section { border-top: none; }
 body.home .section { padding: clamp(4.5rem, 10vh, 7.5rem) var(--gutter); }
 
