@@ -5,20 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Home Gate · Constraint-Driven UX for a BLE Gate Opener · Samer Shawar</title>
 <meta name="description" content="Designing a Bluetooth gate controller for elderly users, working around the physics of a metal gate and the constraints of two mobile ecosystems. Hardware + mobile UX case study by Samer Shawar.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/intertight-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta name="theme-color" content="#161616">
-<link rel="stylesheet" href="../css/site.css?v=16">
+<link rel="stylesheet" href="../css/site.css?v=17">
 </head>
-<body>
+<body class="case">
 
 <nav class="site-nav" aria-label="Main">
   <a class="nav-sig" href="../index.html" aria-label="Samer Shawar, home">
-    <img src="../assets/img/signature.png" alt="Samer Shawar signature">
+    <img src="../assets/img/signature.webp" alt="Samer Shawar signature">
   </a>
   <ul class="nav-links">
     <li><a href="../index.html#work">Work</a></li>
@@ -47,9 +46,9 @@
 
 <figure class="case-figure reveal">
   <div class="phone-trio" style="margin:0">
-    <div class="phone-frame"><img src="../assets/img/hg-app-closed.jpg" alt="Home Gate app, gate CLOSED: a green padlock, status card reading CLOSED, and a large green OPEN button"></div>
-    <div class="phone-frame"><img src="../assets/img/hg-app-opening.jpg" alt="Home Gate app, gate OPENING: an amber up-arrow and status card reading OPENING"></div>
-    <div class="phone-frame"><img src="../assets/img/hg-app-open.jpg" alt="Home Gate app, gate OPEN: a red unlocked padlock and status card reading OPEN"></div>
+    <div class="phone-frame"><img src="../assets/img/hg-app-closed.webp" alt="Home Gate app, gate CLOSED: a green padlock, status card reading CLOSED, and a large green OPEN button"></div>
+    <div class="phone-frame"><img src="../assets/img/hg-app-opening.webp" alt="Home Gate app, gate OPENING: an amber up-arrow and status card reading OPENING"></div>
+    <div class="phone-frame"><img src="../assets/img/hg-app-open.webp" alt="Home Gate app, gate OPEN: a red unlocked padlock and status card reading OPEN"></div>
   </div>
   <figcaption>Three states, one glance: closed, opening, open. The status card answers the only question a driver has.</figcaption>
 </figure>
@@ -146,7 +145,7 @@
 
 <figure class="case-figure reveal" style="margin-top:clamp(2rem,5vh,3rem)">
   <div class="phone-frame" style="max-width:15rem;margin:0 auto">
-    <img src="../assets/img/hg-app-permissions.jpg" alt="Home Gate app permission state: a Bluetooth glyph, the text Checking permissions, and a Try Again button">
+    <img src="../assets/img/hg-app-permissions.webp" alt="Home Gate app permission state: a Bluetooth glyph, the text Checking permissions, and a Try Again button">
   </div>
   <figcaption>The only intermediate state that exists: a clear Bluetooth permission prompt with one action, Try Again.</figcaption>
 </figure>
@@ -171,17 +170,17 @@
 </section>
 
 <figure class="case-figure bleed reveal">
-  <img src="../assets/img/hg-hw-bench.jpg" alt="Prototype bench: the ESP32 relay board wired to an Arduino UNO with jumper wires on a desk">
+  <img src="../assets/img/hg-hw-bench.webp" alt="Prototype bench: the ESP32 relay board wired to an Arduino UNO with jumper wires on a desk">
   <figcaption>On the bench: the ESP32 relay board, prototyped and triggered before it ever went near the gate.</figcaption>
 </figure>
 
 <div class="case-grid-2 reveal">
   <figure>
-    <img src="../assets/img/hg-hw-installed.jpg" alt="The ESP32 relay board mounted at the gate, powered by red and black wires from a supply">
+    <img src="../assets/img/hg-hw-installed.webp" alt="The ESP32 relay board mounted at the gate, powered by red and black wires from a supply">
     <figcaption>Installed and powered: relocated out of the metal enclosure to keep the signal alive.</figcaption>
   </figure>
   <figure>
-    <img src="../assets/img/hg-hw-wiring.jpg" alt="Close-up of the relay board wiring: the screw terminal and relays that mimic the wall button press">
+    <img src="../assets/img/hg-hw-wiring.webp" alt="Close-up of the relay board wiring: the screw terminal and relays that mimic the wall button press">
     <figcaption>Wired in parallel with the wall button: the relay the controller reads as a human press.</figcaption>
   </figure>
 </div>

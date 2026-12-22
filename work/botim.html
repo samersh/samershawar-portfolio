@@ -7,14 +7,13 @@
 <meta name="description" content="An independent redesign of botim's international send-money flow: first transfer to a new recipient with a top-up on the way, in English and Arabic. Case study by Samer Shawar.">
 <meta name="robots" content="noindex">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Spline+Sans+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Noto+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/intertight-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta name="theme-color" content="#161616">
-<link rel="stylesheet" href="../css/site.css?v=16">
+<link rel="stylesheet" href="../css/site.css?v=17">
 <style>
   /* ---- page-local: phone mocks for the hero, image fallbacks ---- */
   .phones { display: grid; grid-template-columns: repeat(2, minmax(0, 300px)); gap: 2rem; justify-content: center; padding: 2rem 0 0.5rem; }
@@ -65,13 +64,14 @@
   table.flow th { font-family: var(--font-mono); font-weight: 500; font-size: .75rem; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-faint); border-top: none; }
   table.flow td:first-child { color: var(--signal); font-family: var(--font-mono); font-size: .8rem; white-space: nowrap; }
 </style>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/intertight-latin.woff2" as="font" type="font/woff2" crossorigin>
 </head>
-<body>
+<body class="case">
 
 <nav class="site-nav" aria-label="Main">
   <a class="nav-sig" href="../index.html" aria-label="Samer Shawar, home">
-    <img src="../assets/img/signature.png" alt="Samer Shawar signature">
+    <img src="../assets/img/signature.webp" alt="Samer Shawar signature">
   </a>
   <ul class="nav-links">
     <li><a href="../index.html#work">Work</a></li>
@@ -241,31 +241,31 @@
 
 <div class="case-grid-2 stage reveal">
   <figure data-export="botim-01-home-en.png">
-    <img src="../assets/img/botim-01-home-en.png" alt="Money home: wallet balance, Top up and Send, and three recent recipients" onerror="this.closest('figure').classList.add('missing')">
+    <img src="../assets/img/botim-01-home-en.webp" alt="Money home: wallet balance, Top up and Send, and three recent recipients" onerror="this.closest('figure').classList.add('missing')">
     <figcaption><span class="stage-tag">01 · Money home</span> Balance and Send above the fold. Last three recipients are one tap, which is the whole flow for a repeat sender.</figcaption>
   </figure>
   <figure data-export="botim-02-amount-en.png">
-    <img src="../assets/img/botim-02-amount-en.png" alt="Amount entry with sender pays and recipient gets stacked, a rate and fee chip between them, and a rate-locked banner" onerror="this.closest('figure').classList.add('missing')">
+    <img src="../assets/img/botim-02-amount-en.webp" alt="Amount entry with sender pays and recipient gets stacked, a rate and fee chip between them, and a rate-locked banner" onerror="this.closest('figure').classList.add('missing')">
     <figcaption><span class="stage-tag">02 · Amount</span> Both amounts, the rate and the fee are on screen before the first digit. The chip opens "why this rate".</figcaption>
   </figure>
 </div>
 <div class="case-grid-2 stage reveal">
   <figure data-export="botim-03-recipient-en.png">
-    <img src="../assets/img/botim-03-recipient-en.png" alt="Recipient screen with saved contacts, add new, payout method cards and a verified GCash number" onerror="this.closest('figure').classList.add('missing')">
+    <img src="../assets/img/botim-03-recipient-en.webp" alt="Recipient screen with saved contacts, add new, payout method cards and a verified GCash number" onerror="this.closest('figure').classList.add('missing')">
     <figcaption><span class="stage-tag">03 · Recipient</span> Payout method is chosen by corridor, not by the sender guessing. The number is verified inline, not on submit.</figcaption>
   </figure>
   <figure data-export="botim-04-shortfall-en.png">
-    <img src="../assets/img/botim-04-shortfall-en.png" alt="Funding shortfall screen: a warning banner, balance, transfer total and gap, and three top-up methods" onerror="this.closest('figure').classList.add('missing')">
+    <img src="../assets/img/botim-04-shortfall-en.webp" alt="Funding shortfall screen: a warning banner, balance, transfer total and gap, and three top-up methods" onerror="this.closest('figure').classList.add('missing')">
     <figcaption><span class="stage-tag">04 · Shortfall</span> "You need AED 240 more." The three rows do the arithmetic so the sender doesn't have to.</figcaption>
   </figure>
 </div>
 <div class="case-grid-2 stage reveal">
   <figure data-export="botim-06-status-en.png">
-    <img src="../assets/img/botim-06-status-en.png" alt="Transfer status timeline: Sent, Processing, Delivered, with a what-to-do-if block and a share receipt button" onerror="this.closest('figure').classList.add('missing')">
+    <img src="../assets/img/botim-06-status-en.webp" alt="Transfer status timeline: Sent, Processing, Delivered, with a what-to-do-if block and a share receipt button" onerror="this.closest('figure').classList.add('missing')">
     <figcaption><span class="stage-tag">06 · Status</span> The "if it is still pending at 9:42 PM" block answers the question before the sender asks support.</figcaption>
   </figure>
   <figure data-export="botim-07-failure-en.png">
-    <img src="../assets/img/botim-07-failure-en.png" alt="Failure state: what happened, is my money safe, timeline with a failed step, retry and call support" onerror="this.closest('figure').classList.add('missing')">
+    <img src="../assets/img/botim-07-failure-en.webp" alt="Failure state: what happened, is my money safe, timeline with a failed step, retry and call support" onerror="this.closest('figure').classList.add('missing')">
     <figcaption><span class="stage-tag">07 · Failure</span> "Is my money safe?" is answered second, right after "what happened". Then retry, then a phone number.</figcaption>
   </figure>
 </div>
@@ -292,15 +292,15 @@
 
 <div class="case-grid-3 reveal">
   <figure data-export="botim-02-amount-ar.png">
-    <img src="../assets/img/botim-02-amount-ar.png" alt="Arabic amount entry screen, mirrored, with Latin-digit amounts" loading="lazy" onerror="this.closest('figure').classList.add('missing')">
+    <img src="../assets/img/botim-02-amount-ar.webp" alt="Arabic amount entry screen, mirrored, with Latin-digit amounts" loading="lazy" onerror="this.closest('figure').classList.add('missing')">
     <figcaption>Amount, Arabic. Currency pill on the left, amount reads left to right inside the mirrored row.</figcaption>
   </figure>
   <figure data-export="botim-04-shortfall-ar.png">
-    <img src="../assets/img/botim-04-shortfall-ar.png" alt="Arabic funding shortfall screen" loading="lazy" onerror="this.closest('figure').classList.add('missing')">
+    <img src="../assets/img/botim-04-shortfall-ar.webp" alt="Arabic funding shortfall screen" loading="lazy" onerror="this.closest('figure').classList.add('missing')">
     <figcaption>Shortfall, Arabic. The warning line "تحتاج إلى 240 د.إ إضافية" keeps the number as one unit.</figcaption>
   </figure>
   <figure data-export="botim-06-status-ar.png">
-    <img src="../assets/img/botim-06-status-ar.png" alt="Arabic transfer status timeline, mirrored to the right edge" loading="lazy" onerror="this.closest('figure').classList.add('missing')">
+    <img src="../assets/img/botim-06-status-ar.webp" alt="Arabic transfer status timeline, mirrored to the right edge" loading="lazy" onerror="this.closest('figure').classList.add('missing')">
     <figcaption>Status, Arabic. Timeline on the right, times in Latin digits with Arabic am/pm.</figcaption>
   </figure>
 </div>
@@ -330,7 +330,7 @@
 </section>
 
 <figure class="case-figure stage reveal" data-export="botim-components.png">
-  <img src="../assets/img/botim-components.png" alt="Component sheet: amount input, rate chip, payout method, timeline step and banner, each in English and Arabic" loading="lazy" onerror="this.closest('figure').classList.add('missing')">
+  <img src="../assets/img/botim-components.webp" alt="Component sheet: amount input, rate chip, payout method, timeline step and banner, each in English and Arabic" loading="lazy" onerror="this.closest('figure').classList.add('missing')">
   <figcaption><span class="stage-tag">Components</span> The money-specific set, English and Arabic side by side.</figcaption>
 </figure>
 

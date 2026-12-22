@@ -5,20 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Clove · B2B E-commerce Redesign Case Study · Samer Shawar</title>
 <meta name="description" content="Redesigning Clove's Advertising Manager and Inventory Management tools, contextual inquiry, usability testing, and eye-tracking validation. UX case study by Samer Shawar.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/intertight-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta name="theme-color" content="#161616">
-<link rel="stylesheet" href="../css/site.css?v=16">
+<link rel="stylesheet" href="../css/site.css?v=17">
 </head>
-<body>
+<body class="case">
 
 <nav class="site-nav" aria-label="Main">
   <a class="nav-sig" href="../index.html" aria-label="Samer Shawar, home">
-    <img src="../assets/img/signature.png" alt="Samer Shawar signature">
+    <img src="../assets/img/signature.webp" alt="Samer Shawar signature">
   </a>
   <ul class="nav-links">
     <li><a href="../index.html#work">Work</a></li>
@@ -56,7 +55,7 @@
 </dl>
 
 <figure class="case-figure reveal">
-  <img src="../assets/img/clove-hero.jpg" alt="Redesigned Clove case-management dashboard with color-coded breakdowns, KPI cards, and a prioritized claims table">
+  <img src="../assets/img/clove-hero.webp" alt="Redesigned Clove case-management dashboard with color-coded breakdowns, KPI cards, and a prioritized claims table">
   <figcaption>The redesigned dashboard: case breakdowns, reimbursements, and progress readable at a glance.</figcaption>
 </figure>
 
@@ -110,7 +109,7 @@
 </section>
 
 <figure class="case-figure stage reveal">
-  <img src="../assets/img/clove-affinity.jpg" alt="A large affinity wall of hundreds of color-coded research notes from interviews and search-and-filter sessions">
+  <img src="../assets/img/clove-affinity.webp" alt="A large affinity wall of hundreds of color-coded research notes from interviews and search-and-filter sessions">
   <figcaption><span class="stage-tag">Stage 01 · Research</span> The affinity wall: hundreds of notes clustered until the pain points named themselves.</figcaption>
 </figure>
 
@@ -127,33 +126,33 @@
 
 <div class="case-grid-2 stage reveal">
   <figure>
-    <img src="../assets/img/clove-sketches.jpg" alt="Hand-drawn sketches of the account page, the IF and SKU filter logic, and the campaigns view">
+    <img src="../assets/img/clove-sketches.webp" alt="Hand-drawn sketches of the account page, the IF and SKU filter logic, and the campaigns view">
     <figcaption><span class="stage-tag">Stage 02 · Sketches</span> The riskiest ideas, including the filter logic, worked out on paper first.</figcaption>
   </figure>
   <figure>
-    <img src="../assets/img/clove-sketch-2.jpg" alt="Detailed hand-drawn wireframe of the lost-inbound breakdown table with annotations for columns, claim actions, and sorting">
+    <img src="../assets/img/clove-sketch-2.webp" alt="Detailed hand-drawn wireframe of the lost-inbound breakdown table with annotations for columns, claim actions, and sorting">
     <figcaption><span class="stage-tag">Stage 02 · Sketches</span> The lost-inbound breakdown table, annotated by hand before any pixels.</figcaption>
   </figure>
 </div>
 
 <figure class="case-figure stage reveal">
-  <img src="../assets/img/clove-userflow.jpg" alt="Clove user-flow diagram with a pages overview, branching from sign-up through the main dashboard and account settings">
+  <img src="../assets/img/clove-userflow.webp" alt="Clove user-flow diagram with a pages overview, branching from sign-up through the main dashboard and account settings">
   <figcaption><span class="stage-tag">Stage 03 · Architecture</span> The user flow and pages overview: every path mapped before a single screen was drawn.</figcaption>
 </figure>
 
 <div class="case-grid-2 stage reveal">
   <figure>
-    <img src="../assets/img/clove-wire-1.jpg" alt="Low-fidelity wireframe of the data table with a Click ASIN annotation and a product hover card">
+    <img src="../assets/img/clove-wire-1.webp" alt="Low-fidelity wireframe of the data table with a Click ASIN annotation and a product hover card">
     <figcaption><span class="stage-tag">Stage 04 · Wireframes</span> Structure first: the table, the ASIN drill-in, and the product hover card.</figcaption>
   </figure>
   <figure>
-    <img src="../assets/img/clove-wire-2.jpg" alt="Mid-fidelity skeleton of the restock table with every column header in place">
+    <img src="../assets/img/clove-wire-2.webp" alt="Mid-fidelity skeleton of the restock table with every column header in place">
     <figcaption><span class="stage-tag">Stage 04 · Wireframes</span> The restock-table skeleton: every column agreed before visual design.</figcaption>
   </figure>
 </div>
 
 <figure class="case-figure stage bleed reveal">
-  <img src="../assets/img/clove-annotated.jpg" alt="Annotated Ads Manager layout with callouts labelling every control: tool menu, metrics, markers, filters, table presets, and more">
+  <img src="../assets/img/clove-annotated.webp" alt="Annotated Ads Manager layout with callouts labelling every control: tool menu, metrics, markers, filters, table presets, and more">
   <figcaption><span class="stage-tag">Stage 04 · Annotated spec</span> Every control and behaviour documented, so engineering could build without guessing.</figcaption>
 </figure>
 
@@ -173,22 +172,22 @@
 
 <div class="case-grid-2 stage reveal">
   <figure>
-    <img src="../assets/img/clove-restock.jpg" alt="Final Clove advertising and restock dashboard with metric cards, a dual-axis trend chart, and a dense data table">
+    <img src="../assets/img/clove-restock.webp" alt="Final Clove advertising and restock dashboard with metric cards, a dual-axis trend chart, and a dense data table">
     <figcaption><span class="stage-tag">Stage 05 · Final UI</span> The advertising and restock view: KPIs, trends, and actions in one screen.</figcaption>
   </figure>
   <figure>
-    <img src="../assets/img/clove-signup.jpg" alt="Final Clove account-creation screen with single sign-on options beside a workspace photo">
+    <img src="../assets/img/clove-signup.webp" alt="Final Clove account-creation screen with single sign-on options beside a workspace photo">
     <figcaption><span class="stage-tag">Stage 05 · Final UI</span> Onboarding: one decision per screen, from the very first one.</figcaption>
   </figure>
 </div>
 
 <div class="case-grid-2 stage reveal">
   <figure>
-    <img src="../assets/img/clove-campaigns.jpg" alt="Final Clove Ads Manager Campaigns view with a spend and orders chart over a sortable campaigns table">
+    <img src="../assets/img/clove-campaigns.webp" alt="Final Clove Ads Manager Campaigns view with a spend and orders chart over a sortable campaigns table">
     <figcaption><span class="stage-tag">Stage 05 · Final UI</span> The campaigns view: performance chart over a sortable, filterable table.</figcaption>
   </figure>
   <figure>
-    <img src="../assets/img/clove-restock-full.jpg" alt="Final Clove restock table packed with inventory columns: merch stock, safety stock, current stock, ESTR, and per-ASIN actions">
+    <img src="../assets/img/clove-restock-full.webp" alt="Final Clove restock table packed with inventory columns: merch stock, safety stock, current stock, ESTR, and per-ASIN actions">
     <figcaption><span class="stage-tag">Stage 05 · Final UI</span> The full restock table: dense inventory data made calm and scannable.</figcaption>
   </figure>
 </div>
@@ -205,15 +204,15 @@
 
 <div class="process-gallery reveal">
   <figure>
-    <img src="../assets/img/clove-style-1.jpg" alt="Clove style guide: brand intro, principal and secondary colour palette with hex values, and drop-shadow elevation" loading="lazy">
+    <img src="../assets/img/clove-style-1.webp" alt="Clove style guide: brand intro, principal and secondary colour palette with hex values, and drop-shadow elevation" loading="lazy">
     <figcaption>Colour palette and elevation.</figcaption>
   </figure>
   <figure>
-    <img src="../assets/img/clove-style-2.jpg" alt="Clove style guide: typography scale, the icon set, and core UI components including tabs, dropdown, and table structure" loading="lazy">
+    <img src="../assets/img/clove-style-2.webp" alt="Clove style guide: typography scale, the icon set, and core UI components including tabs, dropdown, and table structure" loading="lazy">
     <figcaption>Typography, icons, and core components.</figcaption>
   </figure>
   <figure>
-    <img src="../assets/img/clove-style-3.jpg" alt="Clove style guide: chart styles and layout sizing with the 1920 by 1080 frame and corner radius" loading="lazy">
+    <img src="../assets/img/clove-style-3.webp" alt="Clove style guide: chart styles and layout sizing with the 1920 by 1080 frame and corner radius" loading="lazy">
     <figcaption>Charts and layout sizing.</figcaption>
   </figure>
 </div>
@@ -231,11 +230,11 @@
 
 <div class="case-grid-2 stage reveal">
   <figure>
-    <img src="../assets/img/clove-heatmap.jpg" alt="Eye-tracking heatmap overlaid on the Clove dashboard, attention pooling on the charts and the welcome area">
+    <img src="../assets/img/clove-heatmap.webp" alt="Eye-tracking heatmap overlaid on the Clove dashboard, attention pooling on the charts and the welcome area">
     <figcaption><span class="stage-tag">Stage 06 · Validation</span> Eye-tracking heatmap: attention pooling where the design intends it to.</figcaption>
   </figure>
   <figure>
-    <img src="../assets/img/clove-metrics.jpg" alt="Figma prototype of the Ads tool running in a browser during a remote usability test, participant camera visible in the corner">
+    <img src="../assets/img/clove-metrics.webp" alt="Figma prototype of the Ads tool running in a browser during a remote usability test, participant camera visible in the corner">
     <figcaption><span class="stage-tag">Stage 06 · Validation</span> The prototype under remote usability testing, filters under scrutiny.</figcaption>
   </figure>
 </div>
