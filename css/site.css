@@ -152,7 +152,7 @@ body.cursor-on a, body.cursor-on button { cursor: pointer; }
 .section { padding: clamp(4.5rem, 11vh, 8.5rem) var(--gutter); }
 .section + .section { border-top: 1px solid var(--hairline); }
 .section-head h2 em, .case-body h2 em, .about-copy em { font-style: normal; color: inherit; }
-.case-hero h1 em { font-style: normal; color: var(--signal); }
+.case-hero h1 em { font-style: normal; color: inherit; }
 
 /* ---------- featured case studies ---------- */
 .feat-grid { display: grid; gap: clamp(3rem, 7vh, 5.5rem); }
