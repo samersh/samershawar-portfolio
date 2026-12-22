@@ -27,103 +27,92 @@
   <span class="nav-status">Earlier work</span>
 </nav>
 
-<main>
+<main class="vcase">
 <header class="case-hero">
   <p class="crumbs"><a href="../index.html#work">Work</a> <span class="sep">/</span> Interactive Installation <span class="sep">/</span> Heritage</p>
-  <h1>Castle <em>Defender</em></h1>
-  <p class="dek">A historic site people had stopped visiting became a stage: a body-controlled game
-    projected onto the castle itself, inviting passers-by to defend the walls, and rediscover the
-    heritage of the place while playing on it.</p>
+  <h1>Castle Defender</h1>
+  <p class="dek">A body-controlled game projected onto a historic castle, inviting passers-by to defend the walls and rediscover the place while playing on it.</p>
 </header>
 
-<dl class="case-meta reveal">
-  <div><dt>Role</dt><dd>Interaction design of the game, game development & technology integration</dd></div>
-  <div><dt>Domain</dt><dd>Interactive installation · Spatial play</dd></div>
-  <div><dt>Methods</dt><dd>Design thinking sessions, iterative prototyping, extensive usability testing</dd></div>
-  <div><dt>Tools</dt><dd>Microsoft Kinect, Processing, projection mapping</dd></div>
-  <div><dt>Context</dt><dd>Public heritage site</dd></div>
-  <div><dt>Outcome</dt><dd>Revived civic engagement at the historic site</dd></div>
-</dl>
-
-<figure class="case-figure reveal">
+<figure class="case-figure vc-hero reveal">
   <img src="../assets/img/castle-defender-1.webp" alt="Castle Defender projected onto a historic stone gate at night, with game characters scaling the walls">
-  <figcaption>The castle wall as game board: projection-mapped play on the real architecture.</figcaption>
 </figure>
 
-<section class="case-section">
-  <span class="label">Problem</span>
-  <div class="case-body reveal">
-    <h2>Heritage that nobody <em>visits</em> is heritage that fades</h2>
-    <p>The brief was civic: encourage people to come to a historical site and revive the heritage
-      of the place. Signage and plaques weren’t failing for lack of information, they were failing
-      for lack of a reason to show up.</p>
-    <p>Our answer was to make the site itself playable. <strong>The castle isn’t the backdrop of the
-      game; it is the game.</strong> And play turned out to be civic infrastructure: translating the
-      dense, bureaucratic data of heritage planning into something a passer-by can argue with,
-      collaborate over, and care about.</p>
+<!-- at a glance -->
+<section class="vc-stats reveal" aria-label="At a glance">
+  <div><b>0</b><span>screens, controllers or tutorials</span></div>
+  <div><b>2</b><span>Kinects tracking players’ bodies</span></div>
+  <div><b>1</b><span>castle wall as the game board</span></div>
+  <div><b>Dev</b><span>I designed the interactions and built the game</span></div>
+</section>
+
+<!-- problem -->
+<section class="vc-block reveal">
+  <p class="vc-label">The problem</p>
+  <h2>Heritage nobody visits fades</h2>
+  <div class="vc-cards three">
+    <div class="vc-card"><span class="vc-ico" aria-hidden="true">?</span><h3>No reason to come</h3><p>Plaques inform. Nobody shows up.</p></div>
+    <div class="vc-card"><span class="vc-ico" aria-hidden="true">≡</span><h3>Dense data</h3><p>Heritage planning reads as bureaucracy.</p></div>
+    <div class="vc-card"><span class="vc-ico" aria-hidden="true">▶</span><h3>Make it playable</h3><p>The castle isn’t the backdrop. It is the game.</p></div>
   </div>
 </section>
 
-<section class="case-section">
-  <span class="label">Process</span>
-  <div class="case-body reveal">
-    <h2>Prototype, test, <em>enhance</em>, repeatedly</h2>
-    <p>We reached the final game design through multiple design thinking sessions, working
-      prototypes, and a lot of usability testing. Each round forced enhancements to both the
-      visuals and the code, public installations get tested by everyone who walks past, not just
-      recruited participants.</p>
-    <ul>
-      <li><strong>Body tracking</strong> via Microsoft Kinect made the player’s movement the controller, no instructions, no hardware to hand out.</li>
-      <li><strong>Processing</strong> ran the game logic and visuals.</li>
-      <li><strong>Projection mapping</strong> aligned the play field to the real stones, arches, and gate of the castle.</li>
-    </ul>
-    <div class="method-row" aria-label="Methods used">
-      <span class="method-chip">Design thinking</span>
-      <span class="method-chip">Rapid prototyping</span>
-      <span class="method-chip">Usability testing</span>
-      <span class="method-chip">Projection mapping</span>
-      <span class="method-chip">Body tracking</span>
-    </div>
-  </div>
+<!-- process -->
+<section class="vc-block reveal">
+  <p class="vc-label">How I built it</p>
+  <h2>Prototype, test, enhance, repeat</h2>
+  <ol class="vc-flow">
+    <li><span class="vc-step">01</span><h3>Design sessions</h3><p>Saint George vs. the Dragon</p></li>
+    <li><span class="vc-step">02</span><h3>Characters</h3><p>Pencil sketch to vector</p></li>
+    <li><span class="vc-step">03</span><h3>Prototype</h3><p>Kinect tracking in Processing</p></li>
+    <li><span class="vc-step">04</span><h3>Public testing</h3><p>Everyone who walks past</p></li>
+    <li><span class="vc-step">05</span><h3>On the wall</h3><p>Mapped to the real stones and gate</p></li>
+  </ol>
 </section>
 
 <div class="case-grid-2 reveal">
   <figure>
-    <img src="../assets/img/castle-process-2.webp" alt="Whiteboard from a game design session: Saint George vs Dragon mechanics, Kinect tracking notes, round timing, and controller mapping">
-    <figcaption>The design session: Saint George vs. the Dragon, two Kinects, and “what Kinect sees?!”</figcaption>
+    <img src="../assets/img/castle-process-2.webp" alt="Whiteboard from a game design session: Saint George vs Dragon mechanics, Kinect tracking notes, round timing, and controller mapping" loading="lazy">
+    <figcaption>Design session: “what Kinect sees?!”</figcaption>
   </figure>
   <figure>
-    <img src="../assets/img/castle-process-1.webp" alt="Adobe Illustrator screen showing the knight character being vectorized from a pencil sketch beside the finished dragon">
-    <figcaption>Character craft: the knight traced from pencil sketch, the dragon ready for the wall.</figcaption>
+    <img src="../assets/img/castle-process-1.webp" alt="Adobe Illustrator screen showing the knight character being vectorized from a pencil sketch beside the finished dragon" loading="lazy">
+    <figcaption>The knight traced from sketch, the dragon ready</figcaption>
   </figure>
 </div>
 
-<div class="case-pull reveal">
-  <blockquote>No screen, no controller, no tutorial. If you can wave your arms,
-    you’re already playing.</blockquote>
-  <cite>interaction principle</cite>
-</div>
-
-<section class="case-section">
-  <span class="label">My role</span>
-  <div class="case-body reveal">
-    <h2>Designing <em>and</em> shipping the game</h2>
-    <p>I designed the interactions of the game and developed it, combining the Kinect tracking,
-      Processing runtime, and projection pipeline into one working installation. It was a new
-      platform for the whole team, and my first game at this scale.</p>
-    <p>Castle Defender was one of the most challenging projects I’ve led precisely because nothing
-      could be faked: the projection had to fit the real wall, the tracking had to survive real
-      crowds, and the game had to be fun in the dark, outdoors, with strangers.</p>
-    <p>The result revived engagement with the site, community evenings where the immediate,
-      visual feedback of play did what plaques and consultations couldn’t: it made the heritage
-      worth showing up for.</p>
+<!-- how it works -->
+<section class="vc-block reveal">
+  <p class="vc-label">How it works</p>
+  <h2>Your body is the controller</h2>
+  <div class="vc-loop" role="img" aria-label="The player's movement is tracked by Kinect, Processing runs the game, and projection mapping puts it on the castle wall">
+    <div class="vc-node"><b>Player</b><span>Waves arms in the square</span></div>
+    <div class="vc-link"><span>skeleton tracking</span></div>
+    <div class="vc-node"><b>Kinect + Processing</b><span>Reads hands, runs the game</span></div>
+    <div class="vc-link"><span>projection mapping</span></div>
+    <div class="vc-node accent"><b>Castle wall</b><span>Game fitted to stones, arches, gate</span></div>
   </div>
 </section>
 
-<figure class="case-figure reveal">
-  <img src="../assets/img/castle-process-3.webp" alt="The Processing IDE beside a live Kinect depth image, with skeleton-tracking code reading hand positions off a player">
-  <figcaption>Under the hood: Processing reading the Kinect depth feed, skeleton tracking a player’s hands in real time.</figcaption>
+<figure class="case-figure vc-wide reveal">
+  <img src="../assets/img/castle-process-3.webp" alt="The Processing IDE beside a live Kinect depth image, with skeleton-tracking code reading hand positions off a player" loading="lazy">
+  <figcaption>Under the hood: Kinect depth feed tracking a player’s hands live</figcaption>
 </figure>
+
+<section class="case-pull reveal">
+  <blockquote>No screen, no controller, no tutorial. If you can wave your arms, you’re already playing.</blockquote>
+</section>
+
+<!-- result -->
+<section class="vc-block reveal">
+  <p class="vc-label">What it took</p>
+  <h2>Nothing could be faked</h2>
+  <div class="vc-cards three">
+    <div class="vc-card"><h3>Real wall</h3><p>The projection had to fit the actual stones.</p></div>
+    <div class="vc-card"><h3>Real crowds</h3><p>Tracking had to survive strangers, outdoors, in the dark.</p></div>
+    <div class="vc-card"><h3>Real result</h3><p>Community evenings brought people back to the site.</p></div>
+  </div>
+</section>
 
 <figure class="case-video reveal">
   <div class="frame">
@@ -132,7 +121,7 @@
             referrerpolicy="strict-origin-when-cross-origin" allowfullscreen
             title="Castle Defender gameplay video"></iframe>
   </div>
-  <figcaption>Castle Defender in motion: bodies on the square, the game projected onto the wall.</figcaption>
+  <figcaption>Castle Defender in motion: bodies on the square, the game on the wall.</figcaption>
 </figure>
 </main>
 

@@ -17,6 +17,7 @@
   .swatch { width: 5.2rem; }
   .swatch .chip { height: 3.4rem; border:1px solid var(--hairline); }
   .swatch .hex { font-family: var(--font-mono); font-size:0.62rem; letter-spacing:0.06em; color:var(--ink-faint); padding-top:0.4rem; display:block; }
+  .swatch .use { display:block; font-size:0.8rem; color:var(--ink-soft); padding-top:0.2rem; line-height:1.3; }
 </style>
 </head>
 <body class="case">
@@ -33,124 +34,94 @@
   <span class="nav-status">Earlier work</span>
 </nav>
 
-<main>
+<main class="vcase">
 <header class="case-hero">
   <p class="crumbs"><a href="../index.html#work">Work</a> <span class="sep">/</span> Mobile App <span class="sep">/</span> Gamified entrepreneurship</p>
-  <h1>Lemon<em>ada</em></h1>
-  <p class="dek">The lemonade stand is many kids’ first business. Lemonada treats it that way.
-    A playful platform where young sellers track sales and inventory, compete with stands in other
-    neighborhoods, and learn entrepreneurship and financial literacy without noticing they’re learning.</p>
+  <h1>Lemonada</h1>
+  <p class="dek">The lemonade stand is many kids’ first business. Lemonada treats it that way.</p>
 </header>
 
-<dl class="case-meta reveal">
-  <div><dt>Role</dt><dd>End-to-end product design, IA, flows, wireframes, UI, character & gamification</dd></div>
-  <div><dt>Domain</dt><dd>Mobile app · Designing for children</dd></div>
-  <div><dt>Methods</dt><dd>Information architecture, user flows, wireframing, color psychology, gamification design</dd></div>
-  <div><dt>Audience</dt><dd>Young entrepreneurs, kids selling lemonade (and their parents)</dd></div>
-  <div><dt>Context</dt><dd>Independent product project</dd></div>
-  <div><dt>Outcome</dt><dd>Higher engagement and knowledge retention for kids</dd></div>
-</dl>
-
-<figure class="case-figure reveal">
+<figure class="case-figure vc-hero reveal">
   <img src="../assets/img/lemonada-hero.webp" alt="Two phones on a yellow ground: the Lemonada sign-in screen with the lemon mascot, and the sales report screen">
-  <figcaption>Lemonada: sales tracking, community, and learning wrapped in lemon yellow.</figcaption>
 </figure>
 
-<section class="case-section">
-  <span class="label">Concept</span>
-  <div class="case-body reveal">
-    <h2>A business tool kids <em>want</em> to open</h2>
-    <p>Youngsters who sell lemonade want to keep track of their sales, and to interact with other
-      children who sell it too. Lemonada is not just a tracking tool: it’s a vibrant community
-      where kids connect, share experiences, and learn from each other through interactive
-      tutorials and gamified learning experiences.</p>
-    <p>The app handles real-time sales tracking, expense monitoring, and profit calculations,
-      teaching the basics of entrepreneurship and financial literacy from a young age while
-      keeping every interaction accessible and engaging for kids. The deeper ambition: developing
-      life-long skills in a fun, supportive environment, and a stepping stone in a child’s
-      journey toward understanding business.</p>
+<section class="vc-stats reveal" aria-label="At a glance">
+  <div><b>End to end</b><span>product design on an independent project</span></div>
+  <div><b>4</b><span>sections from one homepage: Feed, Chat, Sales, Report</span></div>
+  <div><b>5</b><span>colors, each doing a job</span></div>
+  <div><b>Kids</b><span>young sellers, and their parents</span></div>
+</section>
+
+<section class="vc-block reveal">
+  <p class="vc-label">The idea</p>
+  <h2>A business tool kids want to open</h2>
+  <div class="vc-cards three">
+    <div class="vc-card"><span class="vc-ico" aria-hidden="true">+1</span><h3>Track</h3><p>Sales, expenses and profit, in real time.</p></div>
+    <div class="vc-card"><span class="vc-ico" aria-hidden="true">@</span><h3>Connect</h3><p>Chat and share with other young sellers.</p></div>
+    <div class="vc-card"><span class="vc-ico" aria-hidden="true">$</span><h3>Learn</h3><p>Entrepreneurship without noticing it.</p></div>
   </div>
 </section>
 
-<section class="case-section">
-  <span class="label">Structure</span>
-  <div class="case-body reveal">
-    <h2>Architecture before <em>aesthetics</em></h2>
-    <p>In the initial phase I meticulously crafted the application’s information architecture,
-      a clear roadmap of the information flow that delineates the user’s journey throughout the
-      app. This foundational work not only clarified the overall structure and navigational
-      scheme, it significantly streamlined everything that followed: with the blueprint set early,
-      the wireframing phase proceeded with greater ease and precision.</p>
-    <p>The flow branches from the homepage into four limbs, <strong>Feed, Chat, Sales, and
-      Report:</strong> with the sales limb carrying the working tools: add and subtract lemonade,
-      daily/weekly/monthly views, sales chart, location, and download.</p>
-  </div>
+<section class="vc-block reveal">
+  <p class="vc-label">How I built it</p>
+  <h2>Architecture before aesthetics</h2>
+  <ol class="vc-flow">
+    <li><span class="vc-step">01</span><h3>Architecture</h3><p>The roadmap of information, first</p></li>
+    <li><span class="vc-step">02</span><h3>User flow</h3><p>Four limbs from one homepage</p></li>
+    <li><span class="vc-step">03</span><h3>Wireframes</h3><p>Annotated skeleton screens</p></li>
+    <li><span class="vc-step">04</span><h3>Color</h3><p>A palette chosen for kids and money</p></li>
+    <li><span class="vc-step">05</span><h3>Play</h3><p>Levels, rivals and a mascot</p></li>
+  </ol>
 </section>
 
-<figure class="case-figure reveal">
+<figure class="case-figure vc-wide reveal">
   <img src="../assets/img/lemonada-flow.webp" alt="User flow diagram branching from sign-up and homepage into feed, chat, sales, and report sections">
-  <figcaption>The user flow: four limbs from one homepage, tools exactly where a young seller expects them.</figcaption>
+  <figcaption>The user flow: tools where a young seller expects them</figcaption>
 </figure>
 
-<figure class="case-figure reveal">
+<figure class="case-figure vc-wide reveal">
   <img src="../assets/img/lemonada-wireframes.webp" alt="Annotated low-fidelity phone wireframes covering onboarding, sales counter, messaging, and feed screens">
-  <figcaption>Annotated wireframes: translating the abstract architecture into tangible skeletal screens.</figcaption>
+  <figcaption>Annotated wireframes</figcaption>
 </figure>
 
-<section class="case-section">
-  <span class="label">Color</span>
-  <div class="case-body reveal">
-    <h2>A palette doing <em>psychological</em> work</h2>
-    <p>Light greens, yellow, light blue, and white, chosen deliberately for an app where children
-      manage money:</p>
-    <div class="palette-row" aria-label="Lemonada color palette">
-      <span class="swatch"><span class="chip" style="background:#43FF95"></span><span class="hex">#43FF95</span></span>
-      <span class="swatch"><span class="chip" style="background:#FFE600"></span><span class="hex">#FFE600</span></span>
-      <span class="swatch"><span class="chip" style="background:#6EB6FF"></span><span class="hex">#6EB6FF</span></span>
-      <span class="swatch"><span class="chip" style="background:#EFFFF6"></span><span class="hex">#EFFFF6</span></span>
-      <span class="swatch"><span class="chip" style="background:#F4FAFF"></span><span class="hex">#F4FAFF</span></span>
-    </div>
-    <ul>
-      <li><strong>Positive engagement:</strong> bright yellow and greens create an inviting, fun atmosphere that encourages kids to engage enthusiastically.</li>
-      <li><strong>Calm and focus:</strong> light greens calm the stress out of managing sales while keeping kids focused.</li>
-      <li><strong>Trust and security:</strong> light blue lends the sense of trust and reliability that makes the app feel safe for kids and their parents.</li>
-      <li><strong>Growth and creativity:</strong> nature-inspired greens symbolize growth and renewal, encouraging new ideas for their stands.</li>
-      <li><strong>A user-friendly canvas:</strong> white backgrounds keep the aesthetic clean and minimal, reducing cognitive overload for young users.</li>
-    </ul>
+<section class="vc-block reveal">
+  <p class="vc-label">Color</p>
+  <h2>A palette doing psychological work</h2>
+  <div class="palette-row" aria-label="Lemonada color palette">
+    <span class="swatch"><span class="chip" style="background:#43FF95"></span><span class="hex">#43FF95</span><span class="use">Calm, growth</span></span>
+    <span class="swatch"><span class="chip" style="background:#FFE600"></span><span class="hex">#FFE600</span><span class="use">Fun, energy</span></span>
+    <span class="swatch"><span class="chip" style="background:#6EB6FF"></span><span class="hex">#6EB6FF</span><span class="use">Trust</span></span>
+    <span class="swatch"><span class="chip" style="background:#EFFFF6"></span><span class="hex">#EFFFF6</span><span class="use">Clean canvas</span></span>
+    <span class="swatch"><span class="chip" style="background:#F4FAFF"></span><span class="hex">#F4FAFF</span><span class="use">Clean canvas</span></span>
   </div>
 </section>
 
-<section class="case-section">
-  <span class="label">Gamification</span>
-  <div class="case-body reveal">
-    <h2>A rival in every <em>neighborhood</em></h2>
-    <p>To enhance engagement and foster a competitive spirit among young entrepreneurs, I
-      integrated gamification into the heart of the app: youngsters are motivated to outdo their
-      own lemonade sales in their locale while staying informed about sales activity in other
-      areas, spurring them to climb levels and reach higher within the app.</p>
-    <p>To give the application a distinctive personality, I created a <strong>character that acts as
-      the face of the app:</strong> appearing across settings and displaying a range of emotions,
-      adding depth and versatility to the app’s functionality while keeping the experience
-      unmistakably for kids.</p>
-    <div class="method-row" aria-label="Methods used">
-      <span class="method-chip">Information architecture</span>
-      <span class="method-chip">User flows</span>
-      <span class="method-chip">Wireframing</span>
-      <span class="method-chip">Gamification</span>
-      <span class="method-chip">Character design</span>
-    </div>
+<section class="vc-block reveal">
+  <p class="vc-label">How it works</p>
+  <h2>A rival in every neighborhood</h2>
+  <div class="vc-loop" role="img" aria-label="Kids log each sale, see their sales over time, and level up by beating their own numbers and other neighborhoods">
+    <div class="vc-node"><b>Sell</b><span>Add and subtract lemonade sold</span></div>
+    <div class="vc-link"><span>sales counter</span></div>
+    <div class="vc-node"><b>Track</b><span>Daily, weekly, monthly chart</span></div>
+    <div class="vc-link"><span>other areas</span></div>
+    <div class="vc-node accent"><b>Level up</b><span>Beat your own sales, watch other areas</span></div>
   </div>
 </section>
 
-<div class="case-pull reveal">
-  <blockquote>The essence of gamification lies in its ability to spur children on, encouraging
-    them to increase their sales and achieve higher levels within the app.</blockquote>
-  <cite>design rationale, Lemonada</cite>
-</div>
+<section class="vc-block reveal">
+  <div class="vc-cards two">
+    <div class="vc-card"><h3>A face for the app</h3><p>A lemon character with a range of emotions.</p></div>
+    <div class="vc-card"><h3>Calm, not stress</h3><p>Clean white screens, little cognitive load.</p></div>
+  </div>
+</section>
 
-<figure class="case-figure reveal">
+<section class="case-pull reveal">
+  <blockquote>The essence of gamification lies in its ability to spur children on, encouraging them to increase their sales and achieve higher levels within the app.</blockquote>
+</section>
+
+<figure class="case-figure vc-wide reveal">
   <img src="../assets/img/lemonada-screens.webp" alt="Grid of high-fidelity Lemonada screens: sign-in, feed, sales counter, leveling profile, chat with map sharing, and price editing">
-  <figcaption>The high-fidelity system: feed, sales counter, levels, chat, and reports in the final palette.</figcaption>
+  <figcaption>Final screens: feed, sales counter, levels, chat and reports</figcaption>
 </figure>
 </main>
 

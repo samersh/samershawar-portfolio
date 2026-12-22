@@ -27,229 +27,163 @@
   <span class="nav-status">Case study</span>
 </nav>
 
-<main>
+<main class="vcase">
 <header class="case-hero">
   <p class="crumbs"><a href="../index.html#work">Work</a> <span class="sep">/</span> B2B E-commerce <span class="sep">/</span> SaaS Redesign</p>
-  <h1>Clo<em>ve</em></h1>
-  <p class="dek">Clove is a B2B e-commerce workflow that puts sales data, stock, PO management, and
-    customer engagement at the user’s fingertips. Its Advertising Manager and Inventory tools had
-    grown cluttered and hard to navigate, I redesigned them around how sellers actually decide.</p>
+  <h1>Clove</h1>
+  <p class="dek">A B2B e-commerce workflow for Amazon sellers. I redesigned its cluttered Advertising Manager and Inventory tools around how sellers actually decide.</p>
 </header>
-<aside class="tldr reveal" aria-label="At a glance">
-  <h2 class="tldr-h">At a glance</h2>
-  <dl>
-    <div><dt>My role</dt><dd>Owned end-to-end design: contextual inquiry, interviews, IA, wireframes, UI, design system, validation.</dd></div>
-    <div><dt>Team and timeline</dt><dd>Clove Digital, Amazon-seller tooling. Shipped 2023.</dd></div>
-    <div><dt>Outcome</dt><dd><strong>Usability tests with 8 sellers: key tasks about 40% faster than on the old screens. Shipped to Clove’s seller base in 2023.</strong></dd></div>
-  </dl>
-</aside>
 
-
-<dl class="case-meta reveal">
-  <div><dt>Role</dt><dd>UX research, interaction design, UI redesign, validation</dd></div>
-  <div><dt>Domain</dt><dd>B2B e-commerce · SaaS</dd></div>
-  <div><dt>Methods</dt><dd>Contextual inquiry, interviews, usability testing, eye-tracking heatmaps</dd></div>
-  <div><dt>Scope</dt><dd>Advertising Manager + Inventory Management tools</dd></div>
-  <div><dt>Timeline</dt><dd>Shipped 2023</dd></div>
-  <div><dt>Outcome</dt><dd>Key tasks about 40% faster in 8-participant usability tests; shipped 2023</dd></div>
-</dl>
-
-<figure class="case-figure reveal">
+<figure class="case-figure vc-hero reveal">
   <img src="../assets/img/clove-hero.webp" alt="Redesigned Clove case-management dashboard with color-coded breakdowns, KPI cards, and a prioritized claims table">
-  <figcaption>The redesigned dashboard: case breakdowns, reimbursements, and progress readable at a glance.</figcaption>
 </figure>
 
-<section class="case-section">
-  <span class="label">Problem</span>
-  <div class="case-body reveal">
-    <h2>Too much dashboard, <em>too little decision</em></h2>
-    <p>Amazon sellers operate in a highly complex, fast-paced environment where managing
-      inventory, sales, and analytics simultaneously is necessary for survival. Despite the
-      availability of data, sellers were overwhelmed, relying on infinitely scrolling,
-      disconnected data tables that caused extreme cognitive overload and decision fatigue.</p>
-    <p>Clove’s original interface for the Advertising Manager and Inventory Management tools was
-      cluttered, difficult to navigate, and lacked clear elements to guide users through
-      critical tasks such as creating ad campaigns or updating stock levels. User complaints
-      clustered in three areas:</p>
-    <ul>
-      <li><strong>Difficulties finding key features:</strong> the tools were there; the paths to them weren’t.</li>
-      <li><strong>Confusion around data representation:</strong> charts didn’t answer the questions sellers actually had.</li>
-      <li><strong>Lack of real-time insights:</strong> decisions were being made on stale information.</li>
-    </ul>
-    <p><strong>The goal:</strong> redesign the interface into a clear, low-friction experience that
-      supports quick decision-making, while keeping the design scalable for future features.</p>
+<!-- at a glance, as numbers -->
+<section class="vc-stats reveal" aria-label="At a glance">
+  <div><b>~40%</b><span>faster on key tasks than the old screens</span></div>
+  <div><b>8</b><span>sellers in the usability tests</span></div>
+  <div><b>2</b><span>tools redesigned: Advertising Manager and Inventory</span></div>
+  <div><b>2023</b><span>shipped to Clove’s seller base</span></div>
+</section>
+
+<!-- problem -->
+<section class="vc-block reveal">
+  <p class="vc-label">The problem</p>
+  <h2>Too much dashboard, too little decision</h2>
+  <div class="vc-cards three">
+    <div class="vc-card"><span class="vc-ico" aria-hidden="true">⌕</span><h3>Hidden features</h3><p>The tools were there. The paths weren’t.</p></div>
+    <div class="vc-card"><span class="vc-ico" aria-hidden="true">?</span><h3>Confusing data</h3><p>Charts didn’t answer sellers’ questions.</p></div>
+    <div class="vc-card"><span class="vc-ico" aria-hidden="true">⟳</span><h3>Stale insights</h3><p>Decisions made on old numbers.</p></div>
   </div>
 </section>
 
-<section class="case-section">
-  <span class="label">Research</span>
-  <div class="case-body reveal">
-    <h2>Contextual inquiry, <em>before pixels</em></h2>
-    <p>I employed contextual inquiry as the pivotal research method in early discovery, observing
-      and interviewing a select group of users in the context of their real work, which surfaces
-      insights that directly inform requirements, personas, and content strategy. On top of that
-      sat extensive interviews and usability-testing sessions with current Clove users, asking
-      questions like:</p>
-    <ul>
-      <li>“What tasks do you find most challenging in the current interface?”</li>
-      <li>“Can you walk me through how you create a new ad campaign?”</li>
-      <li>“What improvements would make managing your inventory easier?”</li>
-    </ul>
-    <p>Three findings carried the redesign: <strong>overwhelming dashboards</strong> that displayed too much
-      at once and made prioritizing hard, <strong>complicated navigation</strong> that buried campaign and
-      stock tools, and an <strong>inefficient workflow</strong> that forced users across multiple screens to
-      finish a single task.</p>
-    <div class="method-row" aria-label="Methods used">
-      <span class="method-chip">Contextual inquiry</span>
-      <span class="method-chip">User interviews</span>
-      <span class="method-chip">Usability testing</span>
-      <span class="method-chip">Affinity analysis</span>
-    </div>
-  </div>
+<!-- process -->
+<section class="vc-block reveal">
+  <p class="vc-label">How I got there</p>
+  <h2>From sketch to screen</h2>
+  <ol class="vc-flow">
+    <li><span class="vc-step">01</span><h3>Inquiry</h3><p>Sellers observed at work, interviews, affinity wall</p></li>
+    <li><span class="vc-step">02</span><h3>Sketches</h3><p>Riskiest ideas on paper first</p></li>
+    <li><span class="vc-step">03</span><h3>Architecture</h3><p>Every path mapped</p></li>
+    <li><span class="vc-step">04</span><h3>Wireframes</h3><p>Structure, then a full spec</p></li>
+    <li><span class="vc-step">05</span><h3>Validation</h3><p>Usability tests and eye-tracking</p></li>
+  </ol>
 </section>
 
-<figure class="case-figure stage reveal">
-  <img src="../assets/img/clove-affinity.webp" alt="A large affinity wall of hundreds of color-coded research notes from interviews and search-and-filter sessions">
-  <figcaption><span class="stage-tag">Stage 01 · Research</span> The affinity wall: hundreds of notes clustered until the pain points named themselves.</figcaption>
-</figure>
-
-<section class="case-section">
-  <span class="label">Process</span>
-  <div class="case-body reveal">
-    <h2>From sketch to <em>screen</em></h2>
-    <p>With the pain points named, the work moved in deliberate stages: rough sketches to test the
-      riskiest ideas, an information architecture to settle navigation, low-fidelity wireframes to
-      agree on structure, then high-fidelity screens populated with real data, and finally
-      eye-tracking to check the result against behavior.</p>
-  </div>
-</section>
-
-<div class="case-grid-2 stage reveal">
+<div class="case-grid-2 reveal">
   <figure>
-    <img src="../assets/img/clove-sketches.webp" alt="Hand-drawn sketches of the account page, the IF and SKU filter logic, and the campaigns view">
-    <figcaption><span class="stage-tag">Stage 02 · Sketches</span> The riskiest ideas, including the filter logic, worked out on paper first.</figcaption>
+    <img src="../assets/img/clove-affinity.webp" alt="A large affinity wall of hundreds of color-coded research notes from interviews and search-and-filter sessions" loading="lazy">
+    <figcaption>The affinity wall</figcaption>
   </figure>
   <figure>
-    <img src="../assets/img/clove-sketch-2.webp" alt="Detailed hand-drawn wireframe of the lost-inbound breakdown table with annotations for columns, claim actions, and sorting">
-    <figcaption><span class="stage-tag">Stage 02 · Sketches</span> The lost-inbound breakdown table, annotated by hand before any pixels.</figcaption>
+    <img src="../assets/img/clove-sketches.webp" alt="Hand-drawn sketches of the account page, the IF and SKU filter logic, and the campaigns view" loading="lazy">
+    <figcaption>Filter logic, worked out on paper</figcaption>
   </figure>
 </div>
 
-<figure class="case-figure stage reveal">
-  <img src="../assets/img/clove-userflow.webp" alt="Clove user-flow diagram with a pages overview, branching from sign-up through the main dashboard and account settings">
-  <figcaption><span class="stage-tag">Stage 03 · Architecture</span> The user flow and pages overview: every path mapped before a single screen was drawn.</figcaption>
-</figure>
-
-<div class="case-grid-2 stage reveal">
+<div class="case-grid-2 reveal">
   <figure>
-    <img src="../assets/img/clove-wire-1.webp" alt="Low-fidelity wireframe of the data table with a Click ASIN annotation and a product hover card">
-    <figcaption><span class="stage-tag">Stage 04 · Wireframes</span> Structure first: the table, the ASIN drill-in, and the product hover card.</figcaption>
+    <img src="../assets/img/clove-sketch-2.webp" alt="Detailed hand-drawn wireframe of the lost-inbound breakdown table with annotations for columns, claim actions, and sorting" loading="lazy">
+    <figcaption>The lost-inbound table, annotated by hand</figcaption>
   </figure>
   <figure>
-    <img src="../assets/img/clove-wire-2.webp" alt="Mid-fidelity skeleton of the restock table with every column header in place">
-    <figcaption><span class="stage-tag">Stage 04 · Wireframes</span> The restock-table skeleton: every column agreed before visual design.</figcaption>
+    <img src="../assets/img/clove-userflow.webp" alt="Clove user-flow diagram with a pages overview, branching from sign-up through the main dashboard and account settings" loading="lazy">
+    <figcaption>User flow and pages overview</figcaption>
   </figure>
 </div>
 
-<figure class="case-figure stage bleed reveal">
-  <img src="../assets/img/clove-annotated.webp" alt="Annotated Ads Manager layout with callouts labelling every control: tool menu, metrics, markers, filters, table presets, and more">
-  <figcaption><span class="stage-tag">Stage 04 · Annotated spec</span> Every control and behaviour documented, so engineering could build without guessing.</figcaption>
-</figure>
+<div class="case-grid-2 reveal">
+  <figure>
+    <img src="../assets/img/clove-wire-1.webp" alt="Low-fidelity wireframe of the data table with a Click ASIN annotation and a product hover card" loading="lazy">
+    <figcaption>Table, ASIN drill-in, hover card</figcaption>
+  </figure>
+  <figure>
+    <img src="../assets/img/clove-wire-2.webp" alt="Mid-fidelity skeleton of the restock table with every column header in place" loading="lazy">
+    <figcaption>Restock skeleton, every column agreed</figcaption>
+  </figure>
+</div>
 
-<section class="case-section">
-  <span class="label">Redesign</span>
-  <div class="case-body reveal">
-    <h2>One view per <em>decision</em></h2>
-    <p>From sketches with clear hierarchy to mid-fidelity wireframes in Figma, populated with
-      potential real-world data so tests measured comprehension, not placeholder text, the redesign
-      streamlined the most common actions and cut cognitive load:</p>
-    <ul>
-      <li><strong>Ad Manager:</strong> KPIs (spend, sales, ACoS) shown prominently with a clear color-coded system; charts gained hover interactions for granular insights.</li>
-      <li><strong>Inventory Management:</strong> stock levels and restocking alerts brought into a single view; action buttons like restock and update stock made unmistakably visible.</li>
-    </ul>
+<!-- redesign -->
+<section class="vc-block reveal">
+  <p class="vc-label">The redesign</p>
+  <h2>One view per decision</h2>
+  <div class="vc-cards two">
+    <div class="vc-card"><h3>Ad Manager</h3><p>Spend, sales and ACoS up front, color coded, with hover detail on charts.</p></div>
+    <div class="vc-card"><h3>Inventory</h3><p>Stock and restock alerts in one view, with actions you can’t miss.</p></div>
   </div>
 </section>
 
-<div class="case-grid-2 stage reveal">
+<div class="case-grid-2 reveal">
   <figure>
-    <img src="../assets/img/clove-restock.webp" alt="Final Clove advertising and restock dashboard with metric cards, a dual-axis trend chart, and a dense data table">
-    <figcaption><span class="stage-tag">Stage 05 · Final UI</span> The advertising and restock view: KPIs, trends, and actions in one screen.</figcaption>
+    <img src="../assets/img/clove-restock.webp" alt="Final Clove advertising and restock dashboard with metric cards, a dual-axis trend chart, and a dense data table" loading="lazy">
+    <figcaption>KPIs, trends and actions in one screen</figcaption>
   </figure>
   <figure>
-    <img src="../assets/img/clove-signup.webp" alt="Final Clove account-creation screen with single sign-on options beside a workspace photo">
-    <figcaption><span class="stage-tag">Stage 05 · Final UI</span> Onboarding: one decision per screen, from the very first one.</figcaption>
-  </figure>
-</div>
-
-<div class="case-grid-2 stage reveal">
-  <figure>
-    <img src="../assets/img/clove-campaigns.webp" alt="Final Clove Ads Manager Campaigns view with a spend and orders chart over a sortable campaigns table">
-    <figcaption><span class="stage-tag">Stage 05 · Final UI</span> The campaigns view: performance chart over a sortable, filterable table.</figcaption>
-  </figure>
-  <figure>
-    <img src="../assets/img/clove-restock-full.webp" alt="Final Clove restock table packed with inventory columns: merch stock, safety stock, current stock, ESTR, and per-ASIN actions">
-    <figcaption><span class="stage-tag">Stage 05 · Final UI</span> The full restock table: dense inventory data made calm and scannable.</figcaption>
+    <img src="../assets/img/clove-restock-full.webp" alt="Final Clove restock table packed with inventory columns: merch stock, safety stock, current stock, ESTR, and per-ASIN actions" loading="lazy">
+    <figcaption>Dense inventory data, made scannable</figcaption>
   </figure>
 </div>
 
-<section class="case-section">
-  <span class="label">Design system</span>
-  <div class="case-body reveal">
-    <h2>One system, <em>documented</em></h2>
-    <p>The redesign shipped with a style guide so the visual language held together as the product
-      grew: colour and elevation, typography, the icon set, core components, charts, and layout
-      sizing, all in one reference for designers and engineers.</p>
-  </div>
+<div class="case-grid-2 reveal">
+  <figure>
+    <img src="../assets/img/clove-campaigns.webp" alt="Final Clove Ads Manager Campaigns view with a spend and orders chart over a sortable campaigns table" loading="lazy">
+    <figcaption>Campaigns: chart over a sortable table</figcaption>
+  </figure>
+  <figure>
+    <img src="../assets/img/clove-signup.webp" alt="Final Clove account-creation screen with single sign-on options beside a workspace photo" loading="lazy">
+    <figcaption>Onboarding, one decision per screen</figcaption>
+  </figure>
+</div>
+
+<!-- design system -->
+<section class="vc-block reveal">
+  <p class="vc-label">Design system</p>
+  <h2>One system, documented</h2>
+  <p class="vc-sub">Every control specced, plus a style guide so engineering could build without guessing.</p>
 </section>
 
-<div class="process-gallery reveal">
+<div class="case-grid-2 reveal">
+  <figure>
+    <img src="../assets/img/clove-annotated.webp" alt="Annotated Ads Manager layout with callouts labelling every control: tool menu, metrics, markers, filters, table presets, and more" loading="lazy">
+    <figcaption>Annotated Ads Manager spec</figcaption>
+  </figure>
   <figure>
     <img src="../assets/img/clove-style-1.webp" alt="Clove style guide: brand intro, principal and secondary colour palette with hex values, and drop-shadow elevation" loading="lazy">
-    <figcaption>Colour palette and elevation.</figcaption>
+    <figcaption>Colour palette and elevation</figcaption>
   </figure>
+</div>
+
+<div class="case-grid-2 reveal">
   <figure>
     <img src="../assets/img/clove-style-2.webp" alt="Clove style guide: typography scale, the icon set, and core UI components including tabs, dropdown, and table structure" loading="lazy">
-    <figcaption>Typography, icons, and core components.</figcaption>
+    <figcaption>Typography, icons, components</figcaption>
   </figure>
   <figure>
     <img src="../assets/img/clove-style-3.webp" alt="Clove style guide: chart styles and layout sizing with the 1920 by 1080 frame and corner radius" loading="lazy">
-    <figcaption>Charts and layout sizing.</figcaption>
+    <figcaption>Charts and layout sizing</figcaption>
   </figure>
 </div>
 
-<section class="case-section">
-  <span class="label">Validation</span>
-  <div class="case-body reveal">
-    <h2>Watching <em>where eyes go</em></h2>
-    <p>Every stage of the design was tested against behavior, not opinion. Alongside usability
-      tests, <strong>eye-tracking heatmaps</strong> showed where attention actually landed on the
-      dashboards, and where it never arrived. Navigation structure, button placement, and the
-      color system were each adjusted from that evidence.</p>
+<!-- validation -->
+<section class="vc-block reveal">
+  <p class="vc-label">Validation</p>
+  <h2>Watching where eyes go</h2>
+  <div class="vc-cards two">
+    <div class="vc-card"><h3>Behavior, not opinion</h3><p>Heatmaps moved navigation, buttons and colors.</p></div>
+    <div class="vc-card"><h3>Widgets, not tables</h3><p>Insights pushed to the seller, not buried in scroll.</p></div>
   </div>
 </section>
 
-<div class="case-grid-2 stage reveal">
+<div class="case-grid-2 reveal">
   <figure>
-    <img src="../assets/img/clove-heatmap.webp" alt="Eye-tracking heatmap overlaid on the Clove dashboard, attention pooling on the charts and the welcome area">
-    <figcaption><span class="stage-tag">Stage 06 · Validation</span> Eye-tracking heatmap: attention pooling where the design intends it to.</figcaption>
+    <img src="../assets/img/clove-heatmap.webp" alt="Eye-tracking heatmap overlaid on the Clove dashboard, attention pooling on the charts and the welcome area" loading="lazy">
+    <figcaption>Eye-tracking heatmap</figcaption>
   </figure>
   <figure>
-    <img src="../assets/img/clove-metrics.webp" alt="Figma prototype of the Ads tool running in a browser during a remote usability test, participant camera visible in the corner">
-    <figcaption><span class="stage-tag">Stage 06 · Validation</span> The prototype under remote usability testing, filters under scrutiny.</figcaption>
+    <img src="../assets/img/clove-metrics.webp" alt="Figma prototype of the Ads tool running in a browser during a remote usability test, participant camera visible in the corner" loading="lazy">
+    <figcaption>Remote usability test on the prototype</figcaption>
   </figure>
 </div>
-
-<section class="case-section">
-  <span class="label">Outcome</span>
-  <div class="case-body reveal">
-    <h2>From data wrangling to <em>growth</em></h2>
-    <p>The redesign replaced the endless scroll with a modular dashboard: insights pushed to the
-      seller through widgets instead of buried in tables. During beta we mapped seller workflows,
-      refined widget interactions and reworked onboarding so the new mental model held for veteran
-      and new sellers alike. In usability tests with eight sellers, the key tasks ran about 40%
-      faster than on the old screens. The redesign shipped in 2023.</p>
-  </div>
-</section>
 </main>
 
 <nav class="case-next reveal" aria-label="Next case study">

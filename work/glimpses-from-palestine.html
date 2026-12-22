@@ -27,113 +27,88 @@
   <span class="nav-status">Case study</span>
 </nav>
 
-<main>
+<main class="vcase">
 <header class="case-hero">
   <p class="crumbs"><a href="../index.html#work">Work</a> <span class="sep">/</span> VR <span class="sep">/</span> Master Thesis</p>
-  <h1>Glimpses from <em>Palestine</em></h1>
-  <p class="dek">Since 1948, Palestinian refugees have been unable to return home, not even for a visit,
-    and most of their villages have been demolished. This VR application lets users travel through
-    today’s Palestine and back in time, into villages digitally rebuilt from old photographs and maps.</p>
+  <h1>Glimpses from Palestine</h1>
+  <p class="dek">A VR journey through today’s Palestine and back in time, into villages rebuilt from old photographs and maps.</p>
 </header>
 
-<dl class="case-meta reveal">
-  <div><dt>Role</dt><dd>Everything, idea, research, design, build, evaluation (Master thesis)</dd></div>
-  <div><dt>Domain</dt><dd>Virtual Reality · Mobile VR</dd></div>
-  <div><dt>Methods</dt><dd>Design case studies, interviews, expert interviews in VR, thinking aloud, usability testing</dd></div>
-  <div><dt>Tools</dt><dd>Unity, 3D modeling, archival photo & map research</dd></div>
-  <div><dt>Context</dt><dd>M.Sc. HCI, Universität Siegen</dd></div>
-  <div><dt>Outcome</dt><dd>Built, usability-tested, and published at ACM</dd></div>
-</dl>
-
-<figure class="case-figure reveal">
+<figure class="case-figure vc-hero reveal">
   <img src="../assets/img/glimpses-1.webp" alt="The VR location menu, a curved wall of destinations: Jaffa, Haifa, Jerusalem, Jericho, Nablus, Ramallah, Acre">
-  <figcaption>The spatial location menu: Jaffa, Haifa, Jerusalem, Jericho, Nablus, Ramallah, Acre, inside the headset.</figcaption>
 </figure>
 
-<section class="case-section">
-  <span class="label">Context</span>
-  <div class="case-body reveal">
-    <h2>A homeland you can only <em>remember</em></h2>
-    <p>Palestine has lived in political conflict for decades. For the refugees of 1948 and their
-      descendants, return is impossible, the villages they came from were largely demolished, and
-      with each passing generation the living memory of those places fades.</p>
-    <p>The design question was delicate: <strong>can immersive technology carry a place that no longer
-      exists to the people who are not allowed to stand in it?</strong> This was not an entertainment
-      brief. It demanded historical accuracy, emotional care, and a research method that put the
-      diaspora’s own memories at the center.</p>
+<section class="vc-stats reveal" aria-label="At a glance">
+  <div><b>1948</b><span>since then, refugees cannot return, not even to visit</span></div>
+  <div><b>2</b><span>journeys: through space and through time</span></div>
+  <div><b>Thesis</b><span>I did everything, idea to evaluation, Universität Siegen</span></div>
+  <div><b>ACM</b><span>published, peer reviewed</span></div>
+</section>
+
+<section class="vc-block reveal">
+  <p class="vc-label">The problem</p>
+  <h2>A homeland you can only remember</h2>
+  <div class="vc-cards three">
+    <div class="vc-card"><span class="vc-ico" aria-hidden="true">✕</span><h3>No return</h3><p>Refugees can’t stand in the place.</p></div>
+    <div class="vc-card"><span class="vc-ico" aria-hidden="true">▢</span><h3>No village</h3><p>Most were demolished.</p></div>
+    <div class="vc-card"><span class="vc-ico" aria-hidden="true">…</span><h3>Fading memory</h3><p>Less is remembered each generation.</p></div>
   </div>
 </section>
 
-<section class="case-section">
-  <span class="label">Research</span>
-  <div class="case-body reveal">
-    <h2>Interviews across the diaspora</h2>
-    <p>I followed a design case study methodology, grounding every decision in qualitative data:</p>
-    <ul>
-      <li><strong>Interviews with Palestinians in the diaspora:</strong> including people who had lived in the demolished villages themselves.</li>
-      <li><strong>Interviews with non-Palestinians:</strong> to incorporate outside perspectives and check assumptions.</li>
-      <li><strong>Expert interviews conducted inside VR:</strong> evaluating the medium with the medium.</li>
-      <li><strong>Thinking aloud:</strong> to surface user needs and requirements as people moved through the prototype.</li>
-    </ul>
-    <div class="method-row" aria-label="Methods used">
-      <span class="method-chip">Design case studies</span>
-      <span class="method-chip">Diaspora interviews</span>
-      <span class="method-chip">Expert interviews in VR</span>
-      <span class="method-chip">Thinking aloud</span>
-      <span class="method-chip">Usability testing</span>
-    </div>
+<section class="vc-block reveal">
+  <p class="vc-label">How it works</p>
+  <h2>Travelling in space, and in time</h2>
+  <div class="vc-loop" role="img" aria-label="From a spatial menu in the headset, users travel to 360 degree video of Palestine today, or back in time to villages rebuilt in 3D">
+    <div class="vc-node"><b>Today</b><span>360° video of cities in Palestine</span></div>
+    <div class="vc-link"><span>space</span></div>
+    <div class="vc-node"><b>You</b><span>Mobile VR, spatial menu, oral histories</span></div>
+    <div class="vc-link"><span>time</span></div>
+    <div class="vc-node accent"><b>Before</b><span>Demolished villages, rebuilt at their true locations</span></div>
   </div>
 </section>
 
-<figure class="case-figure reveal">
-  <img src="../assets/img/glimpses-2.webp" alt="A hand pointing at a village on an archival aerial photograph">
-  <figcaption>Primary sources: locating the demolished village on archival aerial photographs before reconstruction.</figcaption>
-</figure>
-
-<section class="case-section">
-  <span class="label">Design</span>
-  <div class="case-body reveal">
-    <h2>Travelling in space, <em>and in time</em></h2>
-    <p>The application has two journeys. The first moves through space: 360° video from various
-      locations and cities in Palestine today, letting users visit places they cannot physically reach.</p>
-    <p>The second moves through time: villages that no longer exist were <strong>remodeled in 3D from
-      old photographs and historical maps</strong>, placed at their true locations. Users stand in the
-      village as it looked before its destruction, a reconstruction, not an imagination.</p>
-    <p>The capture process combined <strong>photogrammetry and 360° video</strong> across sites, and the
-      central UX challenge was stitching these massive environments into a continuous, navigable
-      narrative without causing simulator sickness. A spatial UI lets users organically explore
-      the heritage spaces while listening to <strong>embedded local oral histories</strong>.</p>
-    <p>Mobile VR was a deliberate choice: the audience is a global diaspora, and the experience had
-      to run on hardware people actually own, and during public exhibitions, performance was
-      tuned until it ran smoothly even on standalone headsets.</p>
-  </div>
+<section class="vc-block reveal">
+  <p class="vc-label">How I made it</p>
+  <h2>From memories to a working prototype</h2>
+  <ol class="vc-flow">
+    <li><span class="vc-step">01</span><h3>Listen</h3><p>Diaspora, outsiders, experts inside VR</p></li>
+    <li><span class="vc-step">02</span><h3>Archive</h3><p>Old photographs and historical maps</p></li>
+    <li><span class="vc-step">03</span><h3>Rebuild</h3><p>Villages remodeled in 3D</p></li>
+    <li><span class="vc-step">04</span><h3>Capture</h3><p>360° video and photogrammetry</p></li>
+    <li><span class="vc-step">05</span><h3>Test</h3><p>Thinking aloud and usability, in public</p></li>
+  </ol>
 </section>
 
-<div class="case-pull reveal">
-  <blockquote>The brief was never “build a VR app.” It was: return a demolished village to the
-    people who remember it.</blockquote>
-  <cite>design intent, master thesis</cite>
+<div class="case-grid-2 reveal">
+  <figure>
+    <img src="../assets/img/glimpses-2.webp" alt="A hand pointing at a village on an archival aerial photograph">
+    <figcaption>Finding the village on archival aerial photos</figcaption>
+  </figure>
+  <figure>
+    <img src="../assets/img/glimpses-3.webp" alt="Field testing in a public square, a participant looks through a cardboard VR viewer while researchers take notes">
+    <figcaption>Field testing in a public square</figcaption>
+  </figure>
 </div>
 
-<figure class="case-figure reveal">
-  <img src="../assets/img/glimpses-3.webp" alt="Field testing in a public square, a participant looks through a cardboard VR viewer while researchers take notes">
-  <figcaption>Field testing in public: thinking aloud with the prototype, notes in hand.</figcaption>
-</figure>
-
-<section class="case-section">
-  <span class="label">Outcome</span>
-  <div class="case-body reveal">
-    <h2>From idea to <em>tested</em> prototype</h2>
-    <p>As my master thesis, this project was mine end to end: framing the research question,
-      conducting and analyzing the interviews, designing the experience, building the prototype,
-      and closing the loop with usability testing.</p>
-    <p>It remains the clearest expression of how I work, <strong>rigorous methods applied to a deeply
-      human problem, finished as a working artifact rather than a slide deck.</strong></p>
-    <p>The research was later published at ACM as
-      <a href="https://dl.acm.org/doi/10.1145/3742800.3742850" target="_blank" rel="noopener noreferrer" style="color:var(--signal)">
-      “Glimpses from Palestine: Preserving the Inaccessible in VR Technology”</a>, Shawar, Aal &
-      Wulf, carrying the work from prototype to peer-reviewed literature.</p>
+<section class="vc-block reveal">
+  <p class="vc-label">Design choices</p>
+  <div class="vc-cards three">
+    <div class="vc-card"><h3>Mobile VR</h3><p>Runs on hardware the diaspora owns.</p></div>
+    <div class="vc-card"><h3>No sickness</h3><p>Huge scenes stitched into one smooth path.</p></div>
+    <div class="vc-card"><h3>Real, not imagined</h3><p>Reconstruction from sources, not guesswork.</p></div>
   </div>
+</section>
+
+<section class="case-pull reveal">
+  <blockquote>The brief was never “build a VR app.” It was: return a demolished village to the people who remember it.</blockquote>
+</section>
+
+<section class="vc-block reveal">
+  <p class="vc-label">Outcome</p>
+  <h2>From prototype to peer review</h2>
+  <p class="vc-sub">Published at ACM as
+    <a href="https://dl.acm.org/doi/10.1145/3742800.3742850" target="_blank" rel="noopener noreferrer" style="color:var(--signal)">
+    “Glimpses from Palestine: Preserving the Inaccessible in VR Technology”</a>, Shawar, Aal &amp; Wulf.</p>
 </section>
 </main>
 
