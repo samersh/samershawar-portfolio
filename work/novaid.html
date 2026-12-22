@@ -11,7 +11,7 @@
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta name="theme-color" content="#161616">
-<link rel="stylesheet" href="../css/site.css?v=18">
+<link rel="stylesheet" href="../css/site.css?v=19">
 </head>
 <body class="case">
 
@@ -27,180 +27,103 @@
   <span class="nav-status">Case study</span>
 </nav>
 
-<main>
+<main class="vcase">
 <header class="case-hero">
   <p class="crumbs"><a href="../index.html#work">Work</a> <span class="sep">/</span> AI × AR <span class="sep">/</span> Health-tech <span class="sep">/</span> Co-founder</p>
-  <h1>Nov<em>aid</em></h1>
-  <p class="dek">Novaid puts first aid instructions in a bystander’s field of view, hands-free, while
-    an AI reads the patient and a dispatcher watches through the same camera. It started as a
-    HoloLens research project. It is now a company I co-founded, incubated at Qatar Science &amp;
-    Technology Park, with a working iOS MVP and an end-to-end dispatch loop, not yet launched to customers.</p>
+  <h1>Novaid</h1>
+  <p class="dek">Hands-free first aid guidance in a bystander’s view, with an AI reading the patient and a dispatcher on the same camera.</p>
 </header>
-<aside class="tldr reveal" aria-label="At a glance">
-  <h2 class="tldr-h">At a glance</h2>
-  <dl>
-    <div><dt>My role</dt><dd>Co-founder. I lead product and design: research, AR interaction design, prototypes in code, and the AI roadmap.</dd></div>
-    <div><dt>Team and timeline</dt><dd>Three co-founders. Research prototype 2022, company founded 2023, incubated at Qatar Science &amp; Technology Park. iOS MVP built, pre-launch.</dd></div>
-    <div><dt>Outcome</dt><dd><strong>HoloLens test with 6 participants: 6 of 6 completed the CPR sequence without hesitation, about 30% faster task completion.</strong></dd></div>
-  </dl>
-</aside>
 
-
-<dl class="case-meta reveal">
-  <div><dt>Role</dt><dd>Co-founder. I lead product and design: research, AR interaction design, prototypes in code, and the AI roadmap. I also run the company day to day.</dd></div>
-  <div><dt>Team</dt><dd>Three co-founders: product and design, operations and government relations, and me.</dd></div>
-  <div><dt>Timeline</dt><dd>Research prototype 2022 · company founded 2023 · incubated at Qatar Science &amp; Technology Park · iOS MVP built, pre-launch</dd></div>
-  <div><dt>Platform</dt><dd>iOS (Swift, SwiftUI, ARKit, RealityKit), Node/TypeScript backend, LiveKit WebRTC</dd></div>
-  <div><dt>Status</dt><dd>MVP built, NovaidAssist (iOS). Not yet launched to customers.</dd></div>
-  <div><dt>Measures</dt><dd>Time to first correct action, AR annotation drift, guidance latency</dd></div>
-</dl>
-
-<figure class="case-figure reveal">
+<figure class="case-figure vc-hero reveal">
   <img src="../assets/img/novaid-hero.webp" alt="Novaid brand hero, the wordmark with a heart-shaped V over a dark radial gradient, tagline: Every Second Counts, Every Step Guided">
-  <figcaption>Novaid: every second counts, every step guided.</figcaption>
 </figure>
 
-<section class="case-section">
-  <span class="label">Problem</span>
-  <div class="case-body reveal">
-    <h2>The gap before the <em>ambulance</em></h2>
-    <p>Bystanders are first on the scene in almost every emergency and almost none of them act. The
-      instructions exist. People can’t recall them under panic, can’t tell if they’re doing it
-      right, and can’t hold a phone while both hands are on a chest.</p>
-    <p>So the brief was narrow on purpose: support the untrained bystander for the minutes before EMS
-      arrives. Not a medical device. Not a replacement for dispatch. Hands-free, or it doesn’t
-      count.</p>
+<!-- at a glance, as numbers -->
+<section class="vc-stats reveal" aria-label="At a glance">
+  <div><b>6/6</b><span>finished the CPR sequence without hesitation</span></div>
+  <div><b>~30%</b><span>faster task completion with the overlay</span></div>
+  <div><b>3</b><span>co-founders, incubated at Qatar Science &amp; Technology Park</span></div>
+  <div><b>iOS</b><span>MVP built end to end, pre-launch</span></div>
+</section>
+
+<!-- problem -->
+<section class="vc-block reveal">
+  <p class="vc-label">The problem</p>
+  <h2>The gap before the ambulance</h2>
+  <div class="vc-cards three">
+    <div class="vc-card"><span class="vc-ico" aria-hidden="true">?</span><h3>Can’t recall</h3><p>Panic wipes the steps.</p></div>
+    <div class="vc-card"><span class="vc-ico" aria-hidden="true">✓?</span><h3>Can’t check</h3><p>No way to know it’s right.</p></div>
+    <div class="vc-card"><span class="vc-ico" aria-hidden="true">✋✋</span><h3>No free hands</h3><p>Both hands are on the chest.</p></div>
   </div>
 </section>
 
-<section class="case-section">
-  <span class="label">Research</span>
-  <div class="case-body reveal">
-    <h2>Where it <em>started</em></h2>
-    <p>The first version was a master’s-level research project. I facilitated a design thinking
-      process with surveys, interviews, personas and field observation, including time in an
-      emergency dispatch control room to understand what the responder on the other end of the call
-      actually needs.</p>
-    <p>The converged concept: step-by-step guidance rendered in the helper’s field of view, with both
-      hands free.</p>
-    <div class="method-row" aria-label="Methods used">
-      <span class="method-chip">Design thinking</span>
-      <span class="method-chip">Surveys</span>
-      <span class="method-chip">Interviews</span>
-      <span class="method-chip">Personas</span>
-      <span class="method-chip">Field observation</span>
-    </div>
-  </div>
+<!-- journey -->
+<section class="vc-block reveal">
+  <p class="vc-label">How it came together</p>
+  <h2>From thesis to company</h2>
+  <ol class="vc-flow">
+    <li><span class="vc-step">01</span><h3>Research</h3><p>Dispatch room, interviews, personas</p></li>
+    <li><span class="vc-step">02</span><h3>HoloLens</h3><p>Real AR test, 6 participants</p><small>2022</small></li>
+    <li><span class="vc-step">03</span><h3>Company</h3><p>Phone-first, Arabic-first</p><small>2023 · QSTP</small></li>
+    <li><span class="vc-step">04</span><h3>iOS MVP</h3><p>AR guidance, live dispatcher, vitals</p></li>
+    <li class="next"><span class="vc-step">05</span><h3>Dispatch</h3><p>Into Najem via the government service bus</p><small>Next</small></li>
+  </ol>
 </section>
 
 <div class="case-grid-2 reveal">
   <figure>
-    <img src="../assets/img/novaid-2.webp" alt="Emergency dispatch control room with a dispatcher at a multi-screen workstation">
-    <figcaption>Field research: understanding the dispatch side of the EMS gap.</figcaption>
+    <img src="../assets/img/novaid-2.webp" alt="Emergency dispatch control room with a dispatcher at a multi-screen workstation" loading="lazy">
+    <figcaption>Field research in a dispatch room</figcaption>
   </figure>
   <figure>
-    <img src="../assets/img/red-vision-1.webp" alt="Usability test: a participant performs CPR on a manikin guided by an AR pacing counter">
-    <figcaption>Usability testing the first prototype: CPR paced by the AR overlay.</figcaption>
+    <img src="../assets/img/red-vision-1.webp" alt="Usability test: a participant performs CPR on a manikin guided by an AR pacing counter" loading="lazy">
+    <figcaption>CPR paced by the AR overlay</figcaption>
   </figure>
 </div>
 
-<section class="case-section">
-  <span class="label">Prototype</span>
-  <div class="case-body reveal">
-    <h2>Proving it on <em>HoloLens</em></h2>
-    <p>We built the first generation in Unity on HoloLens, real AR rather than a video mock-up, so
-      testing measured the real thing: overlay legibility during physical effort, instruction
-      timing, and whether the guidance cut hesitation.</p>
-    <p>Six participants tested it. All six completed the CPR sequence without hesitation, with the
-      overlay pacing them instead of freezing at step one, and finished about 30% faster.</p>
-    <p>The quieter lesson: the headset was the least important decision in the project. Nobody carries
-      a HoloLens to an accident. If this was going to work, it had to work on the phone already in
-      their pocket.</p>
+<!-- how it works -->
+<section class="vc-block reveal">
+  <p class="vc-label">How it works</p>
+  <h2>One call, three parties</h2>
+  <div class="vc-loop" role="img" aria-label="The bystander's phone connects to a dispatcher by live video and to an AI that reads the patient's vitals from the camera">
+    <div class="vc-node"><b>Bystander</b><span>AR steps anchored on the patient</span></div>
+    <div class="vc-link"><span>live video + audio</span></div>
+    <div class="vc-node"><b>Dispatcher</b><span>Sees the scene, draws “press here”</span></div>
+    <div class="vc-link"><span>vitals stream</span></div>
+    <div class="vc-node accent"><b>AI</b><span>Reads pulse from the face, flags anomalies</span></div>
   </div>
 </section>
 
-<div class="case-pull reveal">
-  <blockquote>Both hands belong to the patient. The interface had to live somewhere else,
-    so we put it in the air.</blockquote>
-  <cite>concept rationale</cite>
-</div>
-
-<section class="case-section">
-  <span class="label">Company</span>
-  <div class="case-body reveal">
-    <h2>From thesis to <em>co-founder</em></h2>
-    <p>That lesson is why Novaid became a company instead of a paper. I co-founded it with two
-      partners, took it into incubation at Qatar Science & Technology Park, and set three constraints
-      for the product: phone-first, Arabic-first, and built to plug into the national dispatch system
-      rather than around it.</p>
-    <p>My job split three ways: product and design decisions, prototypes in code so the team could
-      test real interactions early, and the pitch and partnership work that keeps a young
-      company alive.</p>
-  </div>
-</section>
-
-<section class="case-section" id="build">
-  <span class="label">Build</span>
-  <div class="case-body reveal">
-    <h2>What’s <em>built</em></h2>
-    <p>MVP Phase 1 is NovaidAssist, an iOS app plus the backend that connects a bystander, a
-      dispatcher and the patient’s vitals in one call.</p>
-    <p>What’s built and working end to end:</p>
-    <ul>
-      <li><strong>Hands-free guidance in AR</strong>, with 3D instructions anchored to the scene through the phone camera.</li>
-      <li><strong>A live video and audio link to a dispatcher</strong> over WebRTC, with geo-dispatch so the nearest responder gets the call.</li>
-      <li><strong>Camera-based vital signs</strong> (remote photoplethysmography) read from the patient’s face, with on-device limits and a server-side anomaly check.</li>
-      <li><strong>An end-to-end dispatch loop:</strong> call placed, responder connected, guidance delivered, vitals streamed.</li>
-    </ul>
-    <p>The design problem I’m proudest of is annotation drift. A dispatcher drawing “press here” on
-      the video has to stay on the patient’s chest when the phone moves. I designed a five-tier
-      fallback for anchoring those annotations: LiDAR depth, depth unprojection, feature points,
-      plane estimation, then a camera-space fallback, so the annotation degrades gracefully instead
-      of floating off into the room.</p>
-    <p>I designed this AI-first. Research synthesis, scenario writing and the first working SwiftUI and
-      ARKit prototypes all came out of Claude and Claude Code. Figma came in only for final screens,
-      after the interaction already worked on a device.</p>
-  </div>
-</section>
-
-<figure class="case-figure reveal">
-  <img src="../assets/img/novaid-1.webp" alt="View through the AR headset during CPR practice: a compression counter at 30, hand-position icon, and clinician telepresence info">
-  <figcaption>Through the rescuer’s eyes: compression pacing, hand position, and the dispatcher’s annotations.</figcaption>
+<figure class="case-figure vc-wide reveal">
+  <img src="../assets/img/novaid-1.webp" alt="View through the AR headset during CPR practice: a compression counter at 30, hand-position icon, and clinician telepresence info" loading="lazy">
+  <figcaption>Through the rescuer’s eyes: pacing, hand position, dispatcher annotations</figcaption>
 </figure>
 
-<section class="case-section">
-  <span class="label">Testing</span>
-  <div class="case-body reveal">
-    <h2>Designed under <em>stress</em></h2>
-    <p>We tested in simulated emergencies, not usability labs. Two findings drove the design:</p>
-    <ul>
-      <li>The interface must never cover the patient. Every overlay is pushed to the edges or anchored off-body.</li>
-      <li>Guidance that arrives late is guidance that didn’t arrive. Latency budgets are a design constraint, not an engineering afterthought.</li>
-    </ul>
+<!-- hardest problem -->
+<section class="vc-block reveal">
+  <p class="vc-label">Hardest design problem</p>
+  <h2>Keeping “press here” on the chest</h2>
+  <p class="vc-sub">When the phone moves, the annotation falls back step by step instead of floating away.</p>
+  <ol class="vc-ladder">
+    <li><b>1</b>LiDAR depth</li>
+    <li><b>2</b>Depth unprojection</li>
+    <li><b>3</b>Feature points</li>
+    <li><b>4</b>Plane estimation</li>
+    <li><b>5</b>Camera-space fallback</li>
+  </ol>
+</section>
+
+<!-- rules -->
+<section class="vc-block reveal">
+  <p class="vc-label">What testing taught</p>
+  <div class="vc-cards two">
+    <div class="vc-card"><h3>Never cover the patient</h3><p>Overlays live at the edges or off-body.</p></div>
+    <div class="vc-card"><h3>Late guidance is no guidance</h3><p>Latency is a design constraint.</p></div>
   </div>
 </section>
 
-<section class="case-section">
-  <span class="label">What’s next</span>
-  <div class="case-body reveal">
-    <h2>Into the <em>dispatch system</em></h2>
-    <p>Najem, Qatar’s national dispatch system, can’t be connected to directly; every link goes
-      through a government service bus. So the next phase is procurement and integration work as much
-      as product work: a standard outbound payload now, an admin dashboard for responders, and the AI
-      layer (we call it NAI) learning to assess the patient, not just read a pulse.</p>
-  </div>
-</section>
-
-<section class="case-section">
-  <span class="label">What I learned</span>
-  <div class="case-body reveal">
-    <h2>Three <em>things</em></h2>
-    <p>Emerging tech is only as good as the research under it. The HoloLens was a distraction. The
-      dispatch room visit was the whole product.</p>
-    <p>Prototype in code or you’re guessing. An AR interaction in Figma is a drawing. On a phone,
-      pointed at a person, it’s a decision.</p>
-    <p>Founding a company is a design project with a worse feedback loop.</p>
-  </div>
+<section class="case-pull reveal">
+  <blockquote>Both hands belong to the patient. The interface had to live somewhere else, so we put it in the air.</blockquote>
 </section>
 </main>
 
