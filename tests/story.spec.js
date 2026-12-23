@@ -110,7 +110,7 @@ test.describe("story", () => {
     await first.click();
     const dlg = page.locator("dialog.lb");
     await expect(dlg).toHaveAttribute("open", "");
-    await expect(dlg.locator("figure img")).toHaveAttribute("src", /\.jpg$/);
+    await expect(dlg.locator("figure img")).toHaveAttribute("src", /\.(webp|jpg)$/);
     const cap = dlg.locator(".lbcap");
     await expect(cap).toContainText(/1 \/ \d/);
     const uniquePhotos = await page.locator('.chap[data-i="0"] [data-lb]').evaluateAll((b) => new Set(b.map((x) => x.dataset.lb)).size);

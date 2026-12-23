@@ -19,7 +19,7 @@ The centrepiece. Six full-screen photo chapters in the order Samer lived them, t
 2. WHEN GSAP is absent or reduced motion is on, THE SYSTEM SHALL render every chapter at full opacity with the photo at a static scale. (FR-24)
 
 ### R4. Lightbox
-1. Every `.th` and `.bgcap` SHALL carry `data-lb` (image URL) and `data-cap` (caption). (FR-25)
+1. Every `.th` and `.bgcap` SHALL carry `data-lb` (WebP image URL) and `data-cap` (caption). (FR-25)
 2. WHEN one is activated, `dialog.lb` SHALL open with `showModal()`, show the photo at most 92vw by 82vh, the caption, and "n / total" when the chapter has more than one photo.
 3. The group SHALL be the chapter's unique photos in DOM order, each photo once; the pill opens the entry of the photo it shows. The counter for the first photo reads 1. (A falsy-index bug here was caught by the suite on 2026-12-23: the first photo was pushed twice and opened at the end.)
 4. Previous/next buttons SHALL be 44px, disabled at the ends; ArrowLeft/ArrowRight SHALL step; Escape and a click on the backdrop SHALL close.

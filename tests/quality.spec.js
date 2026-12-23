@@ -61,12 +61,12 @@ test.describe("homepage gates", () => {
     expect(parseFloat(anim) || 0).toBeLessThanOrEqual(0.01);
   });
 
-  test("NFR-07 third parties limited to Google Fonts and jsDelivr; no cookies", async ({ page }) => {
+  test("NFR-07 the only third party is jsDelivr (GSAP); fonts are self-hosted; no cookies", async ({ page }) => {
     const hosts = new Set();
     page.on("request", (r) => { const u = new URL(r.url()); if (u.hostname !== "127.0.0.1") hosts.add(u.hostname); });
     await page.goto("/index.html");
     await page.waitForTimeout(800);
-    for (const h of hosts) expect(h).toMatch(/^(fonts\.googleapis\.com|fonts\.gstatic\.com|cdn\.jsdelivr\.net)$/);
+    for (const h of hosts) expect(h).toBe("cdn.jsdelivr.net");
     expect(await page.context().cookies()).toEqual([]);
   });
 });

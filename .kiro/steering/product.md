@@ -24,5 +24,5 @@ Senior product designer who starts from research and ships. Hands-on with hardwa
 ## Out of scope
 - Blog or CMS. Writing lives on Medium and is linked.
 - Analytics dashboards, forms, backends. The site is static and has no server code.
-- Dark/light toggle. The homepage is dark by design; case pages are light by design.
+- Dark/light toggle. The whole site is dark by design (case pages joined the homepage theme on 2026-12-22).
 - Partner logos. Permission was not available, so partners are a text list.

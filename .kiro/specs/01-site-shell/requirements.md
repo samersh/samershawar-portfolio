@@ -12,8 +12,8 @@ The shell is everything every page shares: tokens, type, nav, favicon, footer gr
 3. WHEN either file changes, the maintainer SHALL bump N on every page in the same commit.
 
 ### R2. Token system
-**User story:** As a reader, I want the homepage and case pages to feel like one site even though one is dark and one is light.
-1. `:root` SHALL define the light set; `body.home` SHALL redefine the same names for dark.
+**User story:** As a reader, I want the homepage and case pages to feel like one site.
+1. `:root` SHALL define the light set; `body.home` and `body.case` SHALL redefine the same names for dark. Every page is dark today.
 2. Orange SHALL exist as `--signal`, `--signal-text` and `--signal-deep` with the contrast roles in `tech.md`.
 3. No component SHALL flip the token set except by the documented `body.home` rule. (FR-32 forbids a light band on the homepage.)
 

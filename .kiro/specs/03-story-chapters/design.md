@@ -6,7 +6,7 @@ section.section.story#story
   .sec-head.reveal  (label "Story", h2 data-ghost "How I got here")
   .journey
     article.chap[data-i=0..5][style="--pos: …; --pos-m: …"]
-      .bg[aria-hidden] > img (first eager, rest lazy)
+      .bg[aria-hidden] > img (all lazy since 2026-12-22, so the hero wins the first paint)
       .inner > .where, .cfig > small, h3, p, .strip > button.th[data-lb][data-cap] > img, p.pnames > .plabel + a…
       button.bgcap[data-lb][data-cap]
   dialog.lb[aria-label] > button.lb-close, figure > img + figcaption.lbcap, button.lb-prev, button.lb-next
@@ -16,13 +16,13 @@ section.section.story#story
 ## Photos
 | Chapter | Background | Strip |
 |---|---|---|
-| 01 | story/vecbox-easylimb.jpg (50% 30%) | makerfaire, machine, kit, easylimb-slide |
-| 02 | story/siegen-hololens.jpg | fablab-1, fablab-2, pepper |
-| 03 | story/waseda-okuma.jpg (mobile 50% 78%) | denso-hand, robot-hand-1, akihabara, yokohama |
-| 04 | img/workshop-2.jpg | (none; workshop-3 moved to the contact band) |
-| 05 | img/clove-hero.jpg (50% 0%) | affinity-live, heatmap, wire-1 |
-| 06 | img/novaid-hero.jpg (100% 50%, mobile 62%) | novaid-1, novaid-2 |
-Removed on request: siegen-river.jpg.
+| 01 | story/vecbox-easylimb.webp (50% 30%) | makerfaire, machine, kit, easylimb-slide |
+| 02 | story/siegen-hololens.webp | fablab-1, fablab-2, pepper |
+| 03 | story/waseda-okuma.webp (mobile 50% 78%) | denso-hand, robot-hand-1, akihabara, yokohama |
+| 04 | img/workshop-2.webp | (none; workshop-3 moved to the contact band) |
+| 05 | img/clove-hero.webp (50% 0%) | affinity-live, heatmap, wire-1 |
+| 06 | img/novaid-hero.webp (100% 50%, mobile 62%) | novaid-1, novaid-2 |
+Removed on request: siegen-river.webp.
 
 ## CSS
 `.chap` flex, `isolation: isolate`, `overflow: hidden`, `.bg` absolute z -1 with `::after` gradient (90deg 0.96→0.18 plus a bottom 0.75→0 fade). Desktop media: sticky stack plus a top shadow to separate layers. Height media queries at 820px and 600px. Lightbox styles under `/* lightbox */`.

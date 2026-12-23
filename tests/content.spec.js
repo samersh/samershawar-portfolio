@@ -22,8 +22,9 @@ test.describe("content rules", () => {
     const card = await page.locator("#work .feat-card").first().innerText();
     expect(card).toContain("not yet launched to customers");
     await page.goto("/work/novaid.html");
-    const text = await page.locator("main, body").first().innerText();
-    expect(text).toContain("not yet launched to customers");
+    const text = await page.locator("body").innerText();
+    expect(text).toMatch(/not yet launched|pre-launch/);
+    expect(text).not.toMatch(/launched to customers|live with customers|shipped to customers/i);
   });
 
   test("CR-04 no banned words in Samer's own copy (quotes and the paper abstract are verbatim and exempt)", async ({ page }) => {

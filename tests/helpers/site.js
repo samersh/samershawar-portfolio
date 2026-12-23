@@ -6,13 +6,15 @@ const CASE_PAGES = [
 const FEATURED_PAGES = ["/work/novaid.html", "/work/clove.html", "/work/modeling-ui.html"];
 const ALL_PAGES = ["/index.html", ...CASE_PAGES];
 
-// Attach before page.goto. Third-party fetch failures (fonts, CDN) are not site bugs and are ignored.
+// Attach before page.goto. Only errors raised by the site's own documents count: messages from third-party
+// frames (the Google Drive video previews on four case pages) and CDN fetch failures are not site bugs.
 function collectErrors(page) {
   const errors = [];
   page.on("console", (m) => {
     if (m.type() !== "error") return;
     const url = (m.location() && m.location().url) || "";
-    if (/gstatic|googleapis|jsdelivr/.test(url)) return;
+    if (/jsdelivr/.test(url)) return;
+    if (url && !/^https?:\/\/127\.0\.0\.1(:\d+)?\//.test(url)) return;
     if (/ERR_INTERNET_DISCONNECTED|ERR_NAME_NOT_RESOLVED|ERR_CONNECTION/.test(m.text())) return;
     errors.push(m.text());
   });
@@ -32,6 +34,7 @@ async function revealAll(page) {
 
 // Runs in the page. Checks every visible text node for WCAG contrast and minimum size,
 // and every control for a 24px target (inline text links are exempt, as in WCAG 2.5.8).
+// Text inside aria-hidden elements is decorative and skipped.
 function auditPage() {
   const parse = (s) => {
     const m = /rgba?\(([^)]+)\)/.exec(s || "");
@@ -77,6 +80,7 @@ function auditPage() {
     if (!node.nodeValue.trim()) continue;
     const el = node.parentElement;
     if (!el || el.closest("script,style,noscript,template")) continue;
+    if (el.closest('[aria-hidden="true"]')) continue; // decorative glyphs, exempt from the contrast gate
     const dlg = el.closest("dialog");
     if (dlg && !dlg.open) continue;
     if (!shown(el) || !ancestorsShown(el)) continue;

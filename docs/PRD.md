@@ -25,7 +25,7 @@ Out: CMS, blog, forms, analytics UI, theme toggle, partner logos, multi-language
 1. Story before work. The reader meets the person, then the proof.
 2. One number, one place. A figure appears once, where it was earned.
 3. Nothing invented. Every claim traces to `content.md`.
-4. One world. Dark homepage, light case pages, same type, same orange, same nav.
+4. One world. Dark everywhere since 2026-12-22, same type, same orange, same nav.
 5. Works without JavaScript. Motion is an enhancement; content never depends on it.
 6. Verified before pushed. The checklist in `tech.md` runs on every change.
 
@@ -36,7 +36,7 @@ Out: CMS, blog, forms, analytics UI, theme toggle, partner logos, multi-language
 | 02 | Hero | `02-hero` |
 | 03 | Story chapters: six full-screen photo chapters, stacking scroll, lightbox | `03-story-chapters` |
 | 04 | Selected work: three featured cards, eleven more | `04-selected-work` |
-| 05 | Case study pages: shared template, 15 pages | `05-case-study-pages` |
+| 05 | Case study pages: visual-first dark template, 15 pages | `05-case-study-pages` |
 | 06 | Kind words: three quotes, partner list | `06-kind-words` |
 | 07 | Writing: ACM paper, four Medium articles | `07-writing` |
 | 08 | Contact band and footer | `08-contact` |
@@ -46,9 +46,9 @@ Out: CMS, blog, forms, analytics UI, theme toggle, partner logos, multi-language
 
 ## 7. Non-functional requirements
 - Accessibility: WCAG 2.1 AA contrast; text at or above 12px; targets at or above 24px; keyboard-operable lightbox; reduced-motion honoured.
-- Performance: no framework, one CSS and one JS file plus GSAP from CDN; images at most 1800px on the long side; first story photo eager, the rest lazy; assets immutable-cached for a year.
+- Performance: no framework, one CSS and one JS file plus GSAP from CDN; self-hosted fonts, preloaded; images WebP, at most 1800px on the long side, story photos lazy; assets immutable-cached for a year.
 - Compatibility: evergreen Chrome, Safari, Firefox, Edge; iOS Safari 15.4+ (needs `<dialog>` and `svh`).
-- Privacy: no cookies, no analytics scripts, no third-party requests other than Google Fonts and jsDelivr.
+- Privacy: no cookies, no analytics scripts. Third parties: jsDelivr for GSAP, and Google Drive video previews in iframes on four older case pages (babylon, filo, religious-robot, shared-canvas).
 - Security headers: `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`.
 
 ## 8. Content model
@@ -66,6 +66,7 @@ The story is six chapters in lived order, each with: location label, big figure,
 | 2026-12-20 | Favicon from the signature; S flourish at small sizes | full signature illegible at 16px |
 | 2026-12-21 | Headings chained, no repeated "Then" | Samer: boring |
 | 2026-12-21 | MIS degree added to story and CV | Samer |
+| 2026-12-22 | WebP images, self-hosted fonts, case pages dark and rebuilt as visual-first (stats, cards, flows) | a separate Claude session, commits 0f4b4e6 to 8af74d3 |
 | 2026-12-23 | Specs, steering and a Playwright suite written for the built site | Samer: spec-driven development. First run found a lightbox bug (first photo opened at 6 / 6, duplicated in the group) and a cache-version mismatch between homepage and case pages; both fixed |
 
 ## 10. Open items
@@ -73,4 +74,6 @@ The story is six chapters in lived order, each with: location label, big figure,
 - Tokyo chapter figure "2 continents, one robot" is playful next to the others; Samer has not ruled on it.
 - `work/botim.html` exists but is not linked from the homepage. Decide: link it as a 15th card or delete it.
 - Two Higgsfield hero videos (3.2 MB) remain in `assets/video` unreferenced.
+- 22 MB of JPEG originals remain next to the WebP files, unreferenced by any page. Delete them or move them out of the deploy (they are served but never requested).
+- The 2026-12-22 case page rewrite has not had a content pass against `content.md`; the featured three were spot-checked (Novaid: 6/6, ~30%, pre-launch; all correct).
 - Higgsfield Plus trial auto-renews unless cancelled.

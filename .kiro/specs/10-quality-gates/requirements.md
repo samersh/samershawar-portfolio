@@ -11,7 +11,7 @@ Every push is preceded by the same checks. They were run by hand in the browser 
 ### R2. Gates (each a test)
 1. NFR-01: homepage and all 15 case pages produce zero `console.error` and zero `pageerror`.
 2. NFR-02: `scrollWidth - clientWidth === 0` at 375, 1024, 1280, 1366.
-3. NFR-03: contrast audit, every visible text node ≥ 4.5:1 (3:1 large) against the computed background; story text is checked against paper at the overlay alpha.
+3. NFR-03: contrast audit, every visible text node ≥ 4.5:1 (3:1 large) against the computed background colour; text inside `aria-hidden` elements is decorative and skipped.
 4. NFR-04: no visible text node under 12px; no visible `a, button` under 24px wide or tall (lightbox buttons when open count too).
 5. FR-01: a single `site.css?v=` value across all pages; same for `main.js?v=`.
 6. FR-05, FR-33: every internal href on the homepage and every case page resolves with status 200 and, for anchors, to an element with that id.

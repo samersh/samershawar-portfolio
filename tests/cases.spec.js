@@ -1,4 +1,4 @@
-// Spec 05 case study pages: FR-40, FR-41, NFR-01, NFR-02 on all fifteen pages.
+// Spec 05 case study pages (visual-first template, 2026-12-22): FR-40, FR-41, NFR-01, NFR-02 on all fifteen pages.
 const { test, expect } = require("@playwright/test");
 const { CASE_PAGES, FEATURED_PAGES, collectErrors, horizontalOverflow, revealAll, auditPage } = require("./helpers/site");
 
@@ -10,19 +10,30 @@ test.describe("case study pages", () => {
       await page.goto(url);
       await expect(page).toHaveTitle(/ · Samer Shawar$/);
       expect((await page.title()).split(" · ").length).toBeGreaterThanOrEqual(3);
-      await expect(page.locator("nav.site-nav .nav-status")).not.toBeEmpty();
-      await expect(page.locator(".case-hero h1")).toHaveCount(1);
-      await expect(page.locator(".case-hero .crumbs")).toHaveCount(1);
-      await expect(page.locator(".case-hero .dek")).toHaveCount(1);
-      await expect(page.locator(".case-meta")).toHaveCount(1);
-      expect(await page.locator(".case-section").count()).toBeGreaterThanOrEqual(3);
-      const sections = page.locator(".case-section");
-      for (let i = 0; i < (await sections.count()); i++) {
-        await expect(sections.nth(i).locator(".label").first(), `${url} section ${i} label`).toHaveCount(1);
-        await expect(sections.nth(i).locator("h2").first(), `${url} section ${i} h2`).toHaveCount(1);
-      }
+      await expect(page.locator("body")).toHaveClass(/\bcase\b/);
+      const nav = page.locator("nav.site-nav");
+      await expect(nav.locator('a[href="../index.html#work"]')).toHaveCount(1);
+      await expect(nav.locator('a[href="../index.html#story"]')).toHaveCount(1);
+      await expect(nav.locator('a[href="../index.html#contact"]')).toHaveCount(1);
+      await expect(nav.locator(".nav-status")).not.toBeEmpty();
+      await expect(page.locator("main.vcase")).toHaveCount(1);
+      const hero = page.locator(".case-hero");
+      await expect(hero.locator("h1")).toHaveCount(1);
+      await expect(hero.locator(".crumbs a[href='../index.html#work']")).toHaveCount(1);
+      await expect(hero.locator(".dek")).toHaveCount(1);
+      await expect(page.locator(".vc-stats")).toHaveCount(1);
+      expect(await page.locator(".vc-stats b").count(), "stat figures").toBeGreaterThanOrEqual(3);
+      expect(await page.locator(".vc-block").count(), "blocks").toBeGreaterThanOrEqual(3);
+      expect(await page.locator(".vc-block .vc-label").count(), "labels").toBeGreaterThanOrEqual(3);
+      expect(await page.locator(".vc-block h2").count(), "headings").toBeGreaterThanOrEqual(2);
+      expect(await page.locator(".case-figure img").count(), "figures").toBeGreaterThanOrEqual(1);
       await expect(page.locator(".mini-footer")).toHaveCount(1);
       await expect(page.locator(".progress-bar")).toHaveCount(1);
+      const next = page.locator(".case-next");
+      if (await next.count()) await expect(next.locator("a[href$='.html']").first()).toHaveAttribute("href", /^[a-z0-9-]+\.html$/);
+      // the dark token set: the page background is the homepage paper
+      const bg = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);
+      expect(bg).toBe("rgb(22, 22, 22)");
       expect(await horizontalOverflow(page), "horizontal overflow").toBe(0);
       expect(errors, "console errors").toEqual([]);
     });
@@ -42,8 +53,14 @@ test.describe("case study pages", () => {
     });
   }
 
-  test("FR-41 fifteen pages exist; the homepage links fourteen", async ({ request }) => {
-    for (const url of CASE_PAGES) expect((await request.get(url)).status(), url).toBe(200);
+  test("FR-41 fifteen pages exist; the homepage links fourteen; every next-case link resolves", async ({ request }) => {
+    for (const url of CASE_PAGES) {
+      const r = await request.get(url);
+      expect(r.status(), url).toBe(200);
+      const html = await r.text();
+      const m = html.match(/class="case-next[\s\S]*?href="([a-z0-9-]+\.html)"/);
+      if (m) expect((await request.get("/work/" + m[1])).status(), `${url} next → ${m[1]}`).toBe(200);
+    }
     const index = await (await request.get("/index.html")).text();
     const linked = new Set(index.match(/href="work\/[a-z0-9-]+\.html"/g));
     expect(linked.size).toBe(14);

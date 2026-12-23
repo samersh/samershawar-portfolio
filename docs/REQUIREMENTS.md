@@ -30,7 +30,7 @@ Numbered so specs and tests can reference them. FR = functional, NFR = non-funct
 - FR-33 ✅ Every project link SHALL resolve to an existing file in `work/`.
 
 ## Case pages
-- FR-40 ✅ Each case page SHALL follow the template: dark nav with a status word (Case study, Earlier work, Independent study), hero with crumbs and dek, meta grid, an At a glance block where the project has outcomes, labelled sections, next-case footer, reading progress bar.
+- FR-40 ✅ Each case page SHALL use the dark token set and the visual-first template: nav with a status word (Case study, Earlier work, Independent study), hero with crumbs, h1 and dek, a stats strip of at least three figures, at least three labelled blocks, at least one figure, a next-case nav (all but botim), the mini footer and the reading progress bar.
 - FR-41 ✅ Fifteen case pages SHALL exist; ⏳ fourteen are linked, botim is not (decision pending).
 
 ## Kind words, writing, contact
@@ -45,15 +45,15 @@ Numbered so specs and tests can reference them. FR = functional, NFR = non-funct
 ## Content
 - CR-01 ✅ No em or en dash anywhere in page copy.
 - CR-02 ✅ Every number on the homepage appears in `content.md`, once in the story and at most once more on its Work card.
-- CR-03 ✅ Novaid is described as an MVP not yet launched to customers, never as shipped.
+- CR-03 ✅ Novaid is described as an MVP not yet launched ("not yet launched to customers" on the homepage, "pre-launch" on its page), never as shipped.
 - CR-04 ✅ No banned words (see `content.md`).
 
 ## Non-functional
 - NFR-01 ✅ Zero console errors on homepage and every case page.
 - NFR-02 ✅ No horizontal overflow at 375, 1024, 1280 and 1366 wide.
-- NFR-03 ✅ All text contrast ≥ 4.5:1 (≥ 3:1 large) against the computed background colour. Story text is measured against the dark paper; the overlay gradient holds the photo at or below 14% under the text column on desktop and 12% behind the text on mobile, which keeps that measurement honest.
+- NFR-03 ✅ All text contrast ≥ 4.5:1 (≥ 3:1 large) against the computed background colour; decorative glyphs in `aria-hidden` elements are exempt. Story text is measured against the dark paper; the overlay gradient holds the photo at or below 14% under the text column on desktop and 12% behind the text on mobile, which keeps that measurement honest.
 - NFR-04 ✅ No text under 12px; no interactive element under 24px in either dimension.
 - NFR-05 ✅ `prefers-reduced-motion` disables GSAP, reveals and the photo transform.
 - NFR-06 ✅ Assets served with a one-year immutable cache; HTML not cached beyond defaults.
-- NFR-07 ✅ No cookies, no analytics, third parties limited to Google Fonts and jsDelivr.
+- NFR-07 ✅ No cookies, no analytics, fonts self-hosted. Third parties: jsDelivr for GSAP on every page, and Google Drive video previews embedded on babylon, filo, religious-robot and shared-canvas.
 - NFR-08 ✅ Playwright suite in `tests/` covers FR-01 to FR-70, FR-80, CR-01 to CR-04 and NFR-01 to NFR-05, NFR-07, and passes against the local server (`npm test`, 180 tests across three viewports).

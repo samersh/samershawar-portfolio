@@ -16,7 +16,9 @@ inclusion: always
 ├── css/site.css               the only stylesheet
 ├── js/main.js                 the only script
 ├── assets/
-│   ├── img/                   case imagery, portrait, signature, favicons
+│   ├── fonts/                 Inter and Inter Tight, variable WOFF2, latin and latin-ext
+│   ├── img/                   WebP case imagery, portrait (+ portrait-760), signature, favicons; JPEG originals still present, unreferenced
+│   ├── img/thumbs/            WebP thumbnails for work cards and story strips
 │   ├── img/story/             photos used by the story chapters
 │   ├── video/                 two Higgsfield hero loops, currently unreferenced
 │   ├── samer-shawar-cv.pdf    built by tools/build_cv.py
@@ -35,11 +37,11 @@ inclusion: always
 ## Homepage order (ids)
 `#top` hero, `#story` (sec-head + `.journey` with six `.chap`), `#work` (three `.feat-card`, `.more-head`, eleven `.proj-card`), `#words`, `#writing`, `#contact` (`.cta-band` + `.contact-foot`).
 
-## Case page order
-`nav.site-nav` (dark, links Work / Story / Contact and a "Case study" status) → `.case-hero` (crumbs, h1, dek) → `.case-meta` (role, timeline, tools) → `.tldr` "At a glance" → `.case-section` blocks each with a `.label` and h2 → `.mini-footer` with next case.
+## Case page order (visual-first template, 2026-12-22)
+`nav.site-nav` (links Work / Story / Contact and a status word) → `main.vcase` → `.case-hero` (crumbs, h1, dek) → `figure.case-figure.vc-hero` → `.vc-stats` (three or four big figures) → `.vc-block` sections (`.vc-label`, h2, then cards, a flow, a ladder, a loop or steps) with `.case-figure` images between them → `.case-pull` quote → `nav.case-next` → `footer.mini-footer`.
 
 ## Where things go
-- New case study: copy the closest existing page in `work/`, keep the section grammar, add a `.proj-card` to the More Work grid, renumber the ordinals.
+- New case study: copy the closest existing page in `work/`, keep the `vc-*` grammar (stats first, then blocks), convert images to WebP, add a `.proj-card` to the More Work grid, renumber the ordinals, point the previous last page's `.case-next` at it.
 - New photo for the story: resize to 1800 on the long side, drop into `assets/img/story/`, add a `.th` button with `data-lb` and `data-cap`.
 - New section on the homepage: `<section class="section" id="…">` with a `.sec-head` carrying `data-ghost`, and a nav link only if it earns one.
 - Anything exploratory: `drafts/`, which never deploys.

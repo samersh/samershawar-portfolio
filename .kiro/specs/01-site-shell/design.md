@@ -4,7 +4,7 @@
 Defined once in `css/site.css` lines 1 to 60 (`:root`) and the `body.home` block. Paper `#161616`, paper-deep `#1f1f1f`, ink white, ink-soft `#c9c5bd`, ink-faint `#9a968e`, hairline 9% white. Light set: paper white, ink `#0c0c0c`, hairline 10% black.
 
 ## Type
-Inter Tight 800 for display at `clamp()` sizes; Inter 400/500/600 for body at 17px/1.6. Labels: Inter 600, 0.78rem, 0.12em tracking, uppercase, orange.
+Inter Tight 800 for display at `clamp()` sizes; Inter 400/500/600 for body at 17px/1.6. Both are self-hosted variable WOFF2 files in `assets/fonts/` (Latin and Latin-ext subsets), declared at the top of `site.css` and preloaded. Labels: Inter 600, 0.78rem, 0.12em tracking, uppercase, orange.
 
 ## Nav
 Fixed, 62px tall, `--nav-bg` at 88% with backdrop blur. Signature PNG inverted via CSS on dark. Active state is a 2px orange underline. On case pages the "Case study" status has an orange dot.
