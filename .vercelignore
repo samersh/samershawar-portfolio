@@ -1,2 +1,10 @@
+.kiro/
+docs/
+tests/
+tools/
+drafts/
 serve.py
+node_modules/
 .claude/
+test-results/
+.venv/

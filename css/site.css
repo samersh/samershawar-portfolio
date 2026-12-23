@@ -517,7 +517,7 @@ body.case .mini-footer { border-top: 1px solid var(--hairline); }
 .vc-flow li.next .vc-step { background: transparent; border: 2px dashed var(--signal); color: var(--signal); }
 .vc-flow h3 { font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; color: #fff; margin-bottom: 0.3rem; }
 .vc-flow p { font-size: 0.9rem; color: var(--ink-soft); line-height: 1.4; }
-.vc-flow small { display: inline-block; margin-top: 0.5rem; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-faint); }
+.vc-flow small { display: inline-block; margin-top: 0.5rem; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-faint); }
 .vc-loop { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; align-items: center; gap: 0.6rem; }
 .vc-node { background: var(--paper-deep); border: 1px solid var(--line-2); border-radius: var(--radius); padding: 1.4rem; text-align: center; min-height: 8.5rem; display: flex; flex-direction: column; justify-content: center; }
 .vc-node.accent { border-color: var(--signal); box-shadow: 0 0 0 4px rgba(240, 88, 42, 0.12); }
@@ -525,7 +525,7 @@ body.case .mini-footer { border-top: 1px solid var(--hairline); }
 .vc-node span { font-size: 0.9rem; color: var(--ink-soft); line-height: 1.4; }
 .vc-link { display: flex; flex-direction: column; align-items: center; gap: 0.4rem; min-width: 6.5rem; }
 .vc-link::before { content: "⇄"; font-size: 1.6rem; color: var(--signal); line-height: 1; }
-.vc-link span { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-faint); text-align: center; }
+.vc-link span { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-faint); text-align: center; }
 .vc-ladder { list-style: none; display: grid; gap: 0.5rem; max-width: 40rem; }
 .vc-ladder li { display: flex; align-items: center; gap: 1rem; background: var(--paper-deep); border: 1px solid var(--hairline); border-radius: 999px; padding: 0.7rem 1.2rem; color: #fff; font-weight: 500; }
 .vc-ladder li:nth-child(2) { margin-left: 1.5rem; } .vc-ladder li:nth-child(3) { margin-left: 3rem; } .vc-ladder li:nth-child(4) { margin-left: 4.5rem; } .vc-ladder li:nth-child(5) { margin-left: 6rem; }

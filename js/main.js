@@ -196,7 +196,7 @@
       var btns = [].slice.call(c.querySelectorAll("[data-lb]"));
       // the caption pill opens the same photo as the first thumbnail; keep one entry per photo
       var seen = {}, uniq = [];
-      btns.forEach(function (b) { var k = b.getAttribute("data-lb"); if (!seen[k]) { seen[k] = uniq.length; uniq.push(b); } });
+      btns.forEach(function (b) { var k = b.getAttribute("data-lb"); if (!(k in seen)) { seen[k] = uniq.length; uniq.push(b); } });
       btns.forEach(function (b) {
         b.addEventListener("click", function () {
           group = uniq; idx = seen[b.getAttribute("data-lb")]; render();

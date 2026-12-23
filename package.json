@@ -1,0 +1,16 @@
+{
+  "name": "samershawar-portfolio",
+  "private": true,
+  "description": "Static portfolio site for samershawar.com. No build step; tests only.",
+  "scripts": {
+    "dev": "python3 serve.py 4173",
+    "test": "playwright test -c tests/playwright.config.js",
+    "test:desktop": "playwright test -c tests/playwright.config.js --project=desktop",
+    "test:ui": "playwright test -c tests/playwright.config.js --ui",
+    "test:report": "playwright show-report tests/report",
+    "cv": "python3 tools/build_cv.py assets/samer-shawar-cv.pdf"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}

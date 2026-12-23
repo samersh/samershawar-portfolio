@@ -1,8 +1,13 @@
-.DS_Store
-node_modules/
-.claude/
-
 # local agent skills, never deploy
+# playwright
+# tests
+.DS_Store
+.claude/
 .claude/skills/
 .taste-skill/
+.venv/
 drafts/
+node_modules/
+test-results/
+tests/report/
+tests/results/
