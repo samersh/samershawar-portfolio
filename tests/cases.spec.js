@@ -53,6 +53,20 @@ test.describe("case study pages", () => {
     });
   }
 
+  test("own videos are light, silent, wait for a press, and have a poster that loads", async ({ request }) => {
+    for (const url of CASE_PAGES) {
+      const html = await (await request.get(url)).text();
+      for (const [, attrs, body] of [...html.matchAll(/<video([^>]*)>([\s\S]*?)<\/video>/g)]) {
+        for (const need of ["controls", "muted", "playsinline", 'preload="none"', "aria-label="]) expect(attrs, `${url} ${need}`).toContain(need);
+        const at = (re, from) => new URL(from.match(re)[1], `http://site${url}`).pathname;
+        expect((await request.get(at(/poster="([^"]+)"/, attrs))).ok(), `${url} poster`).toBe(true);
+        const video = await request.get(at(/<source src="([^"]+)"/, body));
+        expect(video.ok(), `${url} video`).toBe(true);
+        expect((await video.body()).length, `${url} video size`).toBeLessThan(1_000_000);
+      }
+    }
+  });
+
   test("FR-41 every page is linked from the homepage or listed as unlinked; every next-case link resolves", async ({ request }) => {
     for (const url of CASE_PAGES) {
       const r = await request.get(url);

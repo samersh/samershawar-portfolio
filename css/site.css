@@ -496,6 +496,7 @@ body.case .mini-footer { border-top: 1px solid var(--hairline); }
 .vc-hero img { border-radius: var(--radius); }
 .vc-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; margin: 0 var(--gutter) clamp(3.5rem, 8vh, 6rem); background: var(--hairline); border: 1px solid var(--hairline); border-radius: var(--radius); overflow: hidden; }
 .vc-stats div { background: var(--paper); padding: 1.6rem 1.4rem; }
+.vc-stats div:nth-child(3):last-child { grid-column: span 2; }
 .vc-stats b { display: block; font-family: var(--font-display); font-weight: 800; font-size: clamp(2.4rem, 4.5vw, 3.6rem); letter-spacing: -0.04em; line-height: 1; color: #fff; margin-bottom: 0.6rem; }
 .vc-stats span { font-size: 0.92rem; line-height: 1.45; color: var(--ink-soft); }
 .vc-block { padding: 0 var(--gutter); margin: 0 auto clamp(3.5rem, 8vh, 6rem); max-width: 1400px; }
@@ -530,7 +531,8 @@ body.case .mini-footer { border-top: 1px solid var(--hairline); }
 .vc-ladder li { display: flex; align-items: center; gap: 1rem; background: var(--paper-deep); border: 1px solid var(--hairline); border-radius: 999px; padding: 0.7rem 1.2rem; color: #fff; font-weight: 500; }
 .vc-ladder li:nth-child(2) { margin-left: 1.5rem; } .vc-ladder li:nth-child(3) { margin-left: 3rem; } .vc-ladder li:nth-child(4) { margin-left: 4.5rem; } .vc-ladder li:nth-child(5) { margin-left: 6rem; }
 .vc-ladder b { display: grid; place-items: center; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: var(--signal-deep); color: #fff; font-size: 0.8rem; flex: none; }
-.vcase .case-grid-2 figcaption, .vc-wide figcaption { margin-top: 0.7rem; font-size: 0.8rem; color: var(--ink-faint); }
+.vc-media video { width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--hairline); background: #000; }
+.vcase .case-grid-2 figcaption, .vc-wide figcaption, .vc-media figcaption { margin-top: 0.7rem; font-size: 0.8rem; color: var(--ink-faint); }
 .vcase .case-pull { border-color: var(--hairline); }
 @media (max-width: 900px) {
   .vc-stats { grid-template-columns: repeat(2, 1fr); }

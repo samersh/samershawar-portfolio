@@ -22,7 +22,7 @@ inclusion: always
 │   ├── img/og/                1200 by 630 link preview images, one per page
 │   ├── img/thumbs/            WebP thumbnails for work cards and story strips
 │   ├── img/story/             photos used by the story chapters
-│   ├── video/                 two Higgsfield hero loops, currently unreferenced
+│   ├── video/                 pusht-demo.mp4 (first-aid-robot-arm); two Higgsfield hero loops, currently unreferenced
 │   ├── samer-shawar-cv.pdf    built by tools/build_cv.py
 │   └── favicon.svg  apple-touch-icon.png  favicon-512.png  favicon-32.png  favicon-16.png
 ├── favicon.ico                root, multi-size

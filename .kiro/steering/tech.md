@@ -9,6 +9,7 @@ inclusion: always
 - Fonts: self-hosted variable WOFF2 in `assets/fonts/` (Inter 400 to 600, Inter Tight 600 to 800, Latin and Latin-ext subsets), declared with `@font-face` at the top of `site.css` and preloaded from every page. No Google Fonts request.
 - Motion: GSAP 3.13 and ScrollTrigger from jsDelivr, loaded with plain script tags before `main.js`. Every GSAP call is guarded by `window.gsap && window.ScrollTrigger` and skipped under `prefers-reduced-motion`. The page must be complete and readable with GSAP absent.
 - Lightbox: hand-rolled on the native `<dialog>` element. No gallery library.
+- Own video on a case page: MP4 in `assets/video/` under 1 MB, muted, with controls, a WebP poster and `preload="none"`, so it costs nothing until someone presses play (first-aid-robot-arm).
 - Video on case pages: Google Drive preview iframes on babylon, filo, religious-robot and shared-canvas. Their frames log a Chromium permissions-policy message about `unload`; the test suite ignores console messages from other origins for that reason.
 - Hosting: Vercel, auto-deploys `main`. Config in `vercel.json`: long immutable cache on `/assets/`, `nosniff` and a strict referrer policy on everything.
 - Local preview: `python3 serve.py` on port 4173 (no-cache headers). The desktop app's launch config is named `portfolio`.
@@ -16,7 +17,7 @@ inclusion: always
 - Images: WebP since 2026-12-22 (about 23 MB of JPEG became 6 MB). Story photos in `assets/img/story/`, card thumbnails in `assets/img/thumbs/`, the portrait has a 760px `srcset` variant. Resize to 1800px on the long side before converting. The JPEG originals (22 MB) are still in the repo but unreferenced; see the open items.
 
 ## Conventions
-- Cache busting is manual: `site.css?v=N` on the homepage and all 16 case pages, `main.js?v=gN`. Bump when the file changes, on every page in the same commit; the Playwright suite fails if two pages disagree (currently v=19 and g5).
+- Cache busting is manual: `site.css?v=N` on the homepage and all 16 case pages, `main.js?v=gN`. Bump when the file changes, on every page in the same commit; the Playwright suite fails if two pages disagree (currently v=21 and g5).
 - Design tokens are CSS custom properties on `:root` (the light set, now unused by any page). `body.home, body.case` redefine them as the dark set. Never hard-code a colour that a token already covers.
 - Orange has three values on purpose: `--signal #f0582a` for fills and large text, `--signal-text #bf4318` for small text on white, `--signal-deep #c8451b` for button fills with white text (4.9:1). On the dark homepage `--signal-text` becomes `#f0582a`.
 - Homepage sections are `<section class="section" id="…">` with `.sec-head` (label + h2 with `data-ghost`). Case pages are `body.case > main.vcase`: `.case-hero`, `.case-figure`, `.vc-stats`, `.vc-block` (with `.vc-label` and h2, then `.vc-cards`, `.vc-flow`, `.vc-ladder`, `.vc-loop` or `.vc-steps`), `.case-pull`, `.case-next`, `.mini-footer`.
