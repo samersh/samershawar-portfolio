@@ -8,7 +8,7 @@ Each folder holds `requirements.md` (user stories and EARS acceptance criteria),
 | 02-hero | first screen |
 | 03-story-chapters | six photo chapters, stacking, GSAP, lightbox |
 | 04-selected-work | featured three and the eleven-card grid |
-| 05-case-study-pages | shared template, 15 pages |
+| 05-case-study-pages | shared template, 16 pages |
 | 06-kind-words | quotes and partners |
 | 07-writing | paper and articles |
 | 08-contact | contact band and footer |

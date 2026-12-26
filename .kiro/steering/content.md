@@ -30,6 +30,7 @@ First person, plain, specific. Short sentences. Claims carry a number, a date or
 | Community | Global Innovation Gathering member since its early days; workshops at Maker Faires and re:publica | Geraldine de Bastion quote |
 | Vecbox | first hackerspace in Palestine, founded by Samer | Samer |
 | Waseda | printed a hand for a saxophone-playing robot, mounted on a Denso arm, Tokyo 2018 | Samer, CV |
+| First-Aid Robot Arm | started 8 December 2026; a policy someone else trained solved PushT in 8 of 10 rounds on his Mac; SO-101 arm ordered, he prints the parts; goal is handing over gauze from a first-aid kit | Samer's post of 2026-12-08 |
 | Years designing | 10 | CV |
 
 ## Photo captions

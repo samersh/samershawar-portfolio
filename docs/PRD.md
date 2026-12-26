@@ -18,7 +18,7 @@ Success looks like: a reader can answer "what has this person shipped, what did 
 | Founder / collaborator | reconnect, refer | the story, the email |
 
 ## 4. Scope
-In: homepage (hero, story, selected work, kind words, writing, contact), 15 case study pages, CV, favicon and tab identity, accessibility and performance gates, Playwright regression tests, Vercel deployment.
+In: homepage (hero, story, selected work, kind words, writing, contact), 16 case study pages, CV, favicon and tab identity, accessibility and performance gates, Playwright regression tests, Vercel deployment.
 Out: CMS, blog, forms, analytics UI, theme toggle, partner logos, multi-language.
 
 ## 5. Principles

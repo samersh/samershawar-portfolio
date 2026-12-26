@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>First-Aid Robot Arm · Physical AI, in progress · Samer Shawar</title>
+<meta name="description" content="Teaching a robot arm to hand over gauze from a first-aid kit. A Physical AI project in progress by Samer Shawar, starting with LeRobot, a pretrained policy and an SO-101 arm.">
+<!-- search:start (npm run seo writes this block) -->
+<link rel="canonical" href="https://www.samershawar.com/work/first-aid-robot-arm.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Samer Shawar">
+<meta property="og:title" content="First-Aid Robot Arm · Physical AI, in progress · Samer Shawar">
+<meta property="og:description" content="Teaching a robot arm to hand over gauze from a first-aid kit. A Physical AI project in progress by Samer Shawar, starting with LeRobot, a pretrained policy and an SO-101 arm.">
+<meta property="og:url" content="https://www.samershawar.com/work/first-aid-robot-arm.html">
+<meta property="og:image" content="https://www.samershawar.com/assets/img/og/first-aid-robot-arm.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CreativeWork","@id":"https://www.samershawar.com/work/first-aid-robot-arm.html#work","url":"https://www.samershawar.com/work/first-aid-robot-arm.html","name":"First-Aid Robot Arm","headline":"First-Aid Robot Arm · Physical AI, in progress · Samer Shawar","description":"Teaching a robot arm to hand over gauze from a first-aid kit. A Physical AI project in progress by Samer Shawar, starting with LeRobot, a pretrained policy and an SO-101 arm.","image":"https://www.samershawar.com/assets/img/og/first-aid-robot-arm.jpg","inLanguage":"en","author":{"@type":"Person","@id":"https://www.samershawar.com/#samer","name":"Samer Shawar","url":"https://www.samershawar.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Samer Shawar","item":"https://www.samershawar.com/"},{"@type":"ListItem","position":2,"name":"First-Aid Robot Arm","item":"https://www.samershawar.com/work/first-aid-robot-arm.html"}]}]}</script>
+<!-- search:end -->
+<link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/intertight-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#161616">
+<link rel="stylesheet" href="../css/site.css?v=20">
+</head>
+<body class="case">
+
+<nav class="site-nav" aria-label="Main">
+  <a class="nav-sig" href="../index.html" aria-label="Samer Shawar, home">
+    <img src="../assets/img/signature.webp" alt="Samer Shawar signature">
+  </a>
+  <ul class="nav-links">
+    <li><a href="../index.html#work">Work</a></li>
+    <li class="hide-mobile"><a href="../index.html#story">Story</a></li>
+    <li><a href="../index.html#contact">Contact</a></li>
+  </ul>
+  <span class="nav-status">In progress</span>
+</nav>
+
+<main class="vcase">
+<header class="case-hero">
+  <p class="crumbs"><a href="../index.html#work">Work</a> <span class="sep">/</span> Physical AI <span class="sep">/</span> Robotics</p>
+  <h1>First-Aid Robot Arm</h1>
+  <p class="dek">I am teaching a robot arm to hand you gauze from a first-aid kit. This page follows the project from its first day.</p>
+</header>
+
+<figure class="case-figure vc-hero reveal">
+  <img src="../assets/img/story/waseda-denso-hand.webp" alt="A printed robot hand mounted on a Denso arm in a lab at Waseda University">
+  <figcaption>The hand I printed, mounted on a Denso arm at Waseda</figcaption>
+</figure>
+
+<!-- at a glance -->
+<section class="vc-stats reveal" aria-label="At a glance">
+  <div><b>8/10</b><span>PushT runs solved by a pretrained policy on my Mac</span></div>
+  <div><b>Day 1</b><span>8 December 2026</span></div>
+  <div><b>SO-101</b><span>the arm, ordered, with parts I print myself</span></div>
+</section>
+
+<!-- goal -->
+<section class="vc-block reveal">
+  <p class="vc-label">The goal</p>
+  <h2>One small job, done by a robot</h2>
+  <p class="vc-sub">Open a first-aid kit, find the gauze, hand it to a person.</p>
+  <div class="vc-loop" role="img" aria-label="The robot arm takes gauze from a first-aid kit and hands it to a person">
+    <div class="vc-node"><b>First-aid kit</b><span>Holds the gauze</span></div>
+    <div class="vc-link"><span>picks</span></div>
+    <div class="vc-node accent"><b>Robot arm</b><span>Learns the move</span></div>
+    <div class="vc-link"><span>hands over</span></div>
+    <div class="vc-node"><b>Person</b><span>Takes it and carries on</span></div>
+  </div>
+</section>
+
+<!-- where it comes from -->
+<section class="vc-block reveal">
+  <p class="vc-label">Where it comes from</p>
+  <h2>Two older projects meet here</h2>
+  <div class="vc-cards two">
+    <div class="vc-card"><h3>A hand on a robot</h3><p>At Waseda in Tokyo I printed a hand for a saxophone-playing robot and mounted it on a Denso arm.</p></div>
+    <div class="vc-card"><h3>First aid</h3><p>With <a href="novaid.html">Novaid</a> I design first aid guidance for people whose hands are busy.</p></div>
+  </div>
+</section>
+
+<!-- progress -->
+<section class="vc-block reveal">
+  <p class="vc-label">Progress</p>
+  <h2>Software first, then the arm</h2>
+  <ol class="vc-flow">
+    <li><span class="vc-step">01</span><h3>Set up</h3><p>LeRobot running on my Mac</p><small>Done</small></li>
+    <li><span class="vc-step">02</span><h3>Test</h3><p>A policy someone else trained, on the PushT task: 8 of 10</p><small>Done</small></li>
+    <li class="next"><span class="vc-step">03</span><h3>Build</h3><p>Print the parts and put the SO-101 together</p><small>Next</small></li>
+    <li class="next"><span class="vc-step">04</span><h3>Teach</h3><p>The gauze handover</p><small>Goal</small></li>
+  </ol>
+</section>
+</main>
+
+<nav class="case-next reveal" aria-label="Next case study">
+  <a href="home-gate.html">
+    <span class="mono-label">Next case study · 01</span>
+    <span class="next-title">Home Gate</span>
+  </a>
+</nav>
+
+<footer class="mini-footer">
+  <a href="../index.html#work">← All work</a>
+  <span>Samer Shawar · © <span data-year>2026</span></span>
+  <a href="mailto:samer.shawar@gmail.com">samer.shawar@gmail.com</a>
+</footer>
+
+<script src="../js/main.js?v=g5"></script>
+</body>
+</html>

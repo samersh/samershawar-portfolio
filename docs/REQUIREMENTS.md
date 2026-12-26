@@ -31,7 +31,7 @@ Numbered so specs and tests can reference them. FR = functional, NFR = non-funct
 
 ## Case pages
 - FR-40 ✅ Each case page SHALL use the dark token set and the visual-first template: nav with a status word (Case study, Earlier work, Independent study), hero with crumbs, h1 and dek, a stats strip of at least three figures, at least three labelled blocks, at least one figure, a next-case nav (all but botim), the mini footer and the reading progress bar.
-- FR-41 ✅ Fifteen case pages SHALL exist; ⏳ fourteen are linked, botim is not (decision pending).
+- FR-41 ✅ Sixteen case pages SHALL exist; ⏳ fifteen are linked, botim is not (decision pending).
 
 ## Kind words, writing, contact
 - FR-50 ✅ Three quotes with name and role, then a text list of partners.

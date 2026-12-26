@@ -8,7 +8,7 @@ The shell is everything every page shares: tokens, type, nav, favicon, footer gr
 ### R1. One stylesheet, one script
 **User story:** As the maintainer, I want one CSS and one JS file so a change ships everywhere at once.
 1. WHEN any page loads, THE SYSTEM SHALL request exactly `css/site.css?v=N` and `js/main.js?v=gN`. (FR-01)
-2. The N on the homepage SHALL equal the N on all 15 case pages.
+2. The N on the homepage SHALL equal the N on all 16 case pages.
 3. WHEN either file changes, the maintainer SHALL bump N on every page in the same commit.
 
 ### R2. Token system

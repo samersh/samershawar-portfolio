@@ -7,11 +7,12 @@ inclusion: always
 ```
 /
 ├── index.html                 homepage (hero, story, work, kind words, writing, contact)
-├── work/                      15 case study pages, one file each
+├── work/                      16 case study pages, one file each
 │   ├── novaid.html  clove.html  modeling-ui.html            featured three
 │   ├── glimpses-from-palestine.html  athena.html  sensory-box.html  home-gate.html
 │   ├── lemonada.html  babylon.html  castle-defender.html  metoo.html
 │   ├── shared-canvas.html  filo.html  religious-robot.html
+│   ├── first-aid-robot-arm.html
 │   └── botim.html             exists, not linked from the homepage (open item)
 ├── css/site.css               the only stylesheet
 ├── js/main.js                 the only script

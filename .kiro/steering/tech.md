@@ -16,7 +16,7 @@ inclusion: always
 - Images: WebP since 2026-12-22 (about 23 MB of JPEG became 6 MB). Story photos in `assets/img/story/`, card thumbnails in `assets/img/thumbs/`, the portrait has a 760px `srcset` variant. Resize to 1800px on the long side before converting. The JPEG originals (22 MB) are still in the repo but unreferenced; see the open items.
 
 ## Conventions
-- Cache busting is manual: `site.css?v=N` on the homepage and all 15 case pages, `main.js?v=gN`. Bump when the file changes, on every page in the same commit; the Playwright suite fails if two pages disagree (currently v=19 and g5).
+- Cache busting is manual: `site.css?v=N` on the homepage and all 16 case pages, `main.js?v=gN`. Bump when the file changes, on every page in the same commit; the Playwright suite fails if two pages disagree (currently v=19 and g5).
 - Design tokens are CSS custom properties on `:root` (the light set, now unused by any page). `body.home, body.case` redefine them as the dark set. Never hard-code a colour that a token already covers.
 - Orange has three values on purpose: `--signal #f0582a` for fills and large text, `--signal-text #bf4318` for small text on white, `--signal-deep #c8451b` for button fills with white text (4.9:1). On the dark homepage `--signal-text` becomes `#f0582a`.
 - Homepage sections are `<section class="section" id="…">` with `.sec-head` (label + h2 with `data-ghost`). Case pages are `body.case > main.vcase`: `.case-hero`, `.case-figure`, `.vc-stats`, `.vc-block` (with `.vc-label` and h2, then `.vc-cards`, `.vc-flow`, `.vc-ladder`, `.vc-loop` or `.vc-steps`), `.case-pull`, `.case-next`, `.mini-footer`.
