@@ -35,7 +35,7 @@ inclusion: always
 ├── tests/                     Playwright suite (playwright.config.js, helpers/site.js, *.spec.js, README.md)
 ├── package.json               devDependency @playwright/test; scripts test, dev, cv, setup, seo, posts
 ├── serve.py                   local no-cache dev server
-├── vercel.json                headers and caching
+├── vercel.json                headers, caching and the /hq shortcut
 ├── drafts/                    gitignored: story drafts, wireframe, theme mockups, sample pages
 ├── docs/                      PRD and consolidated requirements (not deployed)
 └── .kiro/                     steering and specs (not deployed)

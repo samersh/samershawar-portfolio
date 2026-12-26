@@ -1,4 +1,4 @@
-// Spec 13 search: SR-01 to SR-05. What search engines, AI search and link previews read. No browser needed.
+// Spec 13 search: SR-01 to SR-08. What search engines, AI search and link previews read. No browser needed.
 const { test, expect } = require("@playwright/test");
 const { execFileSync } = require("child_process");
 const path = require("path");
@@ -69,6 +69,16 @@ test.describe("search", () => {
     const robots = await (await request.get("/robots.txt")).text();
     expect(robots).toContain(`Sitemap: ${SITE}/sitemap.xml`);
     expect(robots).not.toMatch(/^Disallow:\s*\/\s*$/m);
+  });
+
+  test("SR-08 /hq forwards to a claude.ai page and is mentioned nowhere on the site", async ({ request }) => {
+    const { redirects } = require("../vercel.json");
+    expect(redirects).toHaveLength(1);
+    expect(redirects[0]).toMatchObject({ source: "/hq", permanent: false });
+    expect(redirects[0].destination).toMatch(/^https:\/\/claude\.ai\/artifact\/\w+$/);
+    for (const p of [...ALL_PAGES, "/sitemap.xml", "/robots.txt"]) {
+      expect(await (await request.get(p)).text(), p).not.toMatch(/\/hq\b/);
+    }
   });
 });
 
