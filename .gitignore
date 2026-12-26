@@ -2,8 +2,11 @@
 # playwright
 # tests
 .DS_Store
-.claude/
-.claude/skills/
+.claude/*
+!.claude/skills/
+.claude/skills/*
+!.claude/skills/feature/
+!.claude/skills/linkedin/
 .taste-skill/
 .venv/
 drafts/

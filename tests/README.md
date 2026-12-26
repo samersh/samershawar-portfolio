@@ -11,4 +11,6 @@ npm run test:report    # open the HTML report after a failure
 
 The config starts `python3 serve.py 4173` if nothing is listening there. Projects: `desktop` 1280 by 800, `mobile` 375 by 812 (Pixel 5 descriptor), `short` 1366 by 650 for the story on small laptops. Failures keep a trace and screenshot under `tests/results/`.
 
+`search.spec.js` and `harness.spec.js` need no browser: they check the search block, the LinkedIn inbox and the pre-push hook.
+
 Third-party fetch failures (Google Fonts, jsDelivr) are not counted as console errors. The GSAP test is the one test that needs the network.

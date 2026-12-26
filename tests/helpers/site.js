@@ -1,8 +1,10 @@
 // Shared fixtures and the accessibility audit used by hand during development, ported verbatim.
-const CASE_PAGES = [
-  "athena", "babylon", "botim", "castle-defender", "clove", "filo", "glimpses-from-palestine",
-  "home-gate", "lemonada", "metoo", "modeling-ui", "novaid", "religious-robot", "sensory-box", "shared-canvas",
-].map((s) => `/work/${s}.html`);
+// The list is the work/ folder itself, so a new case study is covered the moment its file exists.
+const fs = require("fs");
+const path = require("path");
+const CASE_PAGES = fs.readdirSync(path.join(__dirname, "..", "..", "work")).filter((f) => f.endsWith(".html")).sort().map((f) => `/work/${f}`);
+// Pages that exist on purpose without a homepage card. botim: open item, see .kiro/specs/04-selected-work.
+const UNLINKED = ["/work/botim.html"];
 const FEATURED_PAGES = ["/work/novaid.html", "/work/clove.html", "/work/modeling-ui.html"];
 const ALL_PAGES = ["/index.html", ...CASE_PAGES];
 
@@ -142,4 +144,4 @@ async function imageLoaded(locator) {
   }));
 }
 
-module.exports = { gotoChapter, imageLoaded, CASE_PAGES, FEATURED_PAGES, ALL_PAGES, collectErrors, horizontalOverflow, revealAll, auditPage };
+module.exports = { UNLINKED, gotoChapter, imageLoaded, CASE_PAGES, FEATURED_PAGES, ALL_PAGES, collectErrors, horizontalOverflow, revealAll, auditPage };

@@ -25,13 +25,16 @@ inclusion: always
 - Commit messages end with `Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>`.
 
 ## Verification before every push
-`npm test` runs the Playwright suite (desktop 1280 by 800, mobile 375 by 812, short 1366 by 650) against `serve.py` on port 4173 and covers everything below. The manual list stays as the definition of what the suite checks. Run in the browser preview at 1280 wide and at 375 wide (mobile preset), and once at 1366 by 650 when the story changed:
+`npm run setup` once per copy of the repo makes every push run the checks below by itself. `npm test` runs the Playwright suite (desktop 1280 by 800, mobile 375 by 812, short 1366 by 650) against `serve.py` on port 4173 and covers everything below. The manual list stays as the definition of what the suite checks. Run in the browser preview at 1280 wide and at 375 wide (mobile preset), and once at 1366 by 650 when the story changed:
 1. Console: zero errors.
 2. `document.documentElement.scrollWidth - clientWidth` is 0.
 3. Text contrast at or above 4.5:1 (3:1 for large text), computed against the real background. Decorative glyphs inside `aria-hidden` elements are exempt.
 4. No text under 12px, no link or button under 24px in either dimension.
 5. Story: chapters stack on desktop, lightbox opens, Escape closes, scroll lock releases.
 6. After push: curl the live URL until the new `?v=` appears, then check one changed string.
+
+## Search block
+The lines between `search:start` and `search:end` in each head are written by `npm run seo` from the page's title, description and h1. Run it after changing any of those, or after adding a page.
 
 ## Things that bite
 - IntersectionObservers and GSAP triggers throttle when the preview tab is in the background. Front the tab before testing scroll behaviour.

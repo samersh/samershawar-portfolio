@@ -43,6 +43,8 @@ Out: CMS, blog, forms, analytics UI, theme toggle, partner logos, multi-language
 | 09 | CV generation | `09-cv` |
 | 10 | Quality gates: accessibility, performance, verification, Playwright | `10-quality-gates` |
 | 11 | Deployment and caching | `11-deployment` |
+| 12 | Harness: idea or LinkedIn post to a tested copy | `12-harness` |
+| 13 | Search: link previews, structured data, sitemap | `13-search` |
 
 ## 7. Non-functional requirements
 - Accessibility: WCAG 2.1 AA contrast; text at or above 12px; targets at or above 24px; keyboard-operable lightbox; reduced-motion honoured.
@@ -67,6 +69,7 @@ The story is six chapters in lived order, each with: location label, big figure,
 | 2026-12-21 | Headings chained, no repeated "Then" | Samer: boring |
 | 2026-12-21 | MIS degree added to story and CV | Samer |
 | 2026-12-22 | WebP images, self-hosted fonts, case pages dark and rebuilt as visual-first (stats, cards, flows) | a separate Claude session, commits 0f4b4e6 to 8af74d3 |
+| 2026-12-26 | Harness for features and LinkedIn posts; search basics as its first feature | Samer: "build my own harness for making features and create a strong SEO" |
 | 2026-12-23 | Specs, steering and a Playwright suite written for the built site | Samer: spec-driven development. First run found a lightbox bug (first photo opened at 6 / 6, duplicated in the group) and a cache-version mismatch between homepage and case pages; both fixed |
 
 ## 10. Open items

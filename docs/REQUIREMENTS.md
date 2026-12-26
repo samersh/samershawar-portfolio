@@ -25,7 +25,7 @@ Numbered so specs and tests can reference them. FR = functional, NFR = non-funct
 
 ## Selected work
 - FR-30 ✅ The Work section SHALL list Novaid, Clove, 3D Modeling UI as featured cards in that order, each with media, number, category, title, hook, method chips, result and a link.
-- FR-31 ✅ Eleven further projects SHALL follow as compact cards numbered 04 to 14.
+- FR-31 ✅ Every other linked project SHALL follow as a compact card, numbered from 04 with no gaps (eleven today).
 - FR-32 ✅ The Work section SHALL use the dark tokens; it SHALL not flip to a light theme.
 - FR-33 ✅ Every project link SHALL resolve to an existing file in `work/`.
 
@@ -41,6 +41,10 @@ Numbered so specs and tests can reference them. FR = functional, NFR = non-funct
 ## CV
 - FR-80 ✅ `assets/samer-shawar-cv.pdf` SHALL be one page, built from `tools/build_cv.py`, and list the three education entries.
 - FR-81 ⏳ The CV SHALL mention Novaid (not yet; needs Samer's wording).
+
+## Harness and search
+- HR-01 to HR-04 ✅ See `.kiro/specs/12-harness/requirements.md`.
+- SR-01 to SR-06 ✅ See `.kiro/specs/13-search/requirements.md`.
 
 ## Content
 - CR-01 ✅ No em or en dash anywhere in page copy.
