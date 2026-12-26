@@ -35,7 +35,7 @@ Read `.kiro/steering/` first (product, content, structure, tech, lessons). They 
 - Commit, then `git push -u origin feature/<short-name>`. The hook runs every check again and stops the push if one fails.
 - The repo is public: read `git diff main --stat` before pushing and make sure nothing private is in it.
 - Vercel builds a copy of the branch. Get its link with:
-  `gh api "repos/samersh/samershawar-portfolio/deployments?ref=feature/<short-name>" --jq '.[0].id'`, then `gh api repos/samersh/samershawar-portfolio/deployments/<id>/statuses --jq '.[0].environment_url'`
+  `gh api "repos/samersh/samershawar-portfolio/deployments?sha=$(git rev-parse HEAD)" --jq '.[0].id'` (allow a minute), then `gh api repos/samersh/samershawar-portfolio/deployments/<id>/statuses --jq '.[0].environment_url'`
 - Send Samer the link (it opens while he is signed in to Vercel), what changed in two lines, and one question: should it go live?
 
 ## 6. Live, only on his yes
