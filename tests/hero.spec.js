@@ -11,7 +11,7 @@ test.describe("hero", () => {
     await expect(hero.locator("p.lede, .lede")).toHaveText(
       "Product designer. I turn research into products people can use, from a dispatch control room to the hands of a bystander giving first aid."
     );
-    await expect(hero).toContainText("Co-founder of Novaid · Doha and Jerusalem · Open to senior product design roles");
+    await expect(hero).toContainText("Co-founder of Novaid · Jerusalem · Open to senior product design roles");
   });
 
   test("FR-11 the lede names no device", async ({ page }) => {

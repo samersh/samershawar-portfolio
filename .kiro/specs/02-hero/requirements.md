@@ -6,7 +6,7 @@ The first screen. It has to say who this is, what they do and where to click, in
 ### R1. Content
 1. THE HERO SHALL show, in order: eyebrow "Hello, my name is", h1 "Samer Shawar" on two lines, lede, meta line, buttons, portrait. (FR-10)
 2. The lede SHALL be one sentence and SHALL NOT name a device or a brand of hardware. Current: "Product designer. I turn research into products people can use, from a dispatch control room to the hands of a bystander giving first aid." (FR-11)
-3. The meta line SHALL read "Co-founder of Novaid · Doha and Jerusalem · Open to senior product design roles".
+3. The meta line SHALL read "Co-founder of Novaid · Jerusalem · Open to senior product design roles".
 4. Buttons: "See the work" (filled, `#work`) and "Download CV" (ghost, the CV PDF with the current `?v=`).
 
 ### R2. Layout

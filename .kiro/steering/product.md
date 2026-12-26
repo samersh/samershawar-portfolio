@@ -19,7 +19,7 @@ samershawar.com is the personal portfolio of Samer Shawar, product designer. It 
 - Make contact a single obvious action: email first, LinkedIn and CV second.
 
 ## Positioning
-Senior product designer who starts from research and ships. Hands-on with hardware, AR and AI, not a visual-only designer. Open to remote roles or roles in the Gulf. Based in Doha and Jerusalem.
+Senior product designer who starts from research and ships. Hands-on with hardware, AR and AI, not a visual-only designer. Open to remote roles or roles in the Gulf. Based in Jerusalem.
 
 ## Out of scope
 - Blog or CMS. Writing lives on Medium and is linked.

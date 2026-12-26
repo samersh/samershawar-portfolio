@@ -12,7 +12,7 @@ First person, plain, specific. Short sentences. Claims carry a number, a date or
 - Never invent a fact, metric, date, client, award or quote. If a figure is unknown, leave it out rather than estimate.
 - Novaid is a pre-launch MVP. On the homepage: "iOS MVP built, not yet launched to customers"; on its case page the stats say "MVP built end to end, pre-launch". Never "shipped", "live" or "launched to customers".
 - A figure lives once in the story, in the chapter that earned it. It may appear once more as the result row of that project's Work card, and nowhere else on the homepage.
-- Location is written one way: "Doha and Jerusalem".
+- Location is written one way: "Jerusalem". Doha appears only as where Novaid started, in story chapter 06 (Samer, 2026-12-26).
 - Story headings connect chapter to chapter. No chapter opens with "Then" (Samer: boring), and no opener is used more than twice; chapters 02 and 03 both open with "The", which Samer has seen and not objected to. The current chain: It started with a hackerspace / The hackerspace taught me how. Siegen taught me why. / The same research took me to a robotics lab in Tokyo / I brought it all home to Jerusalem, and started teaching it / Teaching the method made me want to ship with it / And the HoloLens idea from Siegen became a company.
 
 ## Verified facts (the only numbers allowed)

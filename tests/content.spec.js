@@ -57,7 +57,7 @@ test.describe("content rules", () => {
   test("location is written one way", async ({ page }) => {
     await page.goto("/index.html");
     const text = await page.locator("body").innerText();
-    expect(text).toContain("Doha and Jerusalem");
-    expect(text).not.toMatch(/Jerusalem and Doha|Doha & Jerusalem|Doha \/ Jerusalem/);
+    expect(text).toContain("Co-founder of Novaid · Jerusalem");
+    expect(text).not.toMatch(/Doha and Jerusalem|Jerusalem and Doha|Doha & Jerusalem|Doha \/ Jerusalem/);
   });
 });

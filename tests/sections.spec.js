@@ -60,7 +60,7 @@ test.describe("kind words, writing, contact", () => {
     await expect(foot.locator(".sig img")).toHaveCount(1);
     await expect(foot.locator("a")).toHaveCount(2);
     const text = await foot.innerText();
-    expect(text).toContain(`© ${new Date().getFullYear()} Samer Shawar · Doha and Jerusalem`);
+    expect(text).toContain(`© ${new Date().getFullYear()} Samer Shawar · Jerusalem`);
     expect(text).not.toMatch(/samershawar\.com/);
   });
 });

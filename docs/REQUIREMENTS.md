@@ -36,7 +36,7 @@ Numbered so specs and tests can reference them. FR = functional, NFR = non-funct
 ## Kind words, writing, contact
 - FR-50 ✅ Three quotes with name and role, then a text list of partners.
 - FR-60 ✅ The ACM paper card, then four article cards; the heading names Medium so article eyebrows do not.
-- FR-70 ✅ Contact band: label, heading, one line, email as the filled button, LinkedIn and CV as ghost buttons, a photo that is not the hero portrait. Footer: signature, LinkedIn, Medium, copyright with "Doha and Jerusalem".
+- FR-70 ✅ Contact band: label, heading, one line, email as the filled button, LinkedIn and CV as ghost buttons, a photo that is not the hero portrait. Footer: signature, LinkedIn, Medium, copyright with "Jerusalem".
 
 ## CV
 - FR-80 ✅ `assets/samer-shawar-cv.pdf` SHALL be one page, built from `tools/build_cv.py`, and list the three education entries.
