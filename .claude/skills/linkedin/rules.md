@@ -2,8 +2,10 @@
 
 Samer's rules. Change a line here and the next post follows it. Go down the list and stop at the first that fits.
 
+**The first rule, from Samer (2026-12-26): not every post is used. A post counts only when it talks about a project he did himself.**
+
 ## 1. Skip
-The post is not about something Samer made, tested or learned while making:
+The post is not about a project Samer did. Most posts end here, and that is fine:
 - a new job, a birthday, congratulations, thanks, an event he only attended
 - a repost without his own words, or a link to someone else's work
 - an opinion or a tip with no project behind it (those belong on Medium)

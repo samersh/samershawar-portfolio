@@ -16,7 +16,8 @@ One way to get from an idea, or from a LinkedIn post, to a tested copy of the si
 ### R3. LinkedIn posts
 1. Posts SHALL come in as pasted text or as `Shares.csv` from LinkedIn's data export. The harness SHALL never open linkedin.com. (HR-01)
 2. WHEN a post is new, the harness SHALL show the closest case studies as a hint. (HR-02)
-3. The choice between update, new, skip and hold SHALL follow `.claude/skills/linkedin/rules.md`, which Samer can edit.
-4. A handled post SHALL not come back; a held one SHALL. (HR-03)
-5. Each new fact on a page SHALL come from the post, the site or Samer. A gap SHALL become a question to him.
-6. Post text and questions SHALL stay in `drafts/`, which is not committed: the repo is public. Only the post's id, date, link and decision are logged. (HR-03)
+3. The harness SHALL not use every post. Only a post that talks about a project Samer did himself SHALL reach a case study; every other post SHALL be skipped. (Samer, 2026-12-26)
+4. The choice between update, new, skip and hold SHALL follow `.claude/skills/linkedin/rules.md`, which Samer can edit.
+5. A handled post SHALL not come back; a held one SHALL. (HR-03)
+6. Each new fact on a page SHALL come from the post, the site or Samer. A gap SHALL become a question to him.
+7. Post text and questions SHALL stay in `drafts/`, which is not committed: the repo is public. Only the post's id, date, link and decision are logged. (HR-03)

@@ -19,7 +19,8 @@ Read `rules.md` in this folder and `.kiro/steering/content.md` first. `rules.md`
 
 ## 2. Decide
 - `npm run posts` lists what is not handled yet, with the closest case studies. The percentages are a hint: read the post and the page.
-- Pick update, new, skip or hold from `rules.md`, and tell Samer which and why in one line per post before writing.
+- First ask: is this about a project Samer did himself? If not, it is a skip.
+- Then pick update, new, skip or hold from `rules.md`, and tell Samer which and why in one line per post before writing.
 
 ## 3. Collect the facts
 Make a short table for yourself: each thing the post says that the page would use, and the exact words it comes from. Then:
