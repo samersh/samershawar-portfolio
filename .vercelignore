@@ -6,5 +6,8 @@ drafts/
 serve.py
 node_modules/
 .claude/
+.githooks/
+.github/
+CLAUDE.md
 test-results/
 .venv/

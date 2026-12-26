@@ -1,5 +1,7 @@
 // Spec 04 selected work: FR-30 to FR-33.
 const { test, expect } = require("@playwright/test");
+const { CASE_PAGES, UNLINKED } = require("./helpers/site");
+const LINKED = CASE_PAGES.length - UNLINKED.length; // three featured, the rest in the compact grid
 
 test.describe("selected work", () => {
   test.beforeEach(async ({ page }) => page.goto("/index.html"));
@@ -26,18 +28,18 @@ test.describe("selected work", () => {
     expect(await card.innerText()).not.toMatch(/shipped|live with customers/i);
   });
 
-  test("FR-31 eleven more projects numbered 04 to 14", async ({ page }) => {
+  test("FR-31 every other project follows, numbered from 04 with no gaps", async ({ page }) => {
     const cards = page.locator("#work .proj-card");
-    await expect(cards).toHaveCount(11);
-    const text = await cards.allInnerTexts();
-    expect(text[0]).toMatch(/\b04\b/);
-    expect(text[10]).toMatch(/\b14\b/);
+    await expect(cards).toHaveCount(LINKED - 3);
+    const numbers = await cards.locator(".proj-no").allTextContents();
+    expect(numbers).toEqual(numbers.map((_, i) => String(i + 4).padStart(2, "0")));
+    await expect(page.locator("#work .arch-count")).toHaveText(String(LINKED - 3));
   });
 
-  test("FR-33 all fourteen work links resolve", async ({ page, request }) => {
+  test("FR-33 all work links resolve", async ({ page, request }) => {
     const hrefs = await page.locator("#work a[href^='work/']").evaluateAll((as) => as.map((a) => a.getAttribute("href")));
     const unique = [...new Set(hrefs)];
-    expect(unique).toHaveLength(14);
+    expect(unique).toHaveLength(LINKED);
     for (const h of unique) expect((await request.get("/" + h)).status(), h).toBe(200);
   });
 

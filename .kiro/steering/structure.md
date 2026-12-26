@@ -18,15 +18,21 @@ inclusion: always
 ├── assets/
 │   ├── fonts/                 Inter and Inter Tight, variable WOFF2, latin and latin-ext
 │   ├── img/                   WebP case imagery, portrait (+ portrait-760), signature, favicons; JPEG originals still present, unreferenced
+│   ├── img/og/                1200 by 630 link preview images, one per page
 │   ├── img/thumbs/            WebP thumbnails for work cards and story strips
 │   ├── img/story/             photos used by the story chapters
 │   ├── video/                 two Higgsfield hero loops, currently unreferenced
 │   ├── samer-shawar-cv.pdf    built by tools/build_cv.py
 │   └── favicon.svg  apple-touch-icon.png  favicon-512.png  favicon-32.png  favicon-16.png
 ├── favicon.ico                root, multi-size
-├── tools/build_cv.py          CV source
+├── sitemap.xml  robots.txt     written by tools/seo.mjs
+├── CLAUDE.md                  entry point for Claude Code
+├── .claude/skills/            /feature and /linkedin (other local skills stay ignored)
+├── .githooks/pre-push         checks before a push, on after npm run setup
+├── .github/workflows/         the same checks on GitHub
+├── tools/                     build_cv.py (CV), seo.mjs (search block), build_og.py (preview images), posts.mjs (LinkedIn inbox)
 ├── tests/                     Playwright suite (playwright.config.js, helpers/site.js, *.spec.js, README.md)
-├── package.json               devDependency @playwright/test; scripts test, dev, cv
+├── package.json               devDependency @playwright/test; scripts test, dev, cv, setup, seo, posts
 ├── serve.py                   local no-cache dev server
 ├── vercel.json                headers and caching
 ├── drafts/                    gitignored: story drafts, wireframe, theme mockups, sample pages
@@ -41,7 +47,7 @@ inclusion: always
 `nav.site-nav` (links Work / Story / Contact and a status word) → `main.vcase` → `.case-hero` (crumbs, h1, dek) → `figure.case-figure.vc-hero` → `.vc-stats` (three or four big figures) → `.vc-block` sections (`.vc-label`, h2, then cards, a flow, a ladder, a loop or steps) with `.case-figure` images between them → `.case-pull` quote → `nav.case-next` → `footer.mini-footer`.
 
 ## Where things go
-- New case study: copy the closest existing page in `work/`, keep the `vc-*` grammar (stats first, then blocks), convert images to WebP, add a `.proj-card` to the More Work grid, renumber the ordinals, point the previous last page's `.case-next` at it.
+- New case study: copy the closest existing page in `work/`, keep the `vc-*` grammar (stats first, then blocks), convert images to WebP, add a `.proj-card` to the More Work grid, renumber the ordinals, point the previous last page's `.case-next` at it, update `.arch-count`, then run `python3 tools/build_og.py <page>` and `npm run seo`. The tests find the page by themselves.
 - New photo for the story: resize to 1800 on the long side, drop into `assets/img/story/`, add a `.th` button with `data-lb` and `data-cap`.
 - New section on the homepage: `<section class="section" id="…">` with a `.sec-head` carrying `data-ghost`, and a nav link only if it earns one.
 - Anything exploratory: `drafts/`, which never deploys.

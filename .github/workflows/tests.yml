@@ -1,0 +1,30 @@
+# The same checks as the pre-push hook, on GitHub's computers, for every branch.
+# On main it reports only: Vercel publishes main without waiting for it.
+name: tests
+on:
+  push:
+permissions:
+  contents: read
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run seo:check
+      - run: npx playwright install --with-deps chromium
+      - run: npm test
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: report
+          path: tests/report
+          retention-days: 7

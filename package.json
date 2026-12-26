@@ -8,6 +8,10 @@
     "test:desktop": "playwright test -c tests/playwright.config.js --project=desktop",
     "test:ui": "playwright test -c tests/playwright.config.js --ui",
     "test:report": "playwright show-report tests/report",
+    "setup": "git config core.hooksPath .githooks && echo Checks now run before every push",
+    "seo": "node tools/seo.mjs",
+    "seo:check": "node tools/seo.mjs --check",
+    "posts": "node tools/posts.mjs",
     "cv": "python3 tools/build_cv.py assets/samer-shawar-cv.pdf"
   },
   "devDependencies": {

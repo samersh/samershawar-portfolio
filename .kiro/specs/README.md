@@ -15,3 +15,5 @@ Each folder holds `requirements.md` (user stories and EARS acceptance criteria),
 | 09-cv | ReportLab-built CV |
 | 10-quality-gates | accessibility, performance, Playwright suite |
 | 11-deployment | Vercel, headers, cache, post-push checks |
+| 12-harness | idea or LinkedIn post to a tested copy: skills, hook, posts tool |
+| 13-search | link previews, structured data, sitemap, robots |

@@ -1,6 +1,6 @@
-// Spec 05 case study pages (visual-first template, 2026-12-22): FR-40, FR-41, NFR-01, NFR-02 on all fifteen pages.
+// Spec 05 case study pages (visual-first template, 2026-12-22): FR-40, FR-41, NFR-01, NFR-02 on every page.
 const { test, expect } = require("@playwright/test");
-const { CASE_PAGES, FEATURED_PAGES, collectErrors, horizontalOverflow, revealAll, auditPage } = require("./helpers/site");
+const { UNLINKED, CASE_PAGES, FEATURED_PAGES, collectErrors, horizontalOverflow, revealAll, auditPage } = require("./helpers/site");
 
 test.describe("case study pages", () => {
   for (const url of CASE_PAGES) {
@@ -53,7 +53,7 @@ test.describe("case study pages", () => {
     });
   }
 
-  test("FR-41 fifteen pages exist; the homepage links fourteen; every next-case link resolves", async ({ request }) => {
+  test("FR-41 every page is linked from the homepage or listed as unlinked; every next-case link resolves", async ({ request }) => {
     for (const url of CASE_PAGES) {
       const r = await request.get(url);
       expect(r.status(), url).toBe(200);
@@ -63,7 +63,7 @@ test.describe("case study pages", () => {
     }
     const index = await (await request.get("/index.html")).text();
     const linked = new Set(index.match(/href="work\/[a-z0-9-]+\.html"/g));
-    expect(linked.size).toBe(14);
-    expect(index).not.toMatch(/work\/botim\.html/); // open item: botim is intentionally unlinked
+    const expected = CASE_PAGES.filter((u) => !UNLINKED.includes(u)).map((u) => `href="${u.slice(1)}"`);
+    expect([...linked].sort()).toEqual(expected.sort());
   });
 });
