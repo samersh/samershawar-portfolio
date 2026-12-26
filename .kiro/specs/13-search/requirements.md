@@ -9,3 +9,4 @@ What search engines, AI search and link previews read. The first feature built t
 - SR-04 The structured data SHALL name Samer as the author of every case study, with one id across the site.
 - SR-05 `sitemap.xml` SHALL list the homepage and every page it links, and `robots.txt` SHALL let every search engine in.
 - SR-06 The structured data SHALL say nothing the homepage does not say.
+- SR-07 The homepage SHALL keep the `google-site-verification` line. Google Search Console checks it again from time to time and drops the site if it is gone.

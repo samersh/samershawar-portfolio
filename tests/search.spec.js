@@ -56,6 +56,11 @@ test.describe("search", () => {
     }
   });
 
+  test("SR-07 the homepage keeps Google Search Console's line", async ({ request }) => {
+    const html = await (await request.get("/index.html")).text();
+    expect(pick(html, /<meta name="google-site-verification" content="([\w-]+)">/)).toBeTruthy();
+  });
+
   test("SR-05 the sitemap lists every linked page, and robots.txt lets search engines in", async ({ request }) => {
     const xml = await (await request.get("/sitemap.xml")).text();
     const listed = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
