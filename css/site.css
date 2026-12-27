@@ -264,7 +264,7 @@ body.cursor-on a, body.cursor-on button { cursor: pointer; }
 @media (max-width: 820px) { .case-meta { grid-template-columns: 1fr; } .case-meta div { border-right: none; } .case-meta div:nth-last-child(-n+3) { border-bottom: 1px solid var(--hairline); } .case-meta div:last-child { border-bottom: none; } }
 
 .case-figure { margin: 0 var(--gutter) clamp(3rem, 7vh, 5rem); }
-.case-figure img, .case-grid-2 img, .process-gallery img, .object-strip img, .workshop-card img { border-radius: var(--radius); border: 1px solid var(--hairline); width: 100%; }
+.case-figure img, .case-grid-2 img, .process-gallery img, .object-strip img, .workshop-card img { border-radius: var(--radius); border: 1px solid var(--hairline); width: 100%; height: auto; }
 .case-figure.bleed { margin-left: 0; margin-right: 0; }
 .case-figure.bleed img { border-radius: 0; border-left: none; border-right: none; }
 figcaption { font-size: 0.85rem; color: var(--ink-faint); margin-top: 0.75rem; line-height: 1.5; }

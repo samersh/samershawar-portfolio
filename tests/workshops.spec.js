@@ -61,6 +61,8 @@ test.describe("workshops", () => {
       for (let i = 0; i < await imgs.count(); i++) {
         expect((await imgs.nth(i).getAttribute("alt")).length, "alt text").toBeGreaterThan(20);
         expect(await imageLoaded(imgs.nth(i))).toBe(true);
+        const [shown, real] = await imgs.nth(i).evaluate((m) => [m.clientWidth / m.clientHeight, m.naturalWidth / m.naturalHeight]);
+        expect(Math.abs(shown / real - 1), `image ${i + 1} is stretched`).toBeLessThan(0.02);
       }
       await revealAll(page);
       const r = await page.evaluate(auditPage);
