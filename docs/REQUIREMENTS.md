@@ -43,8 +43,9 @@ Numbered so specs and tests can reference them. FR = functional, NFR = non-funct
 - FR-81 ⏳ The CV SHALL mention Novaid (not yet; needs Samer's wording).
 
 ## Harness and search
-- HR-01 to HR-04 ✅ See `.kiro/specs/12-harness/requirements.md`.
+- HR-01 to HR-05 ✅ See `.kiro/specs/12-harness/requirements.md`.
 - SR-01 to SR-06 ✅ See `.kiro/specs/13-search/requirements.md`.
+- WS-01 to WS-07 ✅ See `.kiro/specs/14-workshops/requirements.md`.
 
 ## Content
 - CR-01 ✅ No em or en dash anywhere in page copy.

@@ -8,7 +8,7 @@ The shell is everything every page shares: tokens, type, nav, favicon, footer gr
 ### R1. One stylesheet, one script
 **User story:** As the maintainer, I want one CSS and one JS file so a change ships everywhere at once.
 1. WHEN any page loads, THE SYSTEM SHALL request exactly `css/site.css?v=N` and `js/main.js?v=gN`. (FR-01)
-2. The N on the homepage SHALL equal the N on all 16 case pages.
+2. The N on the homepage SHALL equal the N on all 16 case pages and every workshop page.
 3. WHEN either file changes, the maintainer SHALL bump N on every page in the same commit.
 
 ### R2. Token system
@@ -19,7 +19,7 @@ The shell is everything every page shares: tokens, type, nav, favicon, footer gr
 
 ### R3. Navigation
 1. Every page SHALL render `nav.site-nav`: signature logo linking to the homepage, section links, and an orange `.nav-cta` mailto pill. (FR-02)
-2. Homepage links SHALL be Story, Work, Writing, Contact. Case pages SHALL be Work, Story, Contact plus a "Case study" status. (FR-05)
+2. Homepage links SHALL be Story, Work, Workshops, Writing, Contact. Case pages SHALL be Work, Story, Contact plus a "Case study" status. (FR-05)
 3. WHEN a homepage section crosses the band 30% to 40% from the top, its link SHALL gain `.active`. (FR-03)
 4. The nav CTA SHALL use `--signal-deep` so white text meets 4.5:1.
 

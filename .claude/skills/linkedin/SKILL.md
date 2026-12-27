@@ -1,10 +1,10 @@
 ---
 name: linkedin
-description: Turn Samer's own LinkedIn posts into case study work on samershawar.com - update the case study a post belongs to, or expand it into a new one. Use when he pastes a post, drops in a LinkedIn export, or asks to check his posts.
+description: Turn Samer's own LinkedIn posts into pages on samershawar.com - update the case study or workshop page a post belongs to, or expand it into a new one. Use when he pastes a post, drops in a LinkedIn export, or asks to check his posts.
 argument-hint: <paste the post, or leave empty to go through drafts/linkedin/>
 ---
 
-# From LinkedIn post to case study
+# From LinkedIn post to case study or workshop page
 
 What he pasted, if anything: $ARGUMENTS
 
@@ -18,9 +18,9 @@ Read `rules.md` in this folder and `.kiro/steering/content.md` first. `rules.md`
 - `drafts/` stays private. Nothing in it is ever committed.
 
 ## 2. Decide
-- `npm run posts` lists what is not handled yet, with the closest case studies. The percentages are a hint: read the post and the page.
-- First ask: is this about a project Samer did himself? If not, it is a skip.
-- Then pick update, new, skip or hold from `rules.md`, and tell Samer which and why in one line per post before writing.
+- `npm run posts` lists what is not handled yet, with the closest pages. The percentages are a hint: read the post and the page.
+- First ask: is this about a project Samer did himself, or a workshop he ran himself? If neither, it is a skip.
+- Then pick update, new (case study or workshop), skip or hold from `rules.md`, and tell Samer which and why in one line per post before writing.
 
 ## 3. Collect the facts
 Make a short table for yourself: each thing the post says that the page would use, and the exact words it comes from. Then:
@@ -28,7 +28,7 @@ Make a short table for yourself: each thing the post says that the page would us
 - List what the page needs that neither the post, the site nor his files hold. Those are questions for Samer, five at most, the ones that matter most to a hiring manager first. Save them in `drafts/linkedin/questions-<page>.md`.
 - Write the page without the missing parts. No placeholder, no "about", no guess.
 
-## 4a. Update a case study
+## 4a. Update a page
 - Change only what the post changes: a stat, a step in the flow, one block, one figure. Leave the rest word for word.
 - A result moves to `.vc-stats` only if it is stronger than what is there. Three or four stats, never five.
 - The same figure on the homepage card changes with it.
@@ -39,9 +39,15 @@ Make a short table for yourself: each thing the post says that the page would us
 - `.nav-status` says "In progress" when the project is not finished.
 - `python3 tools/build_og.py <page>` makes the preview image.
 
+## 4c. Write a new workshop page
+- Follow "New workshop" in `structure.md`: copy the newest page in `workshops/`, keep its order and classes, and put its card first in `#workshops`.
+- Expand by ordering what is known: who it was for, the problem it starts from, what people did, what they took home. His slides may fill in the plan, never what happened in the room.
+- The big image is a slide or something made there, not the participants: it is also the link preview. A photo of the room goes further down, in a figure that can be removed without touching the rest, and follows the photo rule in `rules.md`.
+- `python3 tools/build_og.py <page>` makes the preview image.
+
 ## 5. Record
 - New facts go in the table in `content.md`, with the source "LinkedIn, <date>".
-- `npm run posts -- log <id> <update|new|skip|hold> [page]`
+- `npm run posts -- log <id> <update|new|skip|hold> [page]`, where a workshop page is written `workshops/<name>`
 
 ## 6. Check, show, and wait
 Continue from step 4 of the `feature` skill, on a branch named `post/<page>`: checks, test copy, his yes, live. With the link, send what changed, where each new fact came from, and the questions.

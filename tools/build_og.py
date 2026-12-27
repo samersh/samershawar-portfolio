@@ -24,7 +24,10 @@ PAPER = (22, 22, 22)
 def hero(slug):
     if slug == "home":
         return ROOT / "assets/img/portrait.webp"
-    html = (ROOT / "work" / f"{slug}.html").read_text(encoding="utf-8")
+    page = next((p for p in (ROOT / d / f"{slug}.html" for d in ("work", "workshops")) if p.exists()), None)
+    if not page:
+        raise SystemExit(f"{slug}: no such page in work/ or workshops/")
+    html = page.read_text(encoding="utf-8")
     main = html[html.index("<main"):]
     start = main.find("vc-hero")
     m = re.search(r'src="\.\./(assets/img/[^"?]+)', main[start if start > 0 else 0:])
@@ -55,6 +58,6 @@ def build(slug):
     print(f"assets/img/og/{slug}.jpg")
 
 
-slugs = sys.argv[1:] or [s for s in ["home", *sorted(p.stem for p in (ROOT / "work").glob("*.html"))] if not (OUT / f"{s}.jpg").exists()]
+slugs = sys.argv[1:] or [s for s in ["home", *sorted(p.stem for d in ("work", "workshops") for p in (ROOT / d).glob("*.html"))] if not (OUT / f"{s}.jpg").exists()]
 for s in slugs:
     build(s)

@@ -18,7 +18,7 @@ Success looks like: a reader can answer "what has this person shipped, what did 
 | Founder / collaborator | reconnect, refer | the story, the email |
 
 ## 4. Scope
-In: homepage (hero, story, selected work, kind words, writing, contact), 16 case study pages, CV, favicon and tab identity, accessibility and performance gates, Playwright regression tests, Vercel deployment.
+In: homepage (hero, story, selected work, workshops, kind words, writing, contact), 16 case study pages, one page per workshop, CV, favicon and tab identity, accessibility and performance gates, Playwright regression tests, Vercel deployment.
 Out: CMS, blog, forms, analytics UI, theme toggle, partner logos, multi-language.
 
 ## 5. Principles
@@ -45,6 +45,7 @@ Out: CMS, blog, forms, analytics UI, theme toggle, partner logos, multi-language
 | 11 | Deployment and caching | `11-deployment` |
 | 12 | Harness: idea or LinkedIn post to a tested copy | `12-harness` |
 | 13 | Search: link previews, structured data, sitemap | `13-search` |
+| 14 | Workshops: homepage section, one page per workshop | `14-workshops` |
 
 ## 7. Non-functional requirements
 - Accessibility: WCAG 2.1 AA contrast; text at or above 12px; targets at or above 24px; keyboard-operable lightbox; reduced-motion honoured.

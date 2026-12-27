@@ -3,7 +3,7 @@ const { test, expect } = require("@playwright/test");
 const { ALL_PAGES, CASE_PAGES } = require("./helpers/site");
 
 test.describe("site shell", () => {
-  test("FR-01 one stylesheet and one script version across all 16 pages", async ({ request }) => {
+  test("FR-01 one stylesheet and one script version across all pages", async ({ request }) => {
     const css = new Set(), js = new Set();
     for (const p of ALL_PAGES) {
       const html = await (await request.get(p)).text();
@@ -49,12 +49,14 @@ test.describe("site shell", () => {
     await expect(nav).toBeVisible();
     await expect(nav.locator('a[href="#story"]')).toHaveText("Story");
     await expect(nav.locator('a[href="#work"]')).toHaveText("Work");
+    await expect(nav.locator('a[href="#workshops"]')).toHaveText("Workshops");
+    await expect(nav.locator('a[href="#workshops"]')).toBeVisible();
     await expect(nav.locator('a[href="#contact"]')).toHaveText("Contact");
     const writing = nav.locator('a[href="#writing"]');
     if (info.project.name === "mobile") await expect(writing).toBeHidden();
     else await expect(writing).toBeVisible();
     await expect(nav.locator("a.nav-cta")).toHaveAttribute("href", /^mailto:/);
-    for (const href of ["#story", "#work", "#writing", "#contact"]) {
+    for (const href of ["#story", "#work", "#workshops", "#writing", "#contact"]) {
       await expect(page.locator(href), `${href} target exists`).toHaveCount(1);
     }
   });

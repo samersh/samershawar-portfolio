@@ -1,9 +1,10 @@
 #!/usr/bin/env node
-// LinkedIn posts in, case study work out. No dependencies, and it never opens linkedin.com:
+// LinkedIn posts in, case study and workshop pages out. No dependencies, and it never opens linkedin.com:
 // LinkedIn bars tools from copying its pages, so posts arrive as a file Samer saves or pastes.
-//   npm run posts                                  posts not handled yet, with the closest case studies
+//   npm run posts                                  posts not handled yet, with the closest pages
 //   npm run posts -- show <id>                     one post in full
 //   npm run posts -- log <id> <decision> [page]    decision: update, new, skip or hold
+//                                                  page: athena for work/athena.html, workshops/<name> for a workshop
 // Posts live in drafts/linkedin/ (git-ignored, private): a .txt or .md file per pasted post,
 // or Shares.csv from LinkedIn's own data export. Decisions live in .kiro/linkedin-log.json, without the text.
 // Spec: .kiro/specs/12-harness
@@ -82,11 +83,12 @@ const telling = (s) => words(s).filter((w) => !COMMON.has(w));
 const strip = (h) => h.replace(/<(script|style|nav|footer)[\s\S]*?<\/\1>/g, " ").replace(/<[^>]+>/g, " ").replace(/&[a-z#0-9]+;/g, " ");
 
 export function loadPages(root = ROOT) {
-  return readdirSync(join(root, "work")).filter((f) => f.endsWith(".html")).map((f) => {
-    const html = readFileSync(join(root, "work", f), "utf8");
+  return ["work", "workshops"].filter((dir) => existsSync(join(root, dir))).flatMap((dir) => readdirSync(join(root, dir)).filter((f) => f.endsWith(".html")).map((f) => {
+    const html = readFileSync(join(root, dir, f), "utf8");
     const name = strip((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || ["", f])[1]).trim();
-    return { page: basename(f, ".html"), name, words: new Set(words(strip(html))) };
-  });
+    const slug = basename(f, ".html");
+    return { page: dir === "work" ? slug : `${dir}/${slug}`, name, words: new Set(words(strip(html))) };
+  }));
 }
 
 // A hint for the person or model deciding, never the decision: named beats shared words, rare words beat common ones.
@@ -131,7 +133,8 @@ function main([cmd = "list", id, decision, page]) {
   } else if (cmd === "log") {
     const p = find();
     if (!DECISIONS.includes(decision)) { console.error(`decision is one of ${DECISIONS.join(", ")}`); process.exit(1); }
-    if ((decision === "update" || decision === "new") && !existsSync(join(ROOT, "work", `${page}.html`))) { console.error(`work/${page}.html does not exist`); process.exit(1); }
+    const file = /^workshops\//.test(page || "") ? `${page}.html` : `work/${page}.html`;
+    if ((decision === "update" || decision === "new") && !existsSync(join(ROOT, file))) { console.error(`${file} does not exist`); process.exit(1); }
     const next = log.filter((e) => e.id !== id);
     next.push({ id, date: p.date, link: p.link, decision, ...(page ? { page } : {}) });
     writeFileSync(LOG, JSON.stringify(next, null, 2) + "\n");

@@ -2,7 +2,7 @@
 // Search block for every page, plus sitemap.xml and robots.txt. No dependencies.
 //   npm run seo          write
 //   npm run seo:check    fail if anything is missing or out of date
-// Everything is read from the pages themselves: title, description, h1, and the homepage's work links.
+// Everything is read from the pages themselves: title, description, h1, and the homepage's links to work/ and workshops/.
 // Spec: .kiro/specs/13-search
 import { readFileSync, writeFileSync, existsSync, readdirSync } from "node:fs";
 import { dirname, join, basename } from "node:path";
@@ -22,8 +22,9 @@ const one = (html, re) => { const m = html.match(re); return m ? decode(m[1].rep
 
 const problems = [];
 const home = read("index.html");
-const caseFiles = readdirSync(join(ROOT, "work")).filter((f) => f.endsWith(".html")).sort();
-const linked = [...new Set([...home.matchAll(/href="work\/([a-z0-9-]+\.html)"/g)].map((m) => m[1]))];
+const list = (dir) => (existsSync(join(ROOT, dir)) ? readdirSync(join(ROOT, dir)).filter((f) => f.endsWith(".html")).sort().map((f) => `${dir}/${f}`) : []);
+const pages = [...list("work"), ...list("workshops")];
+const linked = [...new Set([...home.matchAll(/href="((?:work|workshops)\/[a-z0-9-]+\.html)"/g)].map((m) => m[1]))];
 
 function facts(file) {
   const html = read(file);
@@ -103,7 +104,7 @@ function block(f) {
 }
 
 const outputs = new Map();
-for (const file of ["index.html", ...caseFiles.map((f) => `work/${f}`)]) {
+for (const file of ["index.html", ...pages]) {
   const f = facts(file);
   const next = f.html.includes(START)
     ? f.html.replace(new RegExp(`${START.replace(/[()]/g, "\\$&")}[\\s\\S]*?${END}`), () => block(f))
@@ -111,10 +112,12 @@ for (const file of ["index.html", ...caseFiles.map((f) => `work/${f}`)]) {
   outputs.set(file, next);
 }
 
-for (const l of linked) if (!caseFiles.includes(l)) problems.push(`index.html links work/${l}, which does not exist`);
+for (const l of linked) if (!pages.includes(l)) problems.push(`index.html links ${l}, which does not exist`);
+const slugs = pages.map((p) => basename(p));
+for (const x of new Set(slugs.filter((x, i) => slugs.indexOf(x) !== i))) problems.push(`${x} is in work/ and in workshops/: they would share one preview image`);
 
 // The sitemap lists what the homepage links. A page that is not linked yet stays out.
-const urls = [`${SITE}/`, ...linked.map((f) => `${SITE}/work/${f}`)];
+const urls = [`${SITE}/`, ...linked.map((f) => `${SITE}/${f}`)];
 outputs.set("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${u}</loc></url>`).join("\n")}\n</urlset>\n`);
 // Everyone may read the site, which includes Googlebot, Bingbot and OAI-SearchBot (ChatGPT search).
 outputs.set("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);

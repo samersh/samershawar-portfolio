@@ -1,12 +1,14 @@
 // Shared fixtures and the accessibility audit used by hand during development, ported verbatim.
-// The list is the work/ folder itself, so a new case study is covered the moment its file exists.
+// The lists are the work/ and workshops/ folders themselves, so a new page is covered the moment its file exists.
 const fs = require("fs");
 const path = require("path");
-const CASE_PAGES = fs.readdirSync(path.join(__dirname, "..", "..", "work")).filter((f) => f.endsWith(".html")).sort().map((f) => `/work/${f}`);
+const pagesIn = (dir) => fs.readdirSync(path.join(__dirname, "..", "..", dir)).filter((f) => f.endsWith(".html")).sort().map((f) => `/${dir}/${f}`);
+const CASE_PAGES = pagesIn("work");
+const WORKSHOP_PAGES = pagesIn("workshops");
 // Pages that exist on purpose without a homepage card. botim: open item, see .kiro/specs/04-selected-work.
 const UNLINKED = ["/work/botim.html"];
 const FEATURED_PAGES = ["/work/novaid.html", "/work/clove.html", "/work/modeling-ui.html"];
-const ALL_PAGES = ["/index.html", ...CASE_PAGES];
+const ALL_PAGES = ["/index.html", ...CASE_PAGES, ...WORKSHOP_PAGES];
 
 // Attach before page.goto. Only errors raised by the site's own documents count: messages from third-party
 // frames (the Google Drive video previews on four case pages) and CDN fetch failures are not site bugs.
@@ -144,4 +146,4 @@ async function imageLoaded(locator) {
   }));
 }
 
-module.exports = { UNLINKED, gotoChapter, imageLoaded, CASE_PAGES, FEATURED_PAGES, ALL_PAGES, collectErrors, horizontalOverflow, revealAll, auditPage };
+module.exports = { UNLINKED, gotoChapter, imageLoaded, CASE_PAGES, WORKSHOP_PAGES, FEATURED_PAGES, ALL_PAGES, collectErrors, horizontalOverflow, revealAll, auditPage };

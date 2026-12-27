@@ -17,3 +17,4 @@ Each folder holds `requirements.md` (user stories and EARS acceptance criteria),
 | 11-deployment | Vercel, headers, cache, post-push checks |
 | 12-harness | idea or LinkedIn post to a tested copy: skills, hook, posts tool |
 | 13-search | link previews, structured data, sitemap, robots |
+| 14-workshops | workshops section on the homepage, one page per workshop |

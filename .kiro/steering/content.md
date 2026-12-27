@@ -27,6 +27,7 @@ First person, plain, specific. Short sentences. Claims carry a number, a date or
 | Glimpses from Palestine | master thesis, published at ACM 2025; co-authors Konstantin Kosta Aal, Volker Wulf | ACM |
 | Education | MSc HCI Universität Siegen 2017 to 2020; BA New Media Musrara 2012 to 2015; Management Information Systems, Arab American University (no dates given) | Samer |
 | Teaching | mentored 10 designers at Jerusalem High Tech Foundry 2022 to 2023; 18-hour intensive for Arab women entrepreneurs; workshops on UX and AI and on Arduino | Samer |
+| MEET workshop | "Would they really use it?", UX research workshop for students of MEET, Middle East Entrepreneurs of Tomorrow, 27 December 2026, at HasoubLabs, Ar’ara; seven rounds and five worksheets, with the planned minutes from the slides. The page text is his own post | Samer, his slides |
 | Community | Global Innovation Gathering member since its early days; workshops at Maker Faires and re:publica | Geraldine de Bastion quote |
 | Vecbox | first hackerspace in Palestine, founded by Samer | Samer |
 | Waseda | printed a hand for a saxophone-playing robot, mounted on a Denso arm, Tokyo 2018 | Samer, CV |
@@ -34,7 +35,7 @@ First person, plain, specific. Short sentences. Claims carry a number, a date or
 | Years designing | 10 | CV |
 
 ## Photo captions
-Captions describe only what is visible or what Samer stated. Approved: "EasyLimb, a printed prosthetic hand, at Vecbox", "HoloLens research at Universität Siegen", "Waseda University, Tokyo", "The hand I printed, mounted on a Denso arm at Waseda", "Arduino workshop", "Clove Advertising Manager, shipped 2023", "Novaid, AI-guided first aid". Photos Samer asked to remove must not return: the Siegen river selfie.
+Captions describe only what is visible or what Samer stated. Approved: "EasyLimb, a printed prosthetic hand, at Vecbox", "HoloLens research at Universität Siegen", "Waseda University, Tokyo", "The hand I printed, mounted on a Denso arm at Waseda", "Arduino workshop", "Clove Advertising Manager, shipped 2023", "Novaid, AI-guided first aid", "Round 2 on the screen. Faces are blurred." Photos Samer asked to remove must not return: the Siegen river selfie.
 
 ## Banned words
 Delve, leverage, seamless, passionate, innovative solutions, cutting-edge, journey (as a noun for career), empower, elevate, robust, holistic, synergy.

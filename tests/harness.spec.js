@@ -1,4 +1,4 @@
-// Spec 12 harness: HR-01 to HR-04. The LinkedIn inbox and the pre-push hook. No browser needed.
+// Spec 12 harness: HR-01 to HR-05. The LinkedIn inbox and the pre-push hook. No browser needed.
 const { test, expect } = require("@playwright/test");
 const { execFileSync, spawnSync } = require("child_process");
 const fs = require("fs");
@@ -48,6 +48,22 @@ test.describe("harness", () => {
     const log = fs.readFileSync(path.join(dir, ".kiro/linkedin-log.json"), "utf8");
     expect(JSON.parse(log)).toHaveLength(1);
     expect(log).not.toContain("Secret");
+  });
+
+  test("HR-05 a workshop post points at its workshop page, and can be logged to it", async () => {
+    const { closest, loadPages } = await import("../tools/posts.mjs");
+    const [top] = closest('I called the workshop "Would they really use it?" and the teams swapped maps.', loadPages(ROOT));
+    expect(top).toMatchObject({ page: "workshops/would-they-really-use-it", named: true });
+    const dir = tmp();
+    for (const d of ["work", "workshops", ".kiro", "drafts/linkedin"]) fs.mkdirSync(path.join(dir, d), { recursive: true });
+    fs.writeFileSync(path.join(dir, "workshops/a.html"), "<h1>Alpha day</h1>");
+    fs.writeFileSync(path.join(dir, "drafts/linkedin/p.txt"), "Ran the Alpha day workshop");
+    const run = (...a) => spawnSync("node", [path.join(ROOT, "tools/posts.mjs"), ...a], { env: { ...process.env, SITE_ROOT: dir }, encoding: "utf8" });
+    const list = run().stdout, id = list.slice(0, 8);
+    expect(list).toContain("NAMED Alpha day");
+    expect(run("log", id, "new", "a").status, "a case study of that name does not exist").toBe(1);
+    expect(run("log", id, "new", "workshops/a").status).toBe(0);
+    expect(run().stdout).toContain("No new posts");
   });
 
   test("HR-04 the hook stops a failing push, and stops main without LIVE=yes", () => {
