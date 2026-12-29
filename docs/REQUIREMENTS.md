@@ -4,7 +4,7 @@ Numbered so specs and tests can reference them. FR = functional, NFR = non-funct
 
 ## Site shell
 - FR-01 ✅ Every page SHALL load one stylesheet `css/site.css?v=N` and one script `js/main.js?v=gN`, with the same N on every page.
-- FR-02 ✅ Every page SHALL show the dark nav with the signature logo linking home, section links, and an orange "Let's talk" mailto pill.
+- FR-02 ✅ Every page SHALL show the dark nav with the signature logo linking home and section links. On the homepage an orange "Let's talk" pill SHALL jump to the contact section, its text level with the links.
 - FR-03 ✅ WHEN the reader scrolls the homepage, THE NAV SHALL underline the link of the section in view.
 - FR-04 ✅ Every page SHALL declare the favicon set and `theme-color #161616`.
 - FR-05 ✅ Case page nav links SHALL resolve to existing homepage anchors (`#work`, `#story`, `#contact`).

@@ -43,7 +43,7 @@ test.describe("site shell", () => {
     expect((await r.body()).subarray(0, 5).toString()).toBe("%PDF-");
   });
 
-  test("FR-02 homepage nav: logo, section links, mailto pill", async ({ page }, info) => {
+  test("FR-02 homepage nav: logo, section links, contact pill", async ({ page }, info) => {
     await page.goto("/index.html");
     const nav = page.locator("nav.site-nav");
     await expect(nav).toBeVisible();
@@ -51,13 +51,46 @@ test.describe("site shell", () => {
     await expect(nav.locator('a[href="#work"]')).toHaveText("Work");
     await expect(nav.locator('a[href="#workshops"]')).toHaveText("Workshops");
     await expect(nav.locator('a[href="#workshops"]')).toBeVisible();
-    await expect(nav.locator('a[href="#contact"]')).toHaveText("Contact");
+    await expect(nav.locator('.nav-links a[href="#contact"]')).toHaveText("Contact");
     const writing = nav.locator('a[href="#writing"]');
     if (info.project.name === "mobile") await expect(writing).toBeHidden();
     else await expect(writing).toBeVisible();
-    await expect(nav.locator("a.nav-cta")).toHaveAttribute("href", /^mailto:/);
+    await expect(nav.locator("a.nav-cta")).toHaveText("Let’s talk");
+    await expect(nav.locator("a.nav-cta")).toHaveAttribute("href", "#contact");
     for (const href of ["#story", "#work", "#workshops", "#writing", "#contact"]) {
       await expect(page.locator(href), `${href} target exists`).toHaveCount(1);
+    }
+  });
+
+  test("FR-02 the Let's talk pill lands on the contact section, from the top and from mid-story", async ({ page }, info) => {
+    test.skip(info.project.name === "mobile", "the pill is hidden on phones");
+    await page.goto("/index.html");
+    const email = page.locator('#contact a.btn[href^="mailto:"]');
+    for (const from of ["top", "mid-story"]) {
+      await page.evaluate((f) => {
+        const j = document.querySelector(".journey").getBoundingClientRect().top + scrollY;
+        scrollTo({ top: f === "top" ? 0 : j + innerHeight * 2.5, behavior: "instant" });
+      }, from);
+      await page.locator("a.nav-cta").click();
+      await expect(email, `email button in view, from ${from}`).toBeInViewport({ ratio: 0.95, timeout: 8000 });
+      await expect(page.locator("#contact h2")).toBeInViewport({ ratio: 0.95 });
+    }
+  });
+
+  test("FR-02 the pill's text sits on the same line as the menu links", async ({ page }, info) => {
+    test.skip(info.project.name === "mobile", "the pill is hidden on phones");
+    await page.goto("/index.html");
+    for (const width of [1920, 1280, 1000, 760]) {
+      await page.setViewportSize({ width, height: 800 });
+      const [link, pill] = await page.evaluate(() => [".nav-links li:last-child a", ".nav-cta"].map((s) => {
+        const mark = document.createElement("span"); // an empty inline-block sits exactly on the text baseline
+        mark.style.display = "inline-block";
+        document.querySelector(s).append(mark);
+        const y = mark.getBoundingClientRect().bottom;
+        mark.remove();
+        return y;
+      }));
+      expect(Math.abs(link - pill), `baselines at ${width}`).toBeLessThan(0.1);
     }
   });
 

@@ -18,7 +18,7 @@ The shell is everything every page shares: tokens, type, nav, favicon, footer gr
 3. No component SHALL flip the token set except by the documented `body.home` rule. (FR-32 forbids a light band on the homepage.)
 
 ### R3. Navigation
-1. Every page SHALL render `nav.site-nav`: signature logo linking to the homepage, section links, and an orange `.nav-cta` mailto pill. (FR-02)
+1. Every page SHALL render `nav.site-nav`: signature logo linking to the homepage and section links. The homepage adds an orange `.nav-cta` pill, "Let's talk", that jumps to `#contact` and shares the links' text baseline. It is not a mailto: that does nothing for a visitor with no mail app. (FR-02)
 2. Homepage links SHALL be Story, Work, Workshops, Writing, Contact. Case pages SHALL be Work, Story, Contact plus a "Case study" status. (FR-05)
 3. WHEN a homepage section crosses the band 30% to 40% from the top, its link SHALL gain `.active`. (FR-03)
 4. The nav CTA SHALL use `--signal-deep` so white text meets 4.5:1.
